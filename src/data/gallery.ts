@@ -3,6 +3,15 @@ import { GalleryItem } from '../types';
 export const galleryItems: GalleryItem[] = [
   // WEDDINGS & MANDAPS
   {
+    id: 'gal-emerald-floral-chandeliers',
+    title: 'Emerald Wedding Stage with Floral Chandeliers',
+    category: 'weddings',
+    categoryLabel: 'Weddings',
+    image: '/assets/images/real/emerald-wedding-stage-floral-chandeliers.webp',
+    aspect: 'wide',
+    caption: 'Emerald drapery with suspended golden chandeliers, cascading greenery, white floral arrangements, and matching couple seating.',
+  },
+  {
     id: 'gal-sig-mandap',
     title: 'Signature Royal Kalyana Mandap',
     category: 'weddings',
