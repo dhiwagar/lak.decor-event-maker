@@ -129,7 +129,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onVideoClick }) => {
 
               {/* Subheading */}
               <p className="text-xs sm:text-sm lg:text-[15px] text-[#554E58] font-normal leading-relaxed max-w-md">
-                Premier wedding decorators in Pondicherry crafting grand royal mandaps, reception stages, birthday themes, and bespoke flower decorations across Puducherry.
+                Wedding and stage decoration in Pondicherry for marriage ceremonies, receptions and engagements. Explore floral mandaps, traditional backdrops and custom event decor across Puducherry.
               </p>
 
               {/* CTA Action Buttons */}

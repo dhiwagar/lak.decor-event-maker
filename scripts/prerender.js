@@ -20,9 +20,9 @@ const routes = [
   // Core Routes
   {
     path: '',
-    title: 'Wedding Decorators in Pondicherry | lak.decor & event maker',
-    description: 'Discover exquisite wedding, birthday, engagement & reception decorations in Pondicherry. Explore our luxury portfolio & plan your event with lak.decor.',
-    keywords: 'Wedding Decoration in Pondicherry, Wedding Decorators in Pondicherry, Best Wedding Decorators in Pondicherry, Wedding Stage Decoration in Pondicherry, Marriage Decoration in Pondicherry',
+    title: 'Wedding & Stage Decoration in Pondicherry | lak.decor',
+    description: 'Wedding and stage decoration in Pondicherry by lak.decor. Explore floral mandaps, reception stages and real event photos. Call +91 95972 65450.',
+    keywords: templateHtml.match(/<meta name="keywords" content="([^"]*)"/)?.[1] || '',
     image: '/assets/images/real/signature-royal-wedding-mandap.webp',
   },
   {
@@ -71,29 +71,29 @@ const routes = [
   // Dedicated Local SEO Routes for Pondicherry
   {
     path: 'wedding-decoration-pondicherry',
-    title: 'Wedding Decorators in Pondicherry | Wedding Decoration',
-    description: 'Best wedding decorators in Pondicherry. Grand royal mandaps, marriage stage decoration & fresh flower setups across Puducherry. Call +91 95972 65450.',
+    title: 'Wedding Decoration in Pondicherry | lak.decor',
+    description: 'Wedding decoration in Pondicherry with floral mandaps, traditional marriage stages and entrance decor. Explore our work and call +91 95972 65450.',
     keywords: 'Wedding Decoration in Pondicherry, Wedding Decorators in Pondicherry, Best Wedding Decorators in Pondicherry, Marriage Decoration in Pondicherry, Wedding Event Planner in Pondicherry',
     image: '/assets/images/real/signature-royal-wedding-mandap.webp',
   },
   {
     path: 'wedding-decorators-pondicherry',
-    title: 'Wedding Decorators in Pondicherry | lak.decor & event maker',
-    description: 'Best wedding decorators in Pondicherry. Grand royal mandaps, marriage stage decoration & fresh flower setups across Puducherry. Call +91 95972 65450.',
+    title: 'Wedding Decoration in Pondicherry | lak.decor',
+    description: 'Wedding decoration in Pondicherry with floral mandaps, traditional marriage stages and entrance decor. Explore our work and call +91 95972 65450.',
     keywords: 'Wedding Decorators in Pondicherry, Best Wedding Decorators in Pondicherry, Wedding Decoration in Pondicherry',
     image: '/assets/images/real/signature-royal-wedding-mandap.webp',
   },
   {
     path: 'wedding-stage-decoration-pondicherry',
-    title: 'Wedding Stage Decorators in Pondicherry | Stage Decoration',
-    description: 'Best wedding stage decorators in Pondicherry. Luxury floral mandaps, couple thrones, lighting & marriage backdrops in Puducherry. Call +91 95972 65450.',
+    title: 'Stage Decoration in Pondicherry | Wedding Stages | lak.decor',
+    description: 'Stage decoration in Pondicherry for weddings, receptions and engagements. Explore floral backdrops, mandaps and couple seating. Call +91 95972 65450.',
     keywords: 'Wedding Stage Decorators in Pondicherry, Wedding Stage Decoration in Pondicherry, Mandap Decoration in Pondicherry, Marriage Decoration in Pondicherry',
     image: '/assets/images/real/wedding-royal-golden-mandap.webp',
   },
   {
     path: 'wedding-stage-decorators-pondicherry',
     title: 'Wedding Stage Decorators in Pondicherry | lak.decor',
-    description: 'Best wedding stage decorators in Pondicherry. Luxury floral mandaps, couple thrones, lighting & marriage backdrops in Puducherry. Call +91 95972 65450.',
+    description: 'Stage decoration in Pondicherry for weddings, receptions and engagements. Explore floral backdrops, mandaps and couple seating. Call +91 95972 65450.',
     keywords: 'Wedding Stage Decorators in Pondicherry, Wedding Stage Decoration in Pondicherry, Stage Decorators Pondicherry',
     image: '/assets/images/real/wedding-royal-golden-mandap.webp',
   },
@@ -420,7 +420,7 @@ for (const route of routes) {
       <section style="margin: 2rem 0; background: #FFFFFF; border: 1px solid #E7E5E4; border-radius: 1rem; padding: 1.5rem;">
         <h2 style="font-size: 1.5rem; color: #7A245A; font-family: serif; margin-top: 0;">Premier Wedding Decorators in Pondicherry &amp; Puducherry</h2>
         <p style="color: #57534E; font-size: 0.9375rem; line-height: 1.6;">
-          Ranked among the best wedding decorators in Pondicherry, <strong>lak.decor &amp; event maker</strong> provides complete turnkey wedding decoration, marriage stage setups, royal Chettinad temple mandaps, crystal reception backdrops, and fresh flower decorations across Puducherry, Cuddalore, and Villupuram.
+          <strong>lak.decor &amp; event maker</strong> provides wedding and stage decoration in Pondicherry, including traditional temple mandaps, floral marriage stages, reception backdrops and entrance decor across Puducherry, Cuddalore and Villupuram.
         </p>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 1rem;">
           <div style="border: 1px solid #F5F5F4; border-radius: 0.75rem; padding: 1rem; background: #FAF8F4;">
@@ -428,7 +428,7 @@ for (const route of routes) {
             <p style="font-size: 0.8125rem; color: #78716C; margin-bottom: 0;">Authentic golden gopuram mandaps, Madurai jasmine garlands, sacred banana tree gateways &amp; couple thrones.</p>
           </div>
           <div style="border: 1px solid #F5F5F4; border-radius: 0.75rem; padding: 1rem; background: #FAF8F4;">
-            <h3 style="font-size: 1.05rem; margin-top: 0; color: #29251F;"><a href="${BASE_URL}/wedding-stage-decoration-pondicherry" style="color: #7A245A; text-decoration: none;">Wedding Stage Decoration</a></h3>
+            <h3 style="font-size: 1.05rem; margin-top: 0; color: #29251F;"><a href="${BASE_URL}/wedding-stage-decoration-pondicherry" style="color: #7A245A; text-decoration: none;">Stage Decoration in Pondicherry</a></h3>
             <p style="font-size: 0.8125rem; color: #78716C; margin-bottom: 0;">Grand 20ft–60ft ballroom stages, couple seating lounges, LED ambient wash &amp; photo-calibrated profile spots.</p>
           </div>
           <div style="border: 1px solid #F5F5F4; border-radius: 0.75rem; padding: 1rem; background: #FAF8F4;">

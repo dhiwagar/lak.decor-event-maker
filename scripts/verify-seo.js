@@ -84,13 +84,13 @@ if (fs.existsSync(galleryHtmlPath)) {
 
 // 6. Verify Local SEO Routes & Pre-rendered HTML Pages
 const routesToTest = [
-  { path: 'index.html', title: 'Wedding Decorators in Pondicherry' },
+  { path: 'index.html', title: 'Wedding & Stage Decoration in Pondicherry' },
   { path: 'gallery.html', title: 'Event & Wedding Decoration Gallery Pondicherry' },
   { path: 'services.html', title: 'Wedding & Event Decoration Services in Pondicherry' },
   { path: 'contact.html', title: 'Contact Wedding & Event Decorators in Pondicherry' },
-  { path: 'wedding-decoration-pondicherry/index.html', title: 'Wedding Decorators in Pondicherry' },
-  { path: 'wedding-decorators-pondicherry/index.html', title: 'Wedding Decorators in Pondicherry' },
-  { path: 'wedding-stage-decoration-pondicherry/index.html', title: 'Wedding Stage Decorators in Pondicherry' },
+  { path: 'wedding-decoration-pondicherry/index.html', title: 'Wedding Decoration in Pondicherry' },
+  { path: 'wedding-decorators-pondicherry/index.html', title: 'Wedding Decoration in Pondicherry' },
+  { path: 'wedding-stage-decoration-pondicherry/index.html', title: 'Stage Decoration in Pondicherry' },
   { path: 'wedding-stage-decorators-pondicherry/index.html', title: 'Wedding Stage Decorators in Pondicherry' },
   { path: 'floral-wedding-decoration-pondicherry/index.html', title: 'Floral Wedding Decoration Pondicherry' },
   { path: 'birthday-decoration-pondicherry/index.html', title: 'Birthday Decoration in Pondicherry' },

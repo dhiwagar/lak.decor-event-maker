@@ -30,13 +30,13 @@ export const localSeoPages: Record<string, LocalSeoPageData> = {
   'wedding-decoration-pondicherry': {
     slug: 'wedding-decoration-pondicherry',
     path: '/wedding-decoration-pondicherry',
-    metaTitle: 'Wedding Decorators in Pondicherry | Wedding Decoration',
+    metaTitle: 'Wedding Decoration in Pondicherry | lak.decor',
     metaDescription:
-      'Best wedding decorators in Pondicherry. Grand royal mandaps, marriage stage decoration & fresh flower setups across Puducherry. Call +91 95972 65450.',
-    h1: 'Wedding Decorators & Wedding Decoration in Pondicherry',
+      'Wedding decoration in Pondicherry with floral mandaps, traditional marriage stages and entrance decor. Explore our work and call +91 95972 65450.',
+    h1: 'Wedding Decoration in Pondicherry',
     badge: 'PONDICHERRY WEDDING SPECIALISTS',
     leadParagraph:
-      'Ranked among the best wedding decorators in Pondicherry, lak.decor & event maker creates grand marriage stage decorations, traditional temple Kalyana mandaps adorned with Madurai jasmine, and luxury outdoor wedding setups across Puducherry.',
+      'lak.decor & event maker offers wedding decoration in Pondicherry, from traditional temple Kalyana mandaps and jasmine garlands to floral marriage stages and outdoor venue setups. Explore our designs and discuss your venue, colours and event date with our team.',
     heroImage: '/assets/images/real/signature-royal-wedding-mandap.webp',
     targetKeywords: [
       'Wedding Decorators in Pondicherry',
@@ -164,13 +164,13 @@ export const localSeoPages: Record<string, LocalSeoPageData> = {
   'wedding-stage-decoration-pondicherry': {
     slug: 'wedding-stage-decoration-pondicherry',
     path: '/wedding-stage-decoration-pondicherry',
-    metaTitle: 'Wedding Stage Decorators in Pondicherry | Stage Decoration',
+    metaTitle: 'Stage Decoration in Pondicherry | Wedding Stages | lak.decor',
     metaDescription:
-      'Best wedding stage decorators in Pondicherry. Luxury floral mandaps, couple thrones, lighting & marriage backdrops in Puducherry. Call +91 95972 65450.',
-    h1: 'Wedding Stage Decorators in Pondicherry',
+      'Stage decoration in Pondicherry for weddings, receptions and engagements. Explore floral backdrops, mandaps and couple seating. Call +91 95972 65450.',
+    h1: 'Stage Decoration in Pondicherry for Weddings & Receptions',
     badge: 'STAGE ARTISTRY & MANDAP SPECIALISTS',
     leadParagraph:
-      'As leading wedding stage decorators in Pondicherry, lak.decor & event maker transforms marriage venues with breathtaking stage backdrops, traditional golden gopuram mandaps, 3D floral waves, and royal couple seating across Puducherry.',
+      'Plan your stage decoration in Pondicherry with lak.decor & event maker. Choose traditional golden mandaps, floral wedding backdrops or contemporary reception stages, with couple seating and lighting coordinated for your venue and celebration.',
     heroImage: '/assets/images/real/wedding-royal-golden-mandap.webp',
     targetKeywords: [
       'Wedding Stage Decoration in Pondicherry',

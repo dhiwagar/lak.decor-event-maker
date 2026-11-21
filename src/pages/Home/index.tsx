@@ -22,7 +22,7 @@ import {
   Flower2,
 } from 'lucide-react';
 import { siteConfig } from '../../data/siteConfig';
-import { TARGET_SEO_KEYWORDS_100 } from '../../data/seoKeywords';
+import { ALL_TARGET_KEYWORDS_100 } from '../../data/seoKeywords';
 import { HeroSection } from '../../components/common/HeroSection';
 import { GalleryGrid } from '../../components/gallery/GalleryGrid';
 import { TestimonialSlider } from '../../components/common/TestimonialSlider';
@@ -88,8 +88,9 @@ export const HomePage: React.FC = () => {
   return (
     <div className="overflow-hidden bg-[#FAF7F5]">
       <SEO
-        title="Wedding Decorators in Pondicherry"
-        description="Discover beautiful wedding, birthday, engagement and reception decorations in Pondicherry. Explore our event portfolio and plan your celebration with lak.decor & event maker."
+        title="Wedding & Stage Decoration in Pondicherry | lak.decor"
+        description="Wedding and stage decoration in Pondicherry by lak.decor. Explore floral mandaps, reception stages and real event photos. Call +91 95972 65450."
+        keywords={ALL_TARGET_KEYWORDS_100.join(', ')}
         canonical="/"
         image="/assets/images/real/signature-royal-wedding-mandap.webp"
         schema={getLocalBusinessSchema()}
@@ -400,7 +401,7 @@ export const HomePage: React.FC = () => {
                   <Gem className="w-6 h-6" />
                 </div>
                 <h3 className="text-xl font-serif font-bold text-[#231E26] mb-2">
-                  Wedding Stage Decoration
+                  Stage Decoration in Pondicherry
                 </h3>
                 <p className="text-xs sm:text-sm text-[#554E58] leading-relaxed mb-4">
                   Grand 20ft to 60ft stages featuring royal Maharaja couple seating, crystal chandeliers, warm 3000K video-calibrated lighting, and thematic floral framing.
@@ -550,78 +551,6 @@ export const HomePage: React.FC = () => {
             </div>
           </div>
 
-          {/* 100 Targeted Local SEO Keywords & Celebration Directory */}
-          <div className="mt-12 bg-white rounded-3xl p-6 sm:p-8 border border-stone-200/80 shadow-sm">
-            <div className="text-center max-w-3xl mx-auto mb-8">
-              <span className="text-xs font-bold tracking-[0.2em] uppercase text-[#88245D] block mb-2">
-                COMPLETE CELEBRATION DIRECTORY
-              </span>
-              <h3 className="text-2xl sm:text-3xl font-serif font-bold text-[#231E26]">
-                Popular Event &amp; Decoration Services in Pondicherry
-              </h3>
-              <p className="text-xs sm:text-sm text-stone-600 mt-2">
-                Find exactly what you need for your wedding, reception, birthday, or family ceremony across Puducherry.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {TARGET_SEO_KEYWORDS_100.map((cluster) => {
-                const getClusterLink = (id: string) => {
-                  switch (id) {
-                    case 'wedding-stage':
-                      return '/wedding-stage-decoration-pondicherry';
-                    case 'wedding-decorators':
-                      return '/wedding-decoration-pondicherry';
-                    case 'reception-engagement':
-                      return '/reception-decoration-pondicherry';
-                    case 'birthday-party':
-                      return '/birthday-decoration-pondicherry';
-                    case 'event-function':
-                      return '/event-decorators-pondicherry';
-                    case 'location-near-me':
-                    default:
-                      return '/wedding-decorators-pondicherry';
-                  }
-                };
-
-                return (
-                  <div
-                    key={cluster.id}
-                    className="p-5 rounded-2xl bg-[#FAF8F4] border border-stone-200/70 flex flex-col justify-between"
-                  >
-                    <div>
-                      <h4 className="text-sm font-serif font-bold text-[#231E26] mb-1.5 text-[#88245D]">
-                        {cluster.name.replace(/^\d+\.\s*/, '')}
-                      </h4>
-                      <p className="text-[11px] text-stone-500 mb-3.5 leading-snug">
-                        {cluster.description}
-                      </p>
-                      <div className="flex flex-wrap gap-1.5">
-                        {cluster.keywords.map((kw, idx) => (
-                          <Link
-                            key={idx}
-                            to={getClusterLink(cluster.id)}
-                            className="px-2.5 py-1 rounded-md bg-white border border-stone-200/80 text-[11px] font-medium text-stone-700 hover:border-[#88245D] hover:text-[#88245D] transition-colors"
-                          >
-                            {kw}
-                          </Link>
-                        ))}
-                      </div>
-                    </div>
-                    <div className="mt-4 pt-3 border-t border-stone-200/60 text-right">
-                      <Link
-                        to={getClusterLink(cluster.id)}
-                        className="text-xs font-bold text-[#88245D] inline-flex items-center gap-1 hover:gap-1.5 transition-all"
-                      >
-                        <span>Explore services</span>
-                        <ArrowRight className="w-3.5 h-3.5" />
-                      </Link>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
 
         </div>
       </section>
