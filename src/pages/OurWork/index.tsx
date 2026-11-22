@@ -29,7 +29,7 @@ export const OurWorkPage: React.FC = () => {
     <div className="min-h-screen bg-[#FAF8F4]">
       <SEO
         title="Our Work & Featured Projects | Event Decorators in Pondicherry"
-        description="Explore real event decoration case studies in Pondicherry: royal weddings, reception stages, outdoor lawn ceremonies, and milestone celebrations by lak.decor & event maker."
+        description="Explore real event decoration case studies in Pondicherry: royal weddings, reception stages, outdoor lawn ceremonies, and milestone celebrations by lakdecors and events."
         canonicalUrl="https://www.lakdecor.com/our-work"
         keywords="event decoration projects pondicherry, wedding stage case studies puducherry, lak decor portfolio"
         structuredData={[

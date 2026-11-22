@@ -50,7 +50,7 @@ export const ServicesPage: React.FC = () => {
   return (
     <div>
       <SEO
-        title="Event & Wedding Decoration Services in Pondicherry | lak.decor & event maker"
+        title="Event & Wedding Decoration Services in Pondicherry | lakdecors and events"
         description="Comprehensive decoration services in Pondicherry: luxury wedding mandaps, engagement stages, birthday theme backdrops, reception setups, and traditional flower decor across Puducherry."
         canonicalUrl="https://www.lakdecor.com/services"
         keywords="wedding decoration services pondicherry, event decorators pondicherry, reception stage decoration puducherry, birthday party decorators pondicherry"

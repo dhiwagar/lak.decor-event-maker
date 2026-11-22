@@ -74,7 +74,7 @@ export const Navbar: React.FC = () => {
           >
             <img
               src={logo}
-              alt="LAK Decors & Events"
+              alt="lakdecors and events"
               className="h-12 sm:h-14 w-auto max-w-[112px] object-contain group-hover:scale-[1.03] transition-transform"
             />
           </Link>
@@ -180,7 +180,7 @@ export const Navbar: React.FC = () => {
             {/* WhatsApp Green Pill */}
             <a
               href={`https://wa.me/91${siteConfig.whatsapp}?text=${encodeURIComponent(
-                'Hello lak.decor & event maker, I would like to enquire about event decoration.'
+                'Hello lakdecors and events, I would like to enquire about event decoration.'
               )}`}
               target="_blank"
               rel="noopener noreferrer"
@@ -212,7 +212,7 @@ export const Navbar: React.FC = () => {
             </a>
             <a
               href={`https://wa.me/91${siteConfig.whatsapp}?text=${encodeURIComponent(
-                'Hello lak.decor & event maker, I would like to enquire about event decoration.'
+                'Hello lakdecors and events, I would like to enquire about event decoration.'
               )}`}
               target="_blank"
               rel="noopener noreferrer"

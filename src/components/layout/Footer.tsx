@@ -30,7 +30,7 @@ export const Footer: React.FC = () => {
             <Link to="/" className="inline-flex items-center gap-3 group">
               <img
                 src={logo}
-                alt="LAK Decors & Events"
+                alt="lakdecors and events"
                 className="h-16 sm:h-20 w-auto max-w-[160px] object-contain group-hover:scale-[1.03] transition-transform"
               />
             </Link>
@@ -212,7 +212,7 @@ export const Footer: React.FC = () => {
 
               <a
                 href={`https://wa.me/91${siteConfig.whatsapp}?text=${encodeURIComponent(
-                  'Hello lak.decor & event maker, I would like to enquire about decor services.'
+                  'Hello lakdecors and events, I would like to enquire about decor services.'
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -290,7 +290,7 @@ export const Footer: React.FC = () => {
         {/* Bottom Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-stone-400 gap-4">
           <p>
-            &copy; {new Date().getFullYear()} lak.decor & event maker. All rights reserved.
+            &copy; {new Date().getFullYear()} lakdecors and events. All rights reserved.
           </p>
           <div className="flex items-center gap-1 text-stone-400">
             <span>Crafted with</span>

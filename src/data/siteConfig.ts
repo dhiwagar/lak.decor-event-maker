@@ -1,7 +1,7 @@
 import { SiteConfig } from '../types';
 
 export const siteConfig: SiteConfig = {
-  name: "lak.decor & event maker",
+  name: "lakdecors and events",
   tagline: "Turning Your Special Moments Into Timeless Memories",
   subTagline: "Exquisite wedding decorations, birthday celebrations, and custom event setups crafted with creativity, elegance, and love.",
   phone: "9597265450",

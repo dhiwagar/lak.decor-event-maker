@@ -88,8 +88,8 @@ export const HomePage: React.FC = () => {
   return (
     <div className="overflow-hidden bg-[#FAF7F5]">
       <SEO
-        title="Wedding & Stage Decoration in Pondicherry | lak.decor"
-        description="Wedding and stage decoration in Pondicherry by lak.decor. Explore floral mandaps, reception stages and real event photos. Call +91 95972 65450."
+        title="Wedding & Stage Decoration in Pondicherry | lakdecors and events"
+        description="Wedding and stage decoration in Pondicherry by lakdecors and events. Explore floral mandaps, reception stages and real event photos. Call +91 95972 65450."
         keywords={ALL_TARGET_KEYWORDS_100.join(', ')}
         canonical="/"
         image="/assets/images/real/signature-royal-wedding-mandap.webp"
@@ -125,7 +125,7 @@ export const HomePage: React.FC = () => {
                 >
                   <img
                     src="/assets/images/ai-hero-mandap.webp"
-                    alt="lak.decor & event maker celebration film preview"
+                    alt="lakdecors and events celebration film preview"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
                   <div className="absolute inset-0 bg-black/35 group-hover:bg-black/20 transition-colors flex items-center justify-center">
@@ -139,7 +139,7 @@ export const HomePage: React.FC = () => {
                 <div className="sm:col-span-7 space-y-4">
                   <div>
                     <span className="text-[10px] sm:text-xs font-bold tracking-[0.25em] text-[#88245D] block mb-1">
-                      lakdecors&events
+                      lakdecors and events
                     </span>
                     <h2 className="text-2xl sm:text-3xl font-serif font-bold text-[#231E26] leading-tight">
                       We Create <br />
@@ -365,7 +365,7 @@ export const HomePage: React.FC = () => {
               Premier Wedding Decorators in Pondicherry
             </h2>
             <p className="text-sm sm:text-base text-[#554E58] mt-3 leading-relaxed">
-              From majestic South Indian temple mandaps and modern 3D sculptural reception stages to romantic coastal beach setups along the ECR, <strong>lak.decor &amp; event maker</strong> is your trusted celebration styling partner.
+              From majestic South Indian temple mandaps and modern 3D sculptural reception stages to romantic coastal beach setups along the ECR, <strong>lakdecors and events</strong> is your trusted celebration styling partner.
             </p>
           </div>
 
@@ -593,7 +593,7 @@ export const HomePage: React.FC = () => {
 
             <a
               href={`https://wa.me/91${siteConfig.whatsapp}?text=${encodeURIComponent(
-                'Hello lak.decor & event maker, I would like to plan my upcoming celebration!'
+                'Hello lakdecors and events, I would like to plan my upcoming celebration!'
               )}`}
               target="_blank"
               rel="noopener noreferrer"

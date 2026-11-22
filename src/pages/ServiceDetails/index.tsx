@@ -64,8 +64,8 @@ export const ServiceDetailsPage: React.FC = () => {
   return (
     <div>
       <SEO
-        title={`${service.title} in Pondicherry | lak.decor & event maker`}
-        description={`${service.shortDescription} Premier event decoration services in Pondicherry & Puducherry by lak.decor & event maker.`}
+        title={`${service.title} in Pondicherry | lakdecors and events`}
+        description={`${service.shortDescription} Premier event decoration services in Pondicherry & Puducherry by lakdecors and events.`}
         canonicalUrl={`https://www.lakdecor.com/services/${service.slug}`}
         keywords={`${service.title.toLowerCase()} pondicherry, ${service.title.toLowerCase()} puducherry, stage decoration pondicherry, event decorators pondicherry`}
         structuredData={schemas}
@@ -225,7 +225,7 @@ export const ServiceDetailsPage: React.FC = () => {
                 </div>
                 <a
                   href={`https://wa.me/91${siteConfig.whatsapp}?text=${encodeURIComponent(
-                    `Hello lak.decor, I am interested in ${service.title}.`
+                    `Hello lakdecors and events, I am interested in ${service.title}.`
                   )}`}
                   target="_blank"
                   rel="noopener noreferrer"

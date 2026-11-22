@@ -9,7 +9,7 @@ export const FloatingWhatsApp: React.FC = () => {
   const whatsappUrl = useMemo(
     () =>
       `https://wa.me/91${siteConfig.whatsapp}?text=${encodeURIComponent(
-        'Hello lak.decor & event maker, I would like to enquire about event decoration for my upcoming celebration!'
+        'Hello lakdecors and events, I would like to enquire about event decoration for my upcoming celebration!'
       )}`,
     []
   );

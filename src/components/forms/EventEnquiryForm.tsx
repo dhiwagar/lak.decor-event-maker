@@ -86,7 +86,7 @@ export const EventEnquiryForm: React.FC<EventEnquiryFormProps> = ({
     if (!validate()) return;
 
     // Generate formatted WhatsApp message
-    const message = `*🌸 NEW EVENT DECOR ENQUIRY — lak.decor & event maker 🌸*
+    const message = `*🌸 NEW EVENT DECOR ENQUIRY — lakdecors and events 🌸*
 ----------------------------------------
 *Client Name:* ${formData.fullName}
 *Phone:* ${formData.phoneNumber}
@@ -98,7 +98,7 @@ export const EventEnquiryForm: React.FC<EventEnquiryFormProps> = ({
 *Special Wishes / Decor Concept:*
 ${formData.requirements || 'Standard bespoke theme consultation'}
 ----------------------------------------
-_Sent from lak.decor website enquiry form._`;
+_Sent from lakdecors and events website enquiry form._`;
 
     const encoded = encodeURIComponent(message);
     const targetUrl = `https://wa.me/91${siteConfig.whatsapp}?text=${encoded}`;

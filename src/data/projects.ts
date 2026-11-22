@@ -22,7 +22,7 @@ export const projectsData: ProjectItem[] = [
     guestCount: '1,200 Guests',
     challengesAndSolution: 'The ceremonial hall required a heavy structural canopy while maintaining zero obstruction for camera crews. We engineered a reinforced aluminum truss wrapped in floral garlands with balanced multi-point rigging.',
     testimonialQuote: {
-      quote: "lak.decor & event maker brought our dream wedding alive. Walking into the mandap took everyone's breath away — the scent of fresh jasmine and the golden temple finish was pure royalty.",
+      quote: "lakdecors and events brought our dream wedding alive. Walking into the mandap took everyone's breath away — the scent of fresh jasmine and the golden temple finish was pure royalty.",
       author: "Ananya & Arjun",
       role: "Bride & Groom",
     },
@@ -75,7 +75,7 @@ export const projectsData: ProjectItem[] = [
     guestCount: '250 Guests',
     challengesAndSolution: 'Creating organic balloon clusters that remain perfectly taut and glossy for 8 hours in coastal humidity. We used dual-layered high-grade latex balloons pre-treated with anti-oxidation coating.',
     testimonialQuote: {
-      quote: "The kids and parents were spellbound! The balloon cloud artistry and marquee lighting by lak.decor was truly world-class.",
+      quote: "The kids and parents were spellbound! The balloon cloud artistry and marquee lighting by lakdecors and events was truly world-class.",
       author: "Divya & Rajesh",
       role: "Parents of Sarvesh",
     },
@@ -101,7 +101,7 @@ export const projectsData: ProjectItem[] = [
     guestCount: '400 Guests',
     challengesAndSolution: 'Rigging a freestanding 12ft floral wreath on a lawn with soft turf without ground penetration. We engineered a concealed counterweighted steel base.',
     testimonialQuote: {
-      quote: "The floral ring looked heavenly in all our couple portraits and family pictures. The attention to detail from lak.decor was incredible.",
+      quote: "The floral ring looked heavenly in all our couple portraits and family pictures. The attention to detail from lakdecors and events was incredible.",
       author: "Siddharth & Meera",
       role: "Engaged Couple",
     },
@@ -153,7 +153,7 @@ export const projectsData: ProjectItem[] = [
     guestCount: '1,800 Guests',
     challengesAndSolution: 'Even tensioning across an 8,000 sq.ft canopy ceiling without visible wiring. We mapped 24 catenary support cables with micro-winches.',
     testimonialQuote: {
-      quote: "Stepping under that starlit ceiling felt like walking into another world. lak.decor created an architectural masterpiece.",
+      quote: "Stepping under that starlit ceiling felt like walking into another world. lakdecors and events created an architectural masterpiece.",
       author: "Dr. Vikram & Shweta",
       role: "Hosts",
     },

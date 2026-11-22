@@ -102,7 +102,7 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
   }, [startTransition]);
 
   const whatsappMessage = encodeURIComponent(
-    `Hello lak.decor & event maker, I would like to enquire about ${pageData.h1}. Please share your packages and availability.`
+    `Hello lakdecors and events, I would like to enquire about ${pageData.h1}. Please share your packages and availability.`
   );
 
   return (
@@ -281,7 +281,7 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
             badge="REAL CELEBRATIONS"
             title="Recent Setups In"
             highlightText="Pondicherry & Puducherry"
-            subtitle="Authentic event photographs crafted by lak.decor & event maker with 100% verified execution."
+            subtitle="Authentic event photographs crafted by lakdecors and events with 100% verified execution."
           />
 
           <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 touch-manipulation">

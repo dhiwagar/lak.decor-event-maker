@@ -7,7 +7,7 @@ const __dirname = path.dirname(__filename);
 const distDir = path.resolve(__dirname, '../dist');
 const rootDir = path.resolve(__dirname, '..');
 
-console.log('=== LAK.DECOR SEO VERIFICATION SUITE ===\n');
+console.log('=== lakdecors and events SEO VERIFICATION SUITE ===\n');
 
 let passCount = 0;
 let failCount = 0;

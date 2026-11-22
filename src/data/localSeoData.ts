@@ -30,13 +30,13 @@ export const localSeoPages: Record<string, LocalSeoPageData> = {
   'wedding-decoration-pondicherry': {
     slug: 'wedding-decoration-pondicherry',
     path: '/wedding-decoration-pondicherry',
-    metaTitle: 'Wedding Decoration in Pondicherry | lak.decor',
+    metaTitle: 'Wedding Decoration in Pondicherry | lakdecors and events',
     metaDescription:
       'Wedding decoration in Pondicherry with floral mandaps, traditional marriage stages and entrance decor. Explore our work and call +91 95972 65450.',
     h1: 'Wedding Decoration in Pondicherry',
     badge: 'PONDICHERRY WEDDING SPECIALISTS',
     leadParagraph:
-      'lak.decor & event maker offers wedding decoration in Pondicherry, from traditional temple Kalyana mandaps and jasmine garlands to floral marriage stages and outdoor venue setups. Explore our designs and discuss your venue, colours and event date with our team.',
+      'lakdecors and events offers wedding decoration in Pondicherry, from traditional temple Kalyana mandaps and jasmine garlands to floral marriage stages and outdoor venue setups. Explore our designs and discuss your venue, colours and event date with our team.',
     heroImage: '/assets/images/real/signature-royal-wedding-mandap.webp',
     targetKeywords: [
       'Wedding Decorators in Pondicherry',
@@ -141,7 +141,7 @@ export const localSeoPages: Record<string, LocalSeoPageData> = {
       {
         question: 'Who are the best wedding decorators in Pondicherry?',
         answer:
-          'lak.decor & event maker is recognized among the premier wedding decorators in Pondicherry, known for authentic South Indian temple mandaps, contemporary floral stages, and turnkey marriage event execution.',
+          'lakdecors and events is recognized among the premier wedding decorators in Pondicherry, known for authentic South Indian temple mandaps, contemporary floral stages, and turnkey marriage event execution.',
       },
       {
         question: 'How early should we book our wedding decoration in Pondicherry?',
@@ -164,13 +164,13 @@ export const localSeoPages: Record<string, LocalSeoPageData> = {
   'wedding-stage-decoration-pondicherry': {
     slug: 'wedding-stage-decoration-pondicherry',
     path: '/wedding-stage-decoration-pondicherry',
-    metaTitle: 'Stage Decoration in Pondicherry | Wedding Stages | lak.decor',
+    metaTitle: 'Stage Decoration in Pondicherry | Wedding Stages | lakdecors and events',
     metaDescription:
       'Stage decoration in Pondicherry for weddings, receptions and engagements. Explore floral backdrops, mandaps and couple seating. Call +91 95972 65450.',
     h1: 'Stage Decoration in Pondicherry for Weddings & Receptions',
     badge: 'STAGE ARTISTRY & MANDAP SPECIALISTS',
     leadParagraph:
-      'Plan your stage decoration in Pondicherry with lak.decor & event maker. Choose traditional golden mandaps, floral wedding backdrops or contemporary reception stages, with couple seating and lighting coordinated for your venue and celebration.',
+      'Plan your stage decoration in Pondicherry with lakdecors and events. Choose traditional golden mandaps, floral wedding backdrops or contemporary reception stages, with couple seating and lighting coordinated for your venue and celebration.',
     heroImage: '/assets/images/real/wedding-royal-golden-mandap.webp',
     targetKeywords: [
       'Wedding Stage Decoration in Pondicherry',
@@ -691,7 +691,7 @@ export const localSeoPages: Record<string, LocalSeoPageData> = {
     h1: 'Event Decorators in Pondicherry & Puducherry',
     badge: 'FULL-SERVICE EVENT DECORATION STUDIO',
     leadParagraph:
-      'From corporate gala dinners and product launches to traditional South Indian Valaikappu (baby shower) ceremonies and joyful Haldi swings, lak.decor & event maker provides end-to-end decor production across Pondicherry.',
+      'From corporate gala dinners and product launches to traditional South Indian Valaikappu (baby shower) ceremonies and joyful Haldi swings, lakdecors and events provides end-to-end decor production across Pondicherry.',
     heroImage: '/assets/images/real/banquet-hall-red-carpet-aisle.webp',
     targetKeywords: [
       'Event Decorators in Pondicherry',

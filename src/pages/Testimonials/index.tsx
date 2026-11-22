@@ -43,8 +43,8 @@ export const TestimonialsPage: React.FC = () => {
   return (
     <div>
       <SEO
-        title="Client Reviews & Testimonials | lak.decor & event maker Pondicherry"
-        description="Read real client testimonials and reviews for lak.decor & event maker. Trusted wedding and birthday party decoration specialists in Pondicherry & Puducherry."
+        title="Client Reviews & Testimonials | lakdecors and events Pondicherry"
+        description="Read real client testimonials and reviews for lakdecors and events. Trusted wedding and birthday party decoration specialists in Pondicherry & Puducherry."
         canonicalUrl="https://www.lakdecor.com/testimonials"
         keywords="wedding decorator reviews pondicherry, event decorator ratings puducherry, lak decor customer feedback"
         structuredData={[

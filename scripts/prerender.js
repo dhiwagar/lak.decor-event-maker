@@ -20,29 +20,29 @@ const routes = [
   // Core Routes
   {
     path: '',
-    title: 'Wedding & Stage Decoration in Pondicherry | lak.decor',
-    description: 'Wedding and stage decoration in Pondicherry by lak.decor. Explore floral mandaps, reception stages and real event photos. Call +91 95972 65450.',
+    title: 'Wedding & Stage Decoration in Pondicherry | lakdecors and events',
+    description: 'Wedding and stage decoration in Pondicherry by lakdecors and events. Explore floral mandaps, reception stages and real event photos. Call +91 95972 65450.',
     keywords: templateHtml.match(/<meta name="keywords" content="([^"]*)"/)?.[1] || '',
     image: '/assets/images/real/signature-royal-wedding-mandap.webp',
   },
   {
     path: 'about',
-    title: 'About Us | lak.decor & event maker | Wedding Decorators',
-    description: 'Learn about lak.decor, Pondicherry premier wedding & event decorators crafting bespoke luxury floral mandaps, reception stages & birthday setups.',
+    title: 'About Us | lakdecors and events | Wedding Decorators',
+    description: 'Learn about lakdecors and events, Pondicherry premier wedding & event decorators crafting bespoke luxury floral mandaps, reception stages & birthday setups.',
     keywords: 'about lak decor, wedding decorators pondicherry, event styling puducherry, luxury stage decorators',
     image: '/assets/images/ai-hero-mandap.webp',
   },
   {
     path: 'services',
-    title: 'Wedding & Event Decoration Services in Pondicherry | lak.decor',
+    title: 'Wedding & Event Decoration Services in Pondicherry | lakdecors and events',
     description: 'Decoration services in Pondicherry: luxury wedding mandaps, engagement stages, birthday theme backdrops, reception setups & flower decor.',
     keywords: 'wedding decoration services pondicherry, event decorators pondicherry, reception stage decoration puducherry, birthday party decorators pondicherry',
     image: '/assets/images/ai-reception-stage.webp',
   },
   {
     path: 'gallery',
-    title: 'Event & Wedding Decoration Gallery Pondicherry | lak.decor',
-    description: 'Browse our photo gallery of wedding mandaps, reception stages, birthday themes & flower decorations crafted in Pondicherry by lak.decor.',
+    title: 'Event & Wedding Decoration Gallery Pondicherry | lakdecors and events',
+    description: 'Browse our photo gallery of wedding mandaps, reception stages, birthday themes & flower decorations crafted in Pondicherry by lakdecors and events.',
     keywords: 'wedding decoration photos pondicherry, reception stage gallery puducherry, birthday stage photos pondicherry',
     image: '/assets/images/real/signature-royal-wedding-mandap.webp',
   },
@@ -56,14 +56,14 @@ const routes = [
   {
     path: 'testimonials',
     title: 'Client Reviews & Testimonials | Wedding Decorators Pondicherry',
-    description: 'Read real client testimonials for lak.decor & event maker. Trusted wedding and birthday party decoration specialists in Pondicherry & Puducherry.',
+    description: 'Read real client testimonials for lakdecors and events. Trusted wedding and birthday party decoration specialists in Pondicherry & Puducherry.',
     keywords: 'wedding decorator reviews pondicherry, event decorator ratings puducherry, lak decor customer feedback',
     image: '/assets/images/ai-reception-stage.webp',
   },
   {
     path: 'contact',
-    title: 'Contact Wedding & Event Decorators in Pondicherry | lak.decor',
-    description: 'Contact lak.decor for wedding, birthday & celebration decorations in Pondicherry. Studio at Ganapathichettikulam. Call +91 95972 65450.',
+    title: 'Contact Wedding & Event Decorators in Pondicherry | lakdecors and events',
+    description: 'Contact lakdecors and events for wedding, birthday & celebration decorations in Pondicherry. Studio at Ganapathichettikulam. Call +91 95972 65450.',
     keywords: 'contact wedding decorator pondicherry, book event decorator puducherry, ganapathichettikulam stage decorator',
     image: '/assets/images/ai-hero-mandap.webp',
   },
@@ -71,28 +71,28 @@ const routes = [
   // Dedicated Local SEO Routes for Pondicherry
   {
     path: 'wedding-decoration-pondicherry',
-    title: 'Wedding Decoration in Pondicherry | lak.decor',
+    title: 'Wedding Decoration in Pondicherry | lakdecors and events',
     description: 'Wedding decoration in Pondicherry with floral mandaps, traditional marriage stages and entrance decor. Explore our work and call +91 95972 65450.',
     keywords: 'Wedding Decoration in Pondicherry, Wedding Decorators in Pondicherry, Best Wedding Decorators in Pondicherry, Marriage Decoration in Pondicherry, Wedding Event Planner in Pondicherry',
     image: '/assets/images/real/signature-royal-wedding-mandap.webp',
   },
   {
     path: 'wedding-decorators-pondicherry',
-    title: 'Wedding Decoration in Pondicherry | lak.decor',
+    title: 'Wedding Decoration in Pondicherry | lakdecors and events',
     description: 'Wedding decoration in Pondicherry with floral mandaps, traditional marriage stages and entrance decor. Explore our work and call +91 95972 65450.',
     keywords: 'Wedding Decorators in Pondicherry, Best Wedding Decorators in Pondicherry, Wedding Decoration in Pondicherry',
     image: '/assets/images/real/signature-royal-wedding-mandap.webp',
   },
   {
     path: 'wedding-stage-decoration-pondicherry',
-    title: 'Stage Decoration in Pondicherry | Wedding Stages | lak.decor',
+    title: 'Stage Decoration in Pondicherry | Wedding Stages | lakdecors and events',
     description: 'Stage decoration in Pondicherry for weddings, receptions and engagements. Explore floral backdrops, mandaps and couple seating. Call +91 95972 65450.',
     keywords: 'Wedding Stage Decorators in Pondicherry, Wedding Stage Decoration in Pondicherry, Mandap Decoration in Pondicherry, Marriage Decoration in Pondicherry',
     image: '/assets/images/real/wedding-royal-golden-mandap.webp',
   },
   {
     path: 'wedding-stage-decorators-pondicherry',
-    title: 'Wedding Stage Decorators in Pondicherry | lak.decor',
+    title: 'Wedding Stage Decorators in Pondicherry | lakdecors and events',
     description: 'Stage decoration in Pondicherry for weddings, receptions and engagements. Explore floral backdrops, mandaps and couple seating. Call +91 95972 65450.',
     keywords: 'Wedding Stage Decorators in Pondicherry, Wedding Stage Decoration in Pondicherry, Stage Decorators Pondicherry',
     image: '/assets/images/real/wedding-royal-golden-mandap.webp',
@@ -136,70 +136,70 @@ const routes = [
   // Specific Service Routes
   {
     path: 'services/wedding-decorations',
-    title: 'Wedding Decorations in Pondicherry | lak.decor & event maker',
+    title: 'Wedding Decorations in Pondicherry | lakdecors and events',
     description: 'Grand royal mandaps, magnificent floral aisles, and bespoke wedding stage artistry crafted for unforgettable vows in Pondicherry.',
     keywords: 'wedding decorations pondicherry, royal wedding mandap, marriage stage puducherry',
     image: '/assets/images/real/signature-royal-wedding-mandap.webp',
   },
   {
     path: 'services/birthday-celebrations',
-    title: 'Birthday Celebrations in Pondicherry | lak.decor & event maker',
+    title: 'Birthday Celebrations in Pondicherry | lakdecors and events',
     description: 'Magical organic balloon installations, whimsical neon backdrops, and customized thematic worlds for milestone birthdays in Pondicherry.',
     keywords: 'birthday decorations pondicherry, balloon decorators puducherry, kids birthday stage',
     image: '/assets/images/real/birthday-sarvesh-balloon-clouds.webp',
   },
   {
     path: 'services/engagement-ceremonies',
-    title: 'Engagement Ceremonies in Pondicherry | lak.decor & event maker',
+    title: 'Engagement Ceremonies in Pondicherry | lakdecors and events',
     description: 'Romantic infinity floral rings, elegant pastel backdrops, and photogenic couple stages for ring ceremonies in Pondicherry.',
     keywords: 'engagement decorations pondicherry, ring ceremony puducherry, couple backdrop pondicherry',
     image: '/assets/images/real/engagement-infinity-floral-ring.webp',
   },
   {
     path: 'services/reception-decorations',
-    title: 'Reception Decorations in Pondicherry | lak.decor & event maker',
+    title: 'Reception Decorations in Pondicherry | lakdecors and events',
     description: 'Contemporary sculptural waves, cascading crystal chandeliers, and dynamic ambient lighting for evening wedding receptions in Pondicherry.',
     keywords: 'reception decorations pondicherry, evening reception stage puducherry, luxury stage backdrop',
     image: '/assets/images/real/reception-modern-petal-stage.webp',
   },
   {
     path: 'services/baby-shower-events',
-    title: 'Baby Shower Decorations in Pondicherry | lak.decor & event maker',
+    title: 'Baby Shower Decorations in Pondicherry | lakdecors and events',
     description: 'Gentle pastel palettes, traditional Valaikappu floral backdrops, cradle decor, and balloon arches celebrating new beginnings in Pondicherry.',
     keywords: 'baby shower decorations pondicherry, valaikappu stage decor puducherry, seemantham decoration pondicherry',
     image: '/assets/images/ai-baby-shower.webp',
   },
   {
     path: 'services/haldi-mehendi-decorations',
-    title: 'Haldi & Mehendi Decorations in Pondicherry | lak.decor & event maker',
+    title: 'Haldi & Mehendi Decorations in Pondicherry | lakdecors and events',
     description: 'Vibrant marigold yellow cascades, traditional garden swings, colorful drapery, and festive photo booths for pre-wedding rituals in Pondicherry.',
     keywords: 'haldi decoration pondicherry, mehendi stage decor puducherry, marigold yellow backdrop pondicherry',
     image: '/assets/images/ai-haldi-mehendi.webp',
   },
   {
     path: 'services/corporate-event-decorations',
-    title: 'Corporate Event Decorations in Pondicherry | lak.decor & event maker',
+    title: 'Corporate Event Decorations in Pondicherry | lakdecors and events',
     description: 'Sophisticated stage backdrops, branded podiums, LED video wall framing, and awards gala decor in Pondicherry.',
     keywords: 'corporate event decorators pondicherry, business conference stage puducherry, annual gala decor',
     image: '/assets/images/ai-corporate-banquet.webp',
   },
   {
     path: 'services/floral-decorations',
-    title: 'Floral Decorations in Pondicherry | lak.decor & event maker',
+    title: 'Floral Decorations in Pondicherry | lakdecors and events',
     description: 'Fresh exotic floral arches, fragrant jasmine garlands, botanical photo walls, and hanging floral chandeliers in Pondicherry.',
     keywords: 'flower decoration pondicherry, fresh flower stage puducherry, floral wedding arch',
     image: '/assets/images/real/wedding-grand-floral-chandelier.webp',
   },
   {
     path: 'services/anniversary-decorations',
-    title: 'Anniversary Decorations in Pondicherry | lak.decor & event maker',
+    title: 'Anniversary Decorations in Pondicherry | lakdecors and events',
     description: 'Intimate candlelit setups, silver and golden jubilee backdrops, and celebratory party decor in Pondicherry.',
     keywords: 'anniversary party decor pondicherry, 25th anniversary stage puducherry, 50th jubilee decor',
     image: '/assets/images/real/reception-modern-petal-stage.webp',
   },
   {
     path: 'services/custom-theme-decorations',
-    title: 'Custom Theme Decorations in Pondicherry | lak.decor & event maker',
+    title: 'Custom Theme Decorations in Pondicherry | lakdecors and events',
     description: 'Bespoke custom-crafted thematic installations, 3D prop fabrication, and dreamscape event production in Pondicherry.',
     keywords: 'custom theme decorators pondicherry, 3d prop design puducherry, bespoke stage design',
     image: '/assets/images/real/signature-royal-wedding-mandap.webp',
@@ -208,42 +208,42 @@ const routes = [
   // Project Case Study Routes
   {
     path: 'our-work/signature-royal-kalyana-mandap',
-    title: 'Signature Royal Kalyana Mandap Project | lak.decor & event maker Pondicherry',
+    title: 'Signature Royal Kalyana Mandap Project | lakdecors and events Pondicherry',
     description: 'Case study: Traditional Chettinad royal wedding mandap with handcrafted wooden pillars, brass kuthu vilakku, and fresh jasmine garlands in Pondicherry.',
     keywords: 'wedding mandap project pondicherry, traditional temple decor case study puducherry',
     image: '/assets/images/real/signature-royal-wedding-mandap.webp',
   },
   {
     path: 'our-work/sculptural-petal-wave-reception',
-    title: 'Sculptural Petal Wave Reception Project | lak.decor & event maker Pondicherry',
+    title: 'Sculptural Petal Wave Reception Project | lakdecors and events Pondicherry',
     description: 'Case study: Modern sculptural 3D wave reception stage with crystal chandeliers and ambient lighting at Accord Puducherry.',
     keywords: 'reception stage project pondicherry, luxury event decor case study puducherry',
     image: '/assets/images/real/reception-modern-petal-stage.webp',
   },
   {
     path: 'our-work/sarvesh-milestone-birthday',
-    title: 'Sarvesh Milestone Birthday Celebration | lak.decor & event maker Pondicherry',
+    title: 'Sarvesh Milestone Birthday Celebration | lakdecors and events Pondicherry',
     description: 'Case study: Whimsical hot air balloon clouds, organic pastel balloon arch, and neon backdrop at Shenbaga Hotel Pondicherry.',
     keywords: 'birthday celebration project pondicherry, balloon styling case study puducherry',
     image: '/assets/images/real/birthday-sarvesh-balloon-clouds.webp',
   },
   {
     path: 'our-work/infinity-floral-ring-engagement',
-    title: 'Infinity Floral Ring Engagement Ceremony | lak.decor & event maker Pondicherry',
+    title: 'Infinity Floral Ring Engagement Ceremony | lakdecors and events Pondicherry',
     description: 'Case study: Contemporary circular infinity floral halo stage with fairy lights at Promenade Beach Lawn, Pondicherry.',
     keywords: 'engagement stage project pondicherry, floral halo ceremony case study puducherry',
     image: '/assets/images/real/engagement-infinity-floral-ring.webp',
   },
   {
     path: 'our-work/garden-marigold-haldi-swing',
-    title: 'Garden Marigold Haldi Swing Ceremony | lak.decor & event maker Pondicherry',
+    title: 'Garden Marigold Haldi Swing Ceremony | lakdecors and events Pondicherry',
     description: 'Case study: Rustic yellow marigold floral grid wall with traditional wooden jhoola swing at Auroville Heritage Villa.',
     keywords: 'haldi decor project pondicherry, marigold swing case study puducherry',
     image: '/assets/images/real/haldi-marigold-traditional-swing.webp',
   },
   {
     path: 'our-work/starlit-canopy-grand-banquet',
-    title: 'Starlit Canopy Grand Banquet Gala | lak.decor & event maker Pondicherry',
+    title: 'Starlit Canopy Grand Banquet Gala | lakdecors and events Pondicherry',
     description: 'Case study: Luxury 10,000 fairy light celestial ceiling canopy and banquet decor at Sunway Manor Pondicherry.',
     keywords: 'banquet gala project pondicherry, fairy light canopy case study puducherry',
     image: '/assets/images/real/wedding-grand-floral-chandelier.webp',
@@ -291,7 +291,7 @@ for (const route of routes) {
   html = html.replace(/<meta\s+property=["']og:image:secure_url["']\s+content=["'].*?["']\s*\/?>/i,
     `<meta property="og:image:secure_url" content="${routeImage}" />`);
   html = html.replace(/<meta\s+property=["']og:image:alt["']\s+content=["'].*?["']\s*\/?>/i,
-    `<meta property="og:image:alt" content="${route.title} - lak.decor & event maker" />`);
+    `<meta property="og:image:alt" content="${route.title} - lakdecors and events" />`);
 
   // Twitter Card URL, Title, Desc, Image
   html = html.replace(/<meta\s+name=["']twitter:title["']\s+content=["'].*?["']\s*\/?>/i,
@@ -301,7 +301,7 @@ for (const route of routes) {
   html = html.replace(/<meta\s+name=["']twitter:image["']\s+content=["'].*?["']\s*\/?>/i,
     `<meta name="twitter:image" content="${routeImage}" />`);
   html = html.replace(/<meta\s+name=["']twitter:image:alt["']\s+content=["'].*?["']\s*\/?>/i,
-    `<meta name="twitter:image:alt" content="${route.title} - lak.decor & event maker" />`);
+    `<meta name="twitter:image:alt" content="${route.title} - lakdecors and events" />`);
 
   // Route-specific JSON-LD Schema Graph
   const routeSchema = {
@@ -311,7 +311,7 @@ for (const route of routes) {
         "@type": "WebSite",
         "@id": `${BASE_URL}/#website`,
         "url": `${BASE_URL}/`,
-        "name": "lak.decor & event maker",
+        "name": "lakdecors and events",
         "description": "Wedding and Event Decorators in Pondicherry",
         "publisher": { "@id": `${BASE_URL}/#organization` },
         "potentialAction": [
@@ -329,8 +329,8 @@ for (const route of routes) {
       {
         "@type": ["Organization", "LocalBusiness", "ProfessionalService"],
         "@id": `${BASE_URL}/#organization`,
-        "name": "lak.decor & event maker",
-        "alternateName": ["LAK Decors & Events", "lakdecor", "LAK Event Maker"],
+        "name": "lakdecors and events",
+        "alternateName": ["lakdecors and events", "lakdecor", "LAK Event Maker"],
         "url": `${BASE_URL}/`,
         "logo": {
           "@type": "ImageObject",
@@ -340,7 +340,7 @@ for (const route of routes) {
           "contentUrl": `${BASE_URL}/favicon-512.png`,
           "width": 512,
           "height": 512,
-          "caption": "lak.decor & event maker"
+          "caption": "lakdecors and events"
         },
         "image": { "@id": `${BASE_URL}/#logo` },
         "telephone": "+919597265450",
@@ -420,7 +420,7 @@ for (const route of routes) {
       <section style="margin: 2rem 0; background: #FFFFFF; border: 1px solid #E7E5E4; border-radius: 1rem; padding: 1.5rem;">
         <h2 style="font-size: 1.5rem; color: #7A245A; font-family: serif; margin-top: 0;">Premier Wedding Decorators in Pondicherry &amp; Puducherry</h2>
         <p style="color: #57534E; font-size: 0.9375rem; line-height: 1.6;">
-          <strong>lak.decor &amp; event maker</strong> provides wedding and stage decoration in Pondicherry, including traditional temple mandaps, floral marriage stages, reception backdrops and entrance decor across Puducherry, Cuddalore and Villupuram.
+          <strong>lakdecors and events</strong> provides wedding and stage decoration in Pondicherry, including traditional temple mandaps, floral marriage stages, reception backdrops and entrance decor across Puducherry, Cuddalore and Villupuram.
         </p>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 1rem;">
           <div style="border: 1px solid #F5F5F4; border-radius: 0.75rem; padding: 1rem; background: #FAF8F4;">
@@ -499,7 +499,7 @@ for (const route of routes) {
       <header style="padding: 1.25rem 2rem; border-bottom: 1px solid #E7E5E4; background: #FFFFFF;">
         <div style="max-width: 1280px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
           <a href="${BASE_URL}/" style="font-size: 1.25rem; font-family: serif; font-weight: bold; color: #7A245A; text-decoration: none;">
-            lak.decor &amp; event maker
+            lakdecors and events
           </a>
           <nav aria-label="Primary Navigation">
             <ul style="display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; font-size: 0.875rem; font-weight: 500; flex-wrap: wrap;">
@@ -551,7 +551,7 @@ for (const route of routes) {
       <footer style="background: #1C1917; color: #D6D3D1; padding: 3rem 1.5rem; margin-top: 4rem;">
         <div style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem;">
           <div>
-            <h3 style="color: #FFFFFF; font-size: 1.125rem; margin-top: 0; font-family: serif;">lak.decor &amp; event maker</h3>
+            <h3 style="color: #FFFFFF; font-size: 1.125rem; margin-top: 0; font-family: serif;">lakdecors and events</h3>
             <p style="font-size: 0.875rem; color: #A8A29E; line-height: 1.6;">Premium wedding mandaps, reception stages, and milestone birthday decorations in Pondicherry, Puducherry, Cuddalore, and Villupuram.</p>
           </div>
           <div>
@@ -574,7 +574,7 @@ for (const route of routes) {
           </div>
         </div>
         <div style="max-width: 1280px; margin: 2rem auto 0; padding-top: 1.5rem; border-top: 1px solid #292524; font-size: 0.75rem; color: #78716C; text-align: center;">
-          &copy; 2026 lak.decor &amp; event maker. All rights reserved. Ganapathichettikulam, Pondicherry.
+          &copy; 2026 lakdecors and events. All rights reserved. Ganapathichettikulam, Pondicherry.
         </div>
       </footer>
     </div>

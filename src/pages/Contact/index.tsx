@@ -21,8 +21,8 @@ export const ContactPage: React.FC = () => {
   return (
     <div>
       <SEO
-        title="Contact Wedding & Event Decorators in Pondicherry | lak.decor & event maker"
-        description="Get in touch with lak.decor & event maker for wedding, birthday, and celebration decorations in Pondicherry. Studio at Ganapathichettikulam. Call +91 95972 65450 or book via WhatsApp."
+        title="Contact Wedding & Event Decorators in Pondicherry | lakdecors and events"
+        description="Get in touch with lakdecors and events for wedding, birthday, and celebration decorations in Pondicherry. Studio at Ganapathichettikulam. Call +91 95972 65450 or book via WhatsApp."
         canonicalUrl="https://www.lakdecor.com/contact"
         keywords="contact wedding decorator pondicherry, book event decorator puducherry, ganapathichettikulam stage decorator"
         structuredData={[
@@ -62,7 +62,7 @@ export const ContactPage: React.FC = () => {
                     GANAPATHICHETTIKULAM STUDIO
                   </span>
                   <h3 className="text-2xl font-serif font-medium text-[#29251F]">
-                    lak.decor & event maker
+                    lakdecors and events
                   </h3>
                   <p className="text-xs text-stone-500 mt-1">
                     Bespoke Wedding & Event Decoration Studio
@@ -89,7 +89,7 @@ export const ContactPage: React.FC = () => {
                   {/* WhatsApp */}
                   <a
                     href={`https://wa.me/91${siteConfig.whatsapp}?text=${encodeURIComponent(
-                      'Hello lak.decor & event maker, I would like to enquire about decor services.'
+                      'Hello lakdecors and events, I would like to enquire about decor services.'
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -182,7 +182,7 @@ export const ContactPage: React.FC = () => {
               {/* Quick Map Embed Container */}
               <div className="rounded-3xl overflow-hidden shadow-lg border border-stone-200/80 h-64 bg-stone-100">
                 <iframe
-                  title="lak.decor Studio Location"
+                  title="lakdecors and events Studio Location"
                   src={siteConfig.googleMapsEmbedUrl}
                   width="100%"
                   height="100%"

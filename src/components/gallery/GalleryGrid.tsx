@@ -94,7 +94,7 @@ export const GalleryGrid: React.FC<GalleryGridProps> = ({
               <div className="relative h-72 sm:h-80 overflow-hidden bg-stone-100">
                 <img
                   src={item.image}
-                  alt={`${item.title} - ${item.categoryLabel} Decoration in ${item.location || 'Pondicherry'} | lak.decor`}
+                  alt={`${item.title} - ${item.categoryLabel} Decoration in ${item.location || 'Pondicherry'} | lakdecors and events`}
                   className="w-full h-full object-cover object-center transform transition-transform duration-500 ease-out group-hover:scale-105"
                   loading="lazy"
                   decoding="async"

@@ -30,12 +30,12 @@ export const SEO: React.FC<SEOProps> = ({
   noindex = false,
 }) => {
   const fullTitle = title
-    ? (title.includes('lak.decor') || title.includes(siteConfig.name) ? title : `${title} | ${siteConfig.name}`)
+    ? (title.includes(siteConfig.name) ? title : `${title} | ${siteConfig.name}`)
     : `Wedding Decorators in Pondicherry | ${siteConfig.name}`;
 
   const metaDescription =
     description ||
-    'Discover exquisite wedding decorations, royal mandap designs, birthday balloon setups, and bespoke event styling in Pondicherry by lak.decor & event maker. Call +91 95972 65450.';
+    'Discover exquisite wedding decorations, royal mandap designs, birthday balloon setups, and bespoke event styling in Pondicherry by lakdecors and events. Call +91 95972 65450.';
 
   const targetCanonical = canonicalUrl || canonical;
   const resolvedCanonicalUrl = targetCanonical

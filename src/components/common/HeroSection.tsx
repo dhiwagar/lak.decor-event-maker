@@ -104,7 +104,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onVideoClick }) => {
               {/* Category Tag */}
               <div>
                 <span className="text-[11px] sm:text-xs font-bold tracking-[0.25em] uppercase text-[#88245D]">
-                  WEDDING DECORATORS IN PONDICHERRY • LAK.DECOR
+                  WEDDING DECORATORS IN PONDICHERRY • lakdecors and events
                 </span>
               </div>
 
@@ -177,7 +177,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onVideoClick }) => {
               <div className="w-full h-full relative overflow-hidden lg:rounded-l-[140px] shadow-inner bg-stone-900">
                 <img
                   src="/assets/images/ai-hero-mandap.webp"
-                  alt="Luxury Royal Indian Wedding Stage Mandap Decoration - lak.decor & event maker"
+                  alt="Luxury Royal Indian Wedding Stage Mandap Decoration - lakdecors and events"
                   className="w-full h-full object-cover object-center transform scale-102 hover:scale-105 transition-transform duration-1000"
                 />
 

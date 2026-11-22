@@ -36,7 +36,7 @@ export const galleryItems: GalleryItem[] = [
     categoryLabel: 'Weddings',
     image: '/assets/images/real/signature-royal-wedding-mandap.webp',
     aspect: 'wide',
-    caption: 'Grand South Indian temple mandap with hand-carved golden pillars, marigold garlands, and royal couple seating by lak.decor & event maker.',
+    caption: 'Grand South Indian temple mandap with hand-carved golden pillars, marigold garlands, and royal couple seating by lakdecors and events.',
     location: 'Pondicherry',
   },
   {

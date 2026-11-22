@@ -43,7 +43,7 @@ async function processDirectory(dirPath) {
           <text x="${width / 2}" y="${pillY + pillHeight * 0.36}" 
                 text-anchor="middle" dominant-baseline="middle" 
                 font-family="Arial, Helvetica, sans-serif" font-size="${Math.round(fontSize * 0.44)}" font-weight="600" 
-                letter-spacing="2.5" fill="#E8D8B8" fill-opacity="0.95">LAK.DECOR &amp; EVENT MAKER</text>
+                letter-spacing="2.5" fill="#E8D8B8" fill-opacity="0.95">lakdecors and events</text>
 
           <!-- URL Watermark -->
           <text x="${width / 2}" y="${pillY + pillHeight * 0.72}" 

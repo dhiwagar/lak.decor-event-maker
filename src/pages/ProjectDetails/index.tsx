@@ -36,7 +36,7 @@ export const ProjectDetailsPage: React.FC = () => {
   return (
     <div>
       <SEO
-        title={`${project.title} | lak.decor & event maker Pondicherry`}
+        title={`${project.title} | lakdecors and events Pondicherry`}
         description={`${project.concept.slice(0, 155)}... Event decoration case study in Pondicherry.`}
         canonicalUrl={`https://www.lakdecor.com/our-work/${project.slug}`}
         keywords={`${project.title.toLowerCase()}, wedding decorators pondicherry, event decoration puducherry`}
@@ -192,7 +192,7 @@ export const ProjectDetailsPage: React.FC = () => {
                   </Link>
                   <a
                     href={`https://wa.me/91${siteConfig.whatsapp}?text=${encodeURIComponent(
-                      `Hello lak.decor, I was looking at the ${project.title} setup and would like to know more.`
+                      `Hello lakdecors and events, I was looking at the ${project.title} setup and would like to know more.`
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"

@@ -8,7 +8,7 @@ export const getLocalBusinessSchema = () => {
     '@type': ['LocalBusiness', 'ProfessionalService'],
     '@id': `${BASE_URL}/#localbusiness`,
     name: siteConfig.name,
-    alternateName: ['LAK Decors & Events', 'lakdecor', 'LAK Event Maker'],
+    alternateName: ['lakdecors and events', 'lakdecor', 'LAK Event Maker'],
     description:
       'Premier wedding and event decoration studio based in Pondicherry. Specializing in royal temple Kalyana mandaps, luxury reception stages, milestone birthdays, floral arches, and theme decorations across Puducherry and Tamil Nadu.',
     url: BASE_URL,
@@ -218,7 +218,7 @@ export const getFullSiteGraphSchema = (options?: {
   const pageTitle = options?.pageTitle || `Wedding Decorators in Pondicherry | ${siteConfig.name}`;
   const pageDescription =
     options?.pageDescription ||
-    'Discover exquisite wedding, birthday, engagement & reception decorations in Pondicherry. Explore our luxury portfolio & plan your event with lak.decor.';
+    'Discover exquisite wedding, birthday, engagement & reception decorations in Pondicherry. Explore our luxury portfolio & plan your event with lakdecors and events.';
   const breadcrumbs = options?.breadcrumbs || [{ name: 'Home', url: `${BASE_URL}/` }];
 
   return {
@@ -249,7 +249,7 @@ export const getFullSiteGraphSchema = (options?: {
         '@type': ['Organization', 'LocalBusiness', 'ProfessionalService'],
         '@id': `${BASE_URL}/#organization`,
         name: siteConfig.name,
-        alternateName: ['LAK Decors & Events', 'lakdecor', 'LAK Event Maker'],
+        alternateName: ['lakdecors and events', 'lakdecor', 'LAK Event Maker'],
         url: `${BASE_URL}/`,
         logo: {
           '@type': 'ImageObject',

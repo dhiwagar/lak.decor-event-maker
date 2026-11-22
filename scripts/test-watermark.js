@@ -30,7 +30,7 @@ async function testWatermark() {
       <text x="${width / 2}" y="${pillY + fontSize * 0.9}" 
             text-anchor="middle" dominant-baseline="middle" 
             font-family="Arial, Helvetica, sans-serif" font-size="${Math.round(fontSize * 0.42)}" font-weight="600" 
-            letter-spacing="3" fill="#D4AF37" fill-opacity="0.95">LAK.DECOR &amp; EVENT MAKER</text>
+            letter-spacing="3" fill="#D4AF37" fill-opacity="0.95">lakdecors and events</text>
 
       <!-- URL Watermark -->
       <text x="${width / 2}" y="${pillY + fontSize * 1.85}" 

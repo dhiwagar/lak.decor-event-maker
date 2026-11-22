@@ -49,8 +49,8 @@ export const AboutPage: React.FC = () => {
   return (
     <div>
       <SEO
-        title="About Us | lak.decor & event maker | Wedding Decorators in Pondicherry"
-        description="Learn about lak.decor & event maker, Pondicherry's premier wedding and event decorators. Crafting bespoke luxury floral mandaps, reception stages, and birthday setups across Puducherry."
+        title="About Us | lakdecors and events | Wedding Decorators in Pondicherry"
+        description="Learn about lakdecors and events, Pondicherry's premier wedding and event decorators. Crafting bespoke luxury floral mandaps, reception stages, and birthday setups across Puducherry."
         canonicalUrl="https://www.lakdecor.com/about"
         keywords="about lak decor, wedding decorators pondicherry, event styling puducherry, luxury stage decorators"
         structuredData={[
@@ -65,7 +65,7 @@ export const AboutPage: React.FC = () => {
       <PageBanner
         title="Our Story & Creative Philosophy"
         subtitle="Crafting extraordinary, emotionally resonant celebratory spaces where tradition blossoms into modern luxury."
-        badge="lakdecors&events"
+        badge="lakdecors and events"
         badgeClassName="normal-case"
         image="/assets/images/ai-hero-mandap.webp"
         breadcrumbs={[{ label: 'About Us' }]}
@@ -81,7 +81,7 @@ export const AboutPage: React.FC = () => {
                 <div className="rounded-3xl overflow-hidden shadow-xl h-64 sm:h-80">
                   <img
                     src="/assets/images/real/signature-royal-wedding-mandap.webp"
-                    alt="Floral Mandap Artistry by lak.decor & event maker"
+                    alt="Floral Mandap Artistry by lakdecors and events"
                     className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
                   />
                 </div>
@@ -108,7 +108,7 @@ export const AboutPage: React.FC = () => {
                 <div className="rounded-3xl overflow-hidden shadow-xl h-64 sm:h-80">
                   <img
                     src="/assets/images/real/reception-modern-petal-stage.webp"
-                    alt="Celebration Decor by lak.decor & event maker"
+                    alt="Celebration Decor by lakdecors and events"
                     className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
                   />
                 </div>
@@ -128,7 +128,7 @@ export const AboutPage: React.FC = () => {
               </h2>
 
               <p className="text-base text-stone-600 font-light leading-relaxed">
-                At <strong>lak.decor & event maker</strong>, we view event
+                At <strong>lakdecors and events</strong>, we view event
                 decoration not as mere ornamentation, but as spatial storytelling.
                 Whether it is the auspicious scent of Madurai malli swaying from a
                 traditional wedding mandap or the joyful colors of a pastel
