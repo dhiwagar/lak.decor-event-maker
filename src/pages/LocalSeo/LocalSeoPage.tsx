@@ -123,7 +123,7 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
         badge={pageData.badge}
         image={pageData.heroImage}
         breadcrumbs={[
-          { label: 'Home', path: '/' },
+          { label: 'Services', path: '/services' },
           { label: 'Pondicherry Services' },
         ]}
       />
@@ -148,7 +148,7 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
 
             <div className="flex items-center gap-3">
               <a
-                href={`tel:${siteConfig.phone}`}
+                href={`tel:+91${siteConfig.phone}`}
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-stone-300 text-xs sm:text-sm font-semibold text-[#29251F] hover:border-[#7A245A] hover:text-[#7A245A] transition-colors bg-white shadow-xs"
               >
                 <Phone className="w-4 h-4 text-[#B18B59]" />
@@ -431,7 +431,7 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
               <a
-                href={`tel:${siteConfig.phone}`}
+                href={`tel:+91${siteConfig.phone}`}
                 className="px-5 py-2.5 rounded-full bg-[#FAF8F4] border border-stone-300 text-xs font-semibold text-[#29251F] hover:border-[#7A245A] hover:text-[#7A245A] transition-colors"
               >
                 Call +91 95972 65450

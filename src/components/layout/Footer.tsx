@@ -84,7 +84,7 @@ export const Footer: React.FC = () => {
             <div className="p-4 rounded-xl bg-stone-900/80 border border-stone-800/80 max-w-sm">
               <div className="flex items-center gap-2 text-amber-300 text-xs font-semibold mb-1">
                 <ShieldCheck className="w-4 h-4" />
-                <span>100% On-Time Execution Guarantee</span>
+                <span>Decoration Planning & Coordination</span>
               </div>
               <p className="text-xs text-stone-400">
                 Over 500+ events decorated with a 98% client delight record.
@@ -200,7 +200,7 @@ export const Footer: React.FC = () => {
             </h4>
             <div className="space-y-4 text-sm">
               <a
-                href={`tel:${siteConfig.phone}`}
+                href={`tel:+91${siteConfig.phone}`}
                 className="flex items-start gap-3 hover:text-white transition-colors group"
               >
                 <Phone className="w-4 h-4 text-[#B18B59] mt-1 flex-shrink-0 group-hover:scale-110 transition-transform" />
@@ -239,7 +239,7 @@ export const Footer: React.FC = () => {
               <div className="flex items-start gap-3 text-stone-400">
                 <MapPin className="w-4 h-4 text-[#B18B59] mt-1 flex-shrink-0" />
                 <p className="text-xs leading-relaxed">
-                  {siteConfig.address.line1}, {siteConfig.address.city},{' '}
+                  {siteConfig.address.line1}, {siteConfig.address.line2}, {siteConfig.address.city},{' '}
                   {siteConfig.address.state} - {siteConfig.address.pincode}
                 </p>
               </div>

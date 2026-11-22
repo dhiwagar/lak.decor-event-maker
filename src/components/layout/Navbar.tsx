@@ -169,7 +169,7 @@ export const Navbar: React.FC = () => {
           <div className="hidden xl:flex items-center gap-2.5 flex-shrink-0">
             {/* Phone Pill */}
             <a
-              href={`tel:${siteConfig.phone}`}
+              href={`tel:+91${siteConfig.phone}`}
               className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold text-[#231E26] bg-white border border-stone-200/90 hover:border-[#B18B59] hover:text-[#7A245A] transition-all shadow-sm whitespace-nowrap flex-shrink-0"
               title="Call Studio"
             >
@@ -204,7 +204,7 @@ export const Navbar: React.FC = () => {
           {/* Mobile & Tablet Hamburger Button (Active below 1280px to guarantee zero wrapping) */}
           <div className="flex items-center gap-2 xl:hidden flex-shrink-0">
             <a
-              href={`tel:${siteConfig.phone}`}
+              href={`tel:+91${siteConfig.phone}`}
               className="p-2 rounded-full bg-white border border-stone-200 text-[#7A245A] shadow-sm flex-shrink-0"
               aria-label="Call Now"
             >
@@ -264,7 +264,7 @@ export const Navbar: React.FC = () => {
                   Direct Decor Specialist Hotline:
                 </p>
                 <a
-                  href={`tel:${siteConfig.phone}`}
+                  href={`tel:+91${siteConfig.phone}`}
                   className="text-base font-semibold text-[#7A245A] flex items-center gap-2"
                 >
                   <Phone className="w-4 h-4" />

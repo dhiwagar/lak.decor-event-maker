@@ -382,7 +382,7 @@ export const HomePage: React.FC = () => {
                   Wedding Decoration in Pondicherry
                 </h3>
                 <p className="text-xs sm:text-sm text-[#554E58] leading-relaxed mb-4">
-                  Traditional Chettinad carved gopuram mandaps, authentic brass kuthu vilakku, sacred banana tree entrances, and 100% fresh Madurai jasmine garlands for memorable vows.
+                  Explore traditional mandaps, carved pillars, floral garlands and entrance ideas. Discuss the ceremony layout and your preferred decoration style.
                 </p>
               </div>
               <Link
@@ -404,7 +404,7 @@ export const HomePage: React.FC = () => {
                   Stage Decoration in Pondicherry
                 </h3>
                 <p className="text-xs sm:text-sm text-[#554E58] leading-relaxed mb-4">
-                  Grand 20ft to 60ft stages featuring royal Maharaja couple seating, crystal chandeliers, warm 3000K video-calibrated lighting, and thematic floral framing.
+                  Compare temple-inspired stages, floral backdrops and couple seating. Plan the scale and lighting around your hall dimensions.
                 </p>
               </div>
               <Link
@@ -426,7 +426,7 @@ export const HomePage: React.FC = () => {
                   Floral Wedding Decoration
                 </h3>
                 <p className="text-xs sm:text-sm text-[#554E58] leading-relaxed mb-4">
-                  Cold-storage fresh blooms direct from Madurai, Bangalore, and Ooty. Hanging botanical canopies, rose arches, and water urli displays crafted for coastal freshness.
+                  Explore floral canopies, garlands and arches. Discuss colour choices, flower availability and the venue setting with our team.
                 </p>
               </div>
               <Link
@@ -518,27 +518,16 @@ export const HomePage: React.FC = () => {
                     Our Service Locations
                   </h4>
                   <p className="text-xs text-stone-500 mt-1">
-                    Serving all of Puducherry &amp; surrounding wedding destinations.
+                    Share your venue address to confirm availability and travel arrangements.
                   </p>
                 </div>
               </div>
 
               <div className="lg:col-span-8 flex flex-wrap gap-2 text-xs font-medium text-stone-600">
                 {[
-                  'Pondicherry City',
-                  'White Town (French Quarter)',
-                  'Lawspet',
-                  'Mudaliarpet',
-                  'Ariyankuppam',
-                  'Villianur',
-                  'Oulgaret',
-                  'Kalapet',
-                  'ECR Beach Resorts',
-                  'Muthialpet',
+                  'Pondicherry / Puducherry',
                   'Cuddalore',
                   'Villupuram',
-                  'Tindivanam',
-                  'Chennai ECR Corridor',
                 ].map((loc) => (
                   <span
                     key={loc}

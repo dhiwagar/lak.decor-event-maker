@@ -72,7 +72,7 @@ export const ContactPage: React.FC = () => {
                 <div className="space-y-4 pt-2 border-t border-stone-100 text-sm">
                   {/* Phone */}
                   <a
-                    href={`tel:${siteConfig.phone}`}
+                    href={`tel:+91${siteConfig.phone}`}
                     className="flex items-start gap-3 text-stone-700 hover:text-[#7A245A] transition-colors group"
                   >
                     <div className="w-9 h-9 rounded-xl bg-[#FAF8F4] border border-stone-200 text-[#7A245A] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">

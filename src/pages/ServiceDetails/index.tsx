@@ -216,7 +216,7 @@ export const ServiceDetailsPage: React.FC = () => {
                     Have questions? Call directly:
                   </span>
                   <a
-                    href={`tel:${siteConfig.phone}`}
+                    href={`tel:+91${siteConfig.phone}`}
                     className="text-base font-serif font-semibold text-white hover:text-amber-200 flex items-center gap-1.5"
                   >
                     <Phone className="w-4 h-4 text-[#B18B59]" />

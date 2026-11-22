@@ -141,7 +141,7 @@ export const ProjectDetailsPage: React.FC = () => {
               <div className="bg-[#F6F1EA] rounded-3xl p-6 sm:p-8 border border-stone-200">
                 <h3 className="text-xl font-serif font-medium text-[#29251F] mb-3 flex items-center gap-2">
                   <Sparkles className="w-5 h-5 text-[#B18B59]" />
-                  Production Engineering & Execution Highlights
+                  Planning a Similar Design
                 </h3>
                 <p className="text-sm text-stone-600 font-light leading-relaxed">
                   {project.challengesAndSolution}

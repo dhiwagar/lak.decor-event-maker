@@ -49,7 +49,7 @@ The two wedding alias URLs and five overlapping service URLs remain usable. Thei
 
 Existing published information was retained: lak.decor & event maker; +91 95972 65450; dhivakar234@gmail.com; 52, SH 49, Ellaitharisu, Ganapathichettikulam, Pondicherry, Tamil Nadu 605014. Website copy and schema use this shared configuration. Pondicherry and Puducherry are treated as two names for the same primary market, rather than two separate service-area cities. Cuddalore and Villupuram enquiries are covered without creating location-variant pages; availability/travel must be confirmed for the actual venue.
 
-These details come from the existing repository and published website, not independent ownership or address verification. Owner confirmation was requested. The locality/state pairing, storefront eligibility, operating hours and precise map pin should be checked against the real business records and Google Business Profile. No new coordinates, opening-hours schema, prices, ratings or review counts were inferred. No GBP or Search Console account changes were made.
+The owner confirmed the existing phone/address in this conversation. Those fields are retained consistently in the footer, contact page and schema. Email, hours and other claims were not separately confirmed. The locality/state pairing, storefront eligibility, operating hours and precise map pin should be checked against the real business records and Google Business Profile. No new coordinates, opening-hours schema, prices, ratings or review counts were inferred. No GBP or Search Console account changes were made.
 
 ## Verification
 

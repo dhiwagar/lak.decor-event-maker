@@ -1,6 +1,6 @@
 ﻿import fs from 'node:fs';
 import assert from 'node:assert/strict';
-import { chromium } from '@playwright/test';
+import { chromium, expect } from '@playwright/test';
 import { startPreview } from './preview-server.js';
 const routes=JSON.parse(fs.readFileSync('dist/seo-routes.json','utf8'));
 const {server,url}=await startPreview();
@@ -30,11 +30,11 @@ try {
   await page.getByRole('button',{name:'Birthdays',exact:true}).click();
   assert.ok((await page.locator('main img').count())>1);
   await page.locator('main img').nth(1).click();
-  assert.ok(await page.locator('body').innerText());
+  await expect(page.getByRole('button',{name:'Close Lightbox'})).toBeVisible();
   await page.keyboard.press('Escape');
   await page.goto(url+'/wedding-decoration-pondicherry',{waitUntil:'networkidle'});
   const faq=page.locator('button[aria-controls^="faq-answer-"]').nth(1);
-  await faq.click();assert.equal(await faq.getAttribute('aria-expanded'),'true');
+  await faq.click();await expect(faq).toHaveAttribute('aria-expanded','true');
   await page.getByRole('link',{name:'Explore the Event Photo Gallery',exact:false}).click();
   await page.waitForURL(url+'/gallery');
   await page.waitForFunction(()=>document.title.includes('Gallery'));
