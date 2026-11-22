@@ -138,8 +138,8 @@ export const HomePage: React.FC = () => {
                 {/* About copy & numbers on right */}
                 <div className="sm:col-span-7 space-y-4">
                   <div>
-                    <span className="text-[10px] sm:text-xs font-bold tracking-[0.25em] uppercase text-[#88245D] block mb-1">
-                      ABOUT LAK.DECOR & EVENT MAKER
+                    <span className="text-[10px] sm:text-xs font-bold tracking-[0.25em] text-[#88245D] block mb-1">
+                      lakdecors&events
                     </span>
                     <h2 className="text-2xl sm:text-3xl font-serif font-bold text-[#231E26] leading-tight">
                       We Create <br />

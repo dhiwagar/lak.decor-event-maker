@@ -8,6 +8,7 @@ interface PageBannerProps {
   title: string;
   subtitle: string;
   badge?: string;
+  badgeClassName?: string;
   image?: string;
   breadcrumbs?: { label: string; path?: string }[];
 }
@@ -16,6 +17,7 @@ export const PageBanner: React.FC<PageBannerProps> = ({
   title,
   subtitle,
   badge = 'LAK.DECOR & EVENT MAKER',
+  badgeClassName = 'uppercase',
   image = 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=80',
   breadcrumbs = [],
 }) => {
@@ -60,7 +62,7 @@ export const PageBanner: React.FC<PageBannerProps> = ({
 
         {/* Small Tag */}
         <ScrollReveal y={15}>
-          <span className="inline-block px-4 py-1 rounded-full text-xs font-semibold tracking-[0.25em] uppercase text-amber-200 bg-white/10 backdrop-blur-md border border-white/15 mb-4">
+          <span className={`inline-block px-4 py-1 rounded-full text-xs font-semibold tracking-[0.25em] ${badgeClassName} text-amber-200 bg-white/10 backdrop-blur-md border border-white/15 mb-4`}>
             {badge}
           </span>
         </ScrollReveal>

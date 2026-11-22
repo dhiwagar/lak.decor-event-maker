@@ -65,7 +65,8 @@ export const AboutPage: React.FC = () => {
       <PageBanner
         title="Our Story & Creative Philosophy"
         subtitle="Crafting extraordinary, emotionally resonant celebratory spaces where tradition blossoms into modern luxury."
-        badge="ABOUT LAK.DECOR & EVENT MAKER"
+        badge="lakdecors&events"
+        badgeClassName="normal-case"
         image="/assets/images/ai-hero-mandap.webp"
         breadcrumbs={[{ label: 'About Us' }]}
       />
