@@ -18,9 +18,9 @@ import { TestimonialsPage } from './pages/Testimonials';
 import { ContactPage } from './pages/Contact';
 import { LocalSeoPage } from './pages/LocalSeo/LocalSeoPage';
 
-export const App: React.FC = () => {
+export const AppContent: React.FC = () => {
   return (
-    <Router>
+    <>
       <ScrollToTop />
       <div className="min-h-screen flex flex-col bg-[#FAF8F4] text-[#29251F] selection:bg-[#B18B59] selection:text-white">
         {/* Sticky Luxury Navbar */}
@@ -88,8 +88,10 @@ export const App: React.FC = () => {
         <FloatingWhatsApp />
         <BackToTop />
       </div>
-    </Router>
+    </>
   );
 };
+
+export const App: React.FC = () => <Router><AppContent /></Router>;
 
 export default App;

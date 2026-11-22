@@ -1,0 +1,350 @@
+{
+  "checkedAt": "2026-11-22T02:59:44.304Z",
+  "origin": "https://www.lakdecor.com",
+  "routes": [
+    {
+      "path": "/",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/",
+      "title": "Wedding & Stage Decoration in Pondicherry | lak.decor",
+      "canonical": "https://www.lakdecor.com/",
+      "h1": "Wedding & Stage Decoration in Pondicherry | lak.decor",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/"
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/about",
+      "title": "About Us | lak.decor & event maker | Wedding Decorators",
+      "canonical": "https://www.lakdecor.com/about",
+      "h1": "About Us | lak.decor & event maker | Wedding Decorators",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/about"
+    },
+    {
+      "path": "/services",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/services",
+      "title": "Wedding & Event Decoration Services in Pondicherry | lak.decor",
+      "canonical": "https://www.lakdecor.com/services",
+      "h1": "Wedding & Event Decoration Services in Pondicherry | lak.decor",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/services"
+    },
+    {
+      "path": "/gallery",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/gallery",
+      "title": "Event & Wedding Decoration Gallery Pondicherry | lak.decor",
+      "canonical": "https://www.lakdecor.com/gallery",
+      "h1": "Event & Wedding Decoration Gallery Pondicherry | lak.decor",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/gallery"
+    },
+    {
+      "path": "/our-work",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/our-work",
+      "title": "Our Work & Featured Projects | Wedding Decorators Pondicherry",
+      "canonical": "https://www.lakdecor.com/our-work",
+      "h1": "Our Work & Featured Projects | Wedding Decorators Pondicherry",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/our-work"
+    },
+    {
+      "path": "/testimonials",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/testimonials",
+      "title": "Client Reviews & Testimonials | Wedding Decorators Pondicherry",
+      "canonical": "https://www.lakdecor.com/testimonials",
+      "h1": "Client Reviews & Testimonials | Wedding Decorators Pondicherry",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/testimonials"
+    },
+    {
+      "path": "/contact",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/contact",
+      "title": "Contact Wedding & Event Decorators in Pondicherry | lak.decor",
+      "canonical": "https://www.lakdecor.com/contact",
+      "h1": "Contact Wedding & Event Decorators in Pondicherry | lak.decor",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/contact"
+    },
+    {
+      "path": "/wedding-decoration-pondicherry",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/wedding-decoration-pondicherry",
+      "title": "Wedding Decoration in Pondicherry | lak.decor",
+      "canonical": "https://www.lakdecor.com/wedding-decoration-pondicherry",
+      "h1": "Wedding Decoration in Pondicherry | lak.decor",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/wedding-decoration-pondicherry"
+    },
+    {
+      "path": "/wedding-stage-decoration-pondicherry",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/wedding-stage-decoration-pondicherry",
+      "title": "Stage Decoration in Pondicherry | Wedding Stages | lak.decor",
+      "canonical": "https://www.lakdecor.com/wedding-stage-decoration-pondicherry",
+      "h1": "Stage Decoration in Pondicherry | Wedding Stages | lak.decor",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/wedding-stage-decoration-pondicherry"
+    },
+    {
+      "path": "/floral-wedding-decoration-pondicherry",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/floral-wedding-decoration-pondicherry",
+      "title": "Floral Wedding Decoration Pondicherry | Flower Decorators",
+      "canonical": "https://www.lakdecor.com/floral-wedding-decoration-pondicherry",
+      "h1": "Floral Wedding Decoration Pondicherry | Flower Decorators",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/floral-wedding-decoration-pondicherry"
+    },
+    {
+      "path": "/birthday-decoration-pondicherry",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/birthday-decoration-pondicherry",
+      "title": "Birthday Decoration in Pondicherry | 1st Birthday Decorators",
+      "canonical": "https://www.lakdecor.com/birthday-decoration-pondicherry",
+      "h1": "Birthday Decoration in Pondicherry | 1st Birthday Decorators",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/birthday-decoration-pondicherry"
+    },
+    {
+      "path": "/engagement-decoration-pondicherry",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/engagement-decoration-pondicherry",
+      "title": "Engagement Decoration in Pondicherry | Ring Ceremony Stages",
+      "canonical": "https://www.lakdecor.com/engagement-decoration-pondicherry",
+      "h1": "Engagement Decoration in Pondicherry | Ring Ceremony Stages",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/engagement-decoration-pondicherry"
+    },
+    {
+      "path": "/reception-decoration-pondicherry",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/reception-decoration-pondicherry",
+      "title": "Reception Decoration in Pondicherry | Wedding Stage Backdrops",
+      "canonical": "https://www.lakdecor.com/reception-decoration-pondicherry",
+      "h1": "Reception Decoration in Pondicherry | Wedding Stage Backdrops",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/reception-decoration-pondicherry"
+    },
+    {
+      "path": "/event-decorators-pondicherry",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/event-decorators-pondicherry",
+      "title": "Event Decorators in Pondicherry | Wedding & Party Planners",
+      "canonical": "https://www.lakdecor.com/event-decorators-pondicherry",
+      "h1": "Event Decorators in Pondicherry | Wedding & Party Planners",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/event-decorators-pondicherry"
+    },
+    {
+      "path": "/services/wedding-decorations",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/services/wedding-decorations",
+      "title": "Wedding Decorations in Pondicherry | lak.decor & event maker",
+      "canonical": "https://www.lakdecor.com/services/wedding-decorations",
+      "h1": "Wedding Decorations in Pondicherry | lak.decor & event maker",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/wedding-decoration-pondicherry"
+    },
+    {
+      "path": "/services/birthday-celebrations",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/services/birthday-celebrations",
+      "title": "Birthday Celebrations in Pondicherry | lak.decor & event maker",
+      "canonical": "https://www.lakdecor.com/services/birthday-celebrations",
+      "h1": "Birthday Celebrations in Pondicherry | lak.decor & event maker",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/birthday-decoration-pondicherry"
+    },
+    {
+      "path": "/services/engagement-ceremonies",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/services/engagement-ceremonies",
+      "title": "Engagement Ceremonies in Pondicherry | lak.decor & event maker",
+      "canonical": "https://www.lakdecor.com/services/engagement-ceremonies",
+      "h1": "Engagement Ceremonies in Pondicherry | lak.decor & event maker",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/engagement-decoration-pondicherry"
+    },
+    {
+      "path": "/services/reception-decorations",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/services/reception-decorations",
+      "title": "Reception Decorations in Pondicherry | lak.decor & event maker",
+      "canonical": "https://www.lakdecor.com/services/reception-decorations",
+      "h1": "Reception Decorations in Pondicherry | lak.decor & event maker",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/reception-decoration-pondicherry"
+    },
+    {
+      "path": "/services/baby-shower-events",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/services/baby-shower-events",
+      "title": "Baby Shower Decorations in Pondicherry | lak.decor & event maker",
+      "canonical": "https://www.lakdecor.com/services/baby-shower-events",
+      "h1": "Baby Shower Decorations in Pondicherry | lak.decor & event maker",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/services/baby-shower-events"
+    },
+    {
+      "path": "/services/haldi-mehendi-decorations",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/services/haldi-mehendi-decorations",
+      "title": "Haldi & Mehendi Decorations in Pondicherry | lak.decor & event maker",
+      "canonical": "https://www.lakdecor.com/services/haldi-mehendi-decorations",
+      "h1": "Haldi & Mehendi Decorations in Pondicherry | lak.decor & event maker",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/services/haldi-mehendi-decorations"
+    },
+    {
+      "path": "/services/corporate-event-decorations",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/services/corporate-event-decorations",
+      "title": "Corporate Event Decorations in Pondicherry | lak.decor & event maker",
+      "canonical": "https://www.lakdecor.com/services/corporate-event-decorations",
+      "h1": "Corporate Event Decorations in Pondicherry | lak.decor & event maker",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/services/corporate-event-decorations"
+    },
+    {
+      "path": "/services/floral-decorations",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/services/floral-decorations",
+      "title": "Floral Decorations in Pondicherry | lak.decor & event maker",
+      "canonical": "https://www.lakdecor.com/services/floral-decorations",
+      "h1": "Floral Decorations in Pondicherry | lak.decor & event maker",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/floral-wedding-decoration-pondicherry"
+    },
+    {
+      "path": "/services/anniversary-decorations",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/services/anniversary-decorations",
+      "title": "Anniversary Decorations in Pondicherry | lak.decor & event maker",
+      "canonical": "https://www.lakdecor.com/services/anniversary-decorations",
+      "h1": "Anniversary Decorations in Pondicherry | lak.decor & event maker",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/services/anniversary-decorations"
+    },
+    {
+      "path": "/services/custom-theme-decorations",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/services/custom-theme-decorations",
+      "title": "Custom Theme Decorations in Pondicherry | lak.decor & event maker",
+      "canonical": "https://www.lakdecor.com/services/custom-theme-decorations",
+      "h1": "Custom Theme Decorations in Pondicherry | lak.decor & event maker",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/services/custom-theme-decorations"
+    },
+    {
+      "path": "/our-work/signature-royal-kalyana-mandap",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/our-work/signature-royal-kalyana-mandap",
+      "title": "Signature Royal Kalyana Mandap Project | lak.decor & event maker Pondicherry",
+      "canonical": "https://www.lakdecor.com/our-work/signature-royal-kalyana-mandap",
+      "h1": "Signature Royal Kalyana Mandap Project | lak.decor & event maker Pondicherry",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/our-work/signature-royal-kalyana-mandap"
+    },
+    {
+      "path": "/our-work/sculptural-petal-wave-reception",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/our-work/sculptural-petal-wave-reception",
+      "title": "Sculptural Petal Wave Reception Project | lak.decor & event maker Pondicherry",
+      "canonical": "https://www.lakdecor.com/our-work/sculptural-petal-wave-reception",
+      "h1": "Sculptural Petal Wave Reception Project | lak.decor & event maker Pondicherry",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/our-work/sculptural-petal-wave-reception"
+    },
+    {
+      "path": "/our-work/sarvesh-milestone-birthday",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/our-work/sarvesh-milestone-birthday",
+      "title": "Sarvesh Milestone Birthday Celebration | lak.decor & event maker Pondicherry",
+      "canonical": "https://www.lakdecor.com/our-work/sarvesh-milestone-birthday",
+      "h1": "Sarvesh Milestone Birthday Celebration | lak.decor & event maker Pondicherry",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/our-work/sarvesh-milestone-birthday"
+    },
+    {
+      "path": "/our-work/infinity-floral-ring-engagement",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/our-work/infinity-floral-ring-engagement",
+      "title": "Infinity Floral Ring Engagement Ceremony | lak.decor & event maker Pondicherry",
+      "canonical": "https://www.lakdecor.com/our-work/infinity-floral-ring-engagement",
+      "h1": "Infinity Floral Ring Engagement Ceremony | lak.decor & event maker Pondicherry",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/our-work/infinity-floral-ring-engagement"
+    },
+    {
+      "path": "/our-work/garden-marigold-haldi-swing",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/our-work/garden-marigold-haldi-swing",
+      "title": "Garden Marigold Haldi Swing Ceremony | lak.decor & event maker Pondicherry",
+      "canonical": "https://www.lakdecor.com/our-work/garden-marigold-haldi-swing",
+      "h1": "Garden Marigold Haldi Swing Ceremony | lak.decor & event maker Pondicherry",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/our-work/garden-marigold-haldi-swing"
+    },
+    {
+      "path": "/our-work/starlit-canopy-grand-banquet",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/our-work/starlit-canopy-grand-banquet",
+      "title": "Starlit Canopy Grand Banquet Gala | lak.decor & event maker Pondicherry",
+      "canonical": "https://www.lakdecor.com/our-work/starlit-canopy-grand-banquet",
+      "h1": "Starlit Canopy Grand Banquet Gala | lak.decor & event maker Pondicherry",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/our-work/starlit-canopy-grand-banquet"
+    },
+    {
+      "path": "/wedding-decorators-pondicherry",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/wedding-decorators-pondicherry",
+      "title": "Wedding Decoration in Pondicherry | lak.decor",
+      "canonical": "https://www.lakdecor.com/wedding-decorators-pondicherry",
+      "h1": "Wedding Decoration in Pondicherry | lak.decor",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/wedding-decoration-pondicherry"
+    },
+    {
+      "path": "/wedding-stage-decorators-pondicherry",
+      "status": 200,
+      "finalUrl": "https://www.lakdecor.com/wedding-stage-decorators-pondicherry",
+      "title": "Wedding Stage Decorators in Pondicherry | lak.decor",
+      "canonical": "https://www.lakdecor.com/wedding-stage-decorators-pondicherry",
+      "h1": "Wedding Stage Decorators in Pondicherry | lak.decor",
+      "genericShell": true,
+      "expectedCanonical": "https://www.lakdecor.com/wedding-stage-decoration-pondicherry"
+    }
+  ],
+  "probes": [
+    {
+      "path": "/robots.txt",
+      "status": 200
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200
+    },
+    {
+      "path": "/seo-audit-missing-url",
+      "status": 404
+    },
+    {
+      "url": "http://www.lakdecor.com/",
+      "status": 308,
+      "location": "https://www.lakdecor.com/"
+    },
+    {
+      "url": "https://lakdecor.com/",
+      "status": 308,
+      "location": "https://www.lakdecor.com/"
+    }
+  ]
+}

@@ -27,10 +27,6 @@ export const ServiceDetailsPage: React.FC = () => {
   const [selectedGalleryImg, setSelectedGalleryImg] = useState<string | null>(null);
   const [, startTransition] = useTransition();
 
-  if (!service) {
-    return <Navigate to="/services" replace />;
-  }
-
   const toggleFaq = useCallback((index: number) => {
     startTransition(() => {
       setActiveFaq((prev) => (prev === index ? null : index));
@@ -42,6 +38,10 @@ export const ServiceDetailsPage: React.FC = () => {
       setSelectedGalleryImg(img);
     });
   }, [startTransition]);
+
+  if (!service) {
+    return <Navigate to="/services" replace />;
+  }
 
   const schemas = [
     getServiceSchema({

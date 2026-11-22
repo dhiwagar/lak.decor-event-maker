@@ -1,0 +1,1001 @@
+{
+  "/assets/images/about-video.webp": {
+    "width": 222,
+    "height": 150,
+    "widths": []
+  },
+  "/assets/images/ai-baby-shower.webp": {
+    "width": 1376,
+    "height": 768,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "/assets/images/ai-birthday-party.webp": {
+    "width": 1376,
+    "height": 768,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "/assets/images/ai-corporate-banquet.webp": {
+    "width": 1376,
+    "height": 768,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "/assets/images/ai-engagement-ring.webp": {
+    "width": 1376,
+    "height": 768,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "/assets/images/ai-haldi-mehendi.webp": {
+    "width": 1376,
+    "height": 768,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "/assets/images/ai-hero-mandap.webp": {
+    "width": 1376,
+    "height": 768,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "/assets/images/ai-reception-stage.webp": {
+    "width": 1376,
+    "height": 768,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "/assets/images/ai-royal-mandap.webp": {
+    "width": 1376,
+    "height": 768,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "/assets/images/Emerald Wedding Stage with Floral Chandeliers.webp": {
+    "width": 1847,
+    "height": 851,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/hero-stage.webp": {
+    "width": 680,
+    "height": 250,
+    "widths": [
+      480
+    ]
+  },
+  "/assets/images/lak-decor-logo.webp": {
+    "width": 828,
+    "height": 758,
+    "widths": [
+      480
+    ]
+  },
+  "/assets/images/mockup-original.webp": {
+    "width": 1024,
+    "height": 682,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "/assets/images/real/baby-first-birthday-backdrop.webp": {
+    "width": 4032,
+    "height": 3024,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/banquet-hall-red-carpet-aisle.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/banquet-staircase-floral-rail.webp": {
+    "width": 2773,
+    "height": 4160,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/birthday-dhisan-blue-marquee.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/birthday-purple-balloon-arch.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/birthday-sarvesh-balloon-clouds.webp": {
+    "width": 4160,
+    "height": 3120,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/decor-starlit-canopy-ceiling.webp": {
+    "width": 1280,
+    "height": 963,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "/assets/images/real/emerald-lounge-foliage.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/emerald-wedding-stage-floral-chandeliers.webp": {
+    "width": 1847,
+    "height": 851,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/engagement-floral-halo-ring.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/entrance-illuminated-arch-tunnel.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/entrance-teal-floral-passage.webp": {
+    "width": 3840,
+    "height": 2160,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/entrance-traditional-carved-door.webp": {
+    "width": 1280,
+    "height": 960,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "/assets/images/real/golden-triple-arch-stage.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/grand-tiered-crystal-stage.webp": {
+    "width": 4160,
+    "height": 2773,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/haldi-marigold-ganesha-wall.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/haldi-mehendi-floral-swing.webp": {
+    "width": 3024,
+    "height": 4032,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/ivory-petal-floral-reception.webp": {
+    "width": 1870,
+    "height": 841,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/lawn-floral-entrance.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/modern-wave-glow-stage.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/outdoor-driveway-peach-tunnel.webp": {
+    "width": 2268,
+    "height": 4032,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/outdoor-entrance-gate.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/pink-white-draped-stage.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/purple-fairylight-stage.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-1.webp": {
+    "width": 4032,
+    "height": 3024,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-10.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-11.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-12.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-13.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-14.webp": {
+    "width": 3024,
+    "height": 4032,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-15.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-16.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-17.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-18.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-19.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-2.webp": {
+    "width": 2650,
+    "height": 1225,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-20.webp": {
+    "width": 1600,
+    "height": 720,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-21.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-22.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-23.webp": {
+    "width": 1792,
+    "height": 828,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-24.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-25.webp": {
+    "width": 4160,
+    "height": 2773,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-26.webp": {
+    "width": 1280,
+    "height": 963,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "/assets/images/real/real-event-27.webp": {
+    "width": 4160,
+    "height": 2773,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-28.webp": {
+    "width": 2773,
+    "height": 4160,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-29.webp": {
+    "width": 4160,
+    "height": 2773,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-3.webp": {
+    "width": 2268,
+    "height": 4032,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-30.webp": {
+    "width": 4160,
+    "height": 2773,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-31.webp": {
+    "width": 4032,
+    "height": 3024,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-32.webp": {
+    "width": 1280,
+    "height": 960,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "/assets/images/real/real-event-33.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-34.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-35.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-36.webp": {
+    "width": 2268,
+    "height": 4032,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-37.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-38.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-39.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-4.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-40.webp": {
+    "width": 4160,
+    "height": 3120,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-41.webp": {
+    "width": 4096,
+    "height": 2730,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-42.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-5.webp": {
+    "width": 1600,
+    "height": 720,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-6.webp": {
+    "width": 1600,
+    "height": 720,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-7.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-8.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/real-event-9.webp": {
+    "width": 3840,
+    "height": 2160,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/reception-floral-arches.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/reception-golden-petal-luxury.webp": {
+    "width": 4160,
+    "height": 2773,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/reception-grand-floral-dome.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/reception-modern-petal-stage.webp": {
+    "width": 1600,
+    "height": 720,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/reception-multi-arch-stage.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/reception-purple-elegance.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/reception-purple-royal-drapes.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/reception-suspended-cloud-runway.webp": {
+    "width": 4160,
+    "height": 2773,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/signature-royal-wedding-mandap.webp": {
+    "width": 4096,
+    "height": 2730,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/traditional-deity-floral-stage.webp": {
+    "width": 1870,
+    "height": 841,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/tropical-green-entrance.webp": {
+    "width": 2650,
+    "height": 1225,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/wedding-grand-floral-chandelier.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/wedding-grand-stage-panoramic.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/wedding-just-married-crimson.webp": {
+    "width": 4032,
+    "height": 3024,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/wedding-lotus-motif-mandap.webp": {
+    "width": 4160,
+    "height": 2773,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/wedding-royal-golden-mandap.webp": {
+    "width": 1600,
+    "height": 720,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/wedding-traditional-temple-stage.webp": {
+    "width": 1600,
+    "height": 720,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/wedding-welcome-easel-sign.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/wedding-wooden-temple-pillars.webp": {
+    "width": 1792,
+    "height": 828,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/welcome-board-tropical.webp": {
+    "width": 2268,
+    "height": 4032,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real/yellow-draped-pathway-arch.webp": {
+    "width": 4032,
+    "height": 2268,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real-event-1.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real-event-2.webp": {
+    "width": 1600,
+    "height": 900,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real-event-3.webp": {
+    "width": 1600,
+    "height": 720,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real-event-4.webp": {
+    "width": 1600,
+    "height": 900,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real-event-5.webp": {
+    "width": 1600,
+    "height": 900,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real-event-6.webp": {
+    "width": 1600,
+    "height": 900,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real-event-7.webp": {
+    "width": 1600,
+    "height": 900,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/real-event-8.webp": {
+    "width": 1600,
+    "height": 900,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/service-babyshower.webp": {
+    "width": 142,
+    "height": 88,
+    "widths": []
+  },
+  "/assets/images/service-birthday.webp": {
+    "width": 142,
+    "height": 88,
+    "widths": []
+  },
+  "/assets/images/service-corporate.webp": {
+    "width": 142,
+    "height": 88,
+    "widths": []
+  },
+  "/assets/images/service-engagement.webp": {
+    "width": 142,
+    "height": 88,
+    "widths": []
+  },
+  "/assets/images/service-reception.webp": {
+    "width": 142,
+    "height": 88,
+    "widths": []
+  },
+  "/assets/images/service-wedding.webp": {
+    "width": 142,
+    "height": 88,
+    "widths": []
+  },
+  "/assets/images/WhatsApp Image 2026-11-21 at 10.19.04 PM (1).webp": {
+    "width": 1600,
+    "height": 720,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  },
+  "/assets/images/WhatsApp Image 2026-11-21 at 10.19.04 PM.webp": {
+    "width": 1600,
+    "height": 720,
+    "widths": [
+      480,
+      960,
+      1440
+    ]
+  }
+}
