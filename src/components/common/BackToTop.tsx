@@ -32,7 +32,7 @@ export const BackToTop: React.FC = () => {
   return (
     <button
       onClick={scrollToTop}
-      className="fixed bottom-6 left-6 z-40 w-11 h-11 rounded-full bg-white text-[#29251F] border border-stone-200/90 shadow-lg hover:shadow-xl hover:border-[#B18B59] hover:text-[#7A245A] flex items-center justify-center transition-all duration-200 hover:-translate-y-1 touch-manipulation transform-gpu"
+      className="fixed bottom-6 left-6 z-40 w-11 h-11 rounded-full bg-[#F3ECE1] text-[#29251F] border border-stone-200/90 shadow-lg hover:shadow-xl hover:border-[#B18B59] hover:text-[#7A245A] flex items-center justify-center transition-all duration-200 hover:-translate-y-1 touch-manipulation transform-gpu"
       style={{ transform: 'translateZ(0)' }}
       aria-label="Back to Top"
     >

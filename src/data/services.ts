@@ -5,8 +5,8 @@ export const servicesData: ServiceItem[] = [
     id: 'wedding-decorations',
     slug: 'wedding-decorations',
     title: 'Wedding Decorations',
-    shortDescription: 'Grand royal mandaps, magnificent floral aisles, and bespoke wedding stage artistry crafted for unforgettable vows.',
-    fullDescription: 'Our signature wedding decoration service transforms traditional ceremonies and modern unions into breathtaking visual fairytales. From celestial floral mandaps and magnificent welcome arches to intimate bridal seating and mood lighting, every inch is customized to reflect your heritage, taste, and grand celebration.',
+    shortDescription: 'Grand royal mandaps, kalyana decoration, floral aisles, and full wedding management in Pondicherry.',
+    fullDescription: 'As a dedicated South Indian wedding planner Pondicherry families trust, we deliver end-to-end wedding management in Pondicherry, luxury wedding decoration Pondicherry, and traditional marriage decoration Pondicherry. From celestial floral mandaps and Kalyana decoration Pondicherry to bridal seating and mood lighting, every detail is customized for your venue.',
     heroImage: '/assets/images/real/signature-royal-wedding-mandap.webp',
     galleryImages: [
       '/assets/images/real/signature-royal-wedding-mandap.webp',
@@ -56,8 +56,8 @@ export const servicesData: ServiceItem[] = [
     id: 'birthday-celebrations',
     slug: 'birthday-celebrations',
     title: 'Birthday Celebrations',
-    shortDescription: 'Magical organic balloon installations, whimsical neon backdrops, and customized thematic worlds for all ages.',
-    fullDescription: 'From 1st birthday milestone celebrations to grand jubilee bashes, we turn venues into vibrant celebratory wonderlands. We integrate organic balloon arches, marquee numbers with retro lighting, personalized acrylic cutouts, dessert table styling, and immersive entrance arches.',
+    shortDescription: 'Birthday event management Pondicherry with organic balloon arches, neon backdrops, and custom party themes.',
+    fullDescription: 'From 1st birthday milestone celebrations to grand jubilee bashes, we deliver turnkey birthday event management Pondicherry families love. We integrate organic balloon arches, marquee numbers with retro lighting, personalized acrylic cutouts, dessert table styling, and immersive entrance arches across Puducherry.',
     heroImage: '/assets/images/real/birthday-sarvesh-balloon-clouds.webp',
     galleryImages: [
       '/assets/images/real/birthday-sarvesh-balloon-clouds.webp',
@@ -262,8 +262,8 @@ export const servicesData: ServiceItem[] = [
     id: 'corporate-event-decorations',
     slug: 'corporate-event-decorations',
     title: 'Corporate Event Decorations',
-    shortDescription: 'Professional gala dinners, annual conferences, brand product launches, and award night stage productions.',
-    fullDescription: 'Corporate events require sleek professionalism, brand identity synergy, and immaculate time management. We deliver modern podiums, LED backdrop integrations, step-and-repeat media walls, elegant banquet table centerpieces, and keynote stage styling.',
+    shortDescription: 'Corporate event management Pondicherry for gala dinners, conferences, product launches, and award stages.',
+    fullDescription: 'We provide end-to-end corporate event management Pondicherry companies rely on for conferences, annual galas, and brand launches. We deliver modern podiums, LED backdrop integrations, step-and-repeat media walls, elegant banquet table centerpieces, and keynote stage styling across Puducherry.',
     heroImage: '/assets/images/real/banquet-hall-red-carpet-aisle.webp',
     galleryImages: [
       '/assets/images/real/banquet-hall-red-carpet-aisle.webp',

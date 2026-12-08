@@ -5,9 +5,9 @@
   --font-sans: "Manrope", "Plus Jakarta Sans", system-ui, sans-serif;
   --font-script: "Great Vibes", cursive;
 
-  --color-ivory: #FAF8F4;
-  --color-champagne: #F2EDE5;
-  --color-champagne-light: #FBF8F2;
+  --color-ivory: #EDE4D5;
+  --color-champagne: #E2D6C3;
+  --color-champagne-light: #EFE7DA;
   --color-charcoal: #29251F;
   --color-charcoal-dark: #1C1917;
   --color-charcoal-light: #4A443D;
@@ -22,7 +22,7 @@
 
 @layer base {
   body {
-    background-color: #FAF8F4;
+    background-color: #EDE4D5;
     color: #29251F;
     font-family: 'Manrope', 'Plus Jakarta Sans', sans-serif;
   }
@@ -41,7 +41,7 @@
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #F2EDE5;
+  background: #E2D6C3;
 }
 ::-webkit-scrollbar-thumb {
   background: #C9A979;
@@ -53,7 +53,7 @@
 
 /* Luxury shadows and glassmorphism */
 .glass-nav {
-  background: rgba(250, 248, 244, 0.88);
+  background: rgba(237, 228, 213, 0.88);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
 }
@@ -65,7 +65,7 @@
 }
 
 .glass-card {
-  background: rgba(255, 255, 255, 0.85);
+  background: rgba(243, 236, 225, 0.88);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid rgba(242, 237, 229, 0.8);

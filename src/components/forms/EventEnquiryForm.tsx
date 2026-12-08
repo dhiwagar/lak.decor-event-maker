@@ -142,7 +142,7 @@ _Sent from lakdecors and events website enquiry form._`;
                 value={formData.fullName}
                 onChange={handleChange}
                 placeholder="e.g. Sanjana Reddy"
-                className={`w-full px-4 py-3 rounded-xl bg-[#FAF8F4] border text-[#29251F] text-sm focus:outline-none focus:ring-2 focus:ring-[#B18B59]/50 transition-all ${
+                className={`w-full px-4 py-3 rounded-xl bg-[#EDE4D5] border text-[#29251F] text-sm focus:outline-none focus:ring-2 focus:ring-[#B18B59]/50 transition-all ${
                   errors.fullName
                     ? 'border-red-400 bg-red-50/20'
                     : 'border-stone-200 hover:border-stone-300'
@@ -165,7 +165,7 @@ _Sent from lakdecors and events website enquiry form._`;
                 value={formData.phoneNumber}
                 onChange={handleChange}
                 placeholder="e.g. 9597265450"
-                className={`w-full px-4 py-3 rounded-xl bg-[#FAF8F4] border text-[#29251F] text-sm focus:outline-none focus:ring-2 focus:ring-[#B18B59]/50 transition-all ${
+                className={`w-full px-4 py-3 rounded-xl bg-[#EDE4D5] border text-[#29251F] text-sm focus:outline-none focus:ring-2 focus:ring-[#B18B59]/50 transition-all ${
                   errors.phoneNumber
                     ? 'border-red-400 bg-red-50/20'
                     : 'border-stone-200 hover:border-stone-300'
@@ -190,7 +190,7 @@ _Sent from lakdecors and events website enquiry form._`;
                 value={formData.email}
                 onChange={handleChange}
                 placeholder="e.g. sanjana@gmail.com"
-                className={`w-full px-4 py-3 rounded-xl bg-[#FAF8F4] border text-[#29251F] text-sm focus:outline-none focus:ring-2 focus:ring-[#B18B59]/50 transition-all ${
+                className={`w-full px-4 py-3 rounded-xl bg-[#EDE4D5] border text-[#29251F] text-sm focus:outline-none focus:ring-2 focus:ring-[#B18B59]/50 transition-all ${
                   errors.email
                     ? 'border-red-400 bg-red-50/20'
                     : 'border-stone-200 hover:border-stone-300'
@@ -211,7 +211,7 @@ _Sent from lakdecors and events website enquiry form._`;
                 name="eventType"
                 value={formData.eventType}
                 onChange={handleChange}
-                className="w-full px-4 py-3 rounded-xl bg-[#FAF8F4] border border-stone-200 text-[#29251F] text-sm focus:outline-none focus:ring-2 focus:ring-[#B18B59]/50 transition-all cursor-pointer"
+                className="w-full px-4 py-3 rounded-xl bg-[#EDE4D5] border border-stone-200 text-[#29251F] text-sm focus:outline-none focus:ring-2 focus:ring-[#B18B59]/50 transition-all cursor-pointer"
               >
                 {eventCategories.map((cat) => (
                   <option key={cat} value={cat}>
@@ -234,7 +234,7 @@ _Sent from lakdecors and events website enquiry form._`;
                 name="eventDate"
                 value={formData.eventDate}
                 onChange={handleChange}
-                className={`w-full px-4 py-3 rounded-xl bg-[#FAF8F4] border text-[#29251F] text-sm focus:outline-none focus:ring-2 focus:ring-[#B18B59]/50 transition-all ${
+                className={`w-full px-4 py-3 rounded-xl bg-[#EDE4D5] border text-[#29251F] text-sm focus:outline-none focus:ring-2 focus:ring-[#B18B59]/50 transition-all ${
                   errors.eventDate
                     ? 'border-red-400 bg-red-50/20'
                     : 'border-stone-200 hover:border-stone-300'
@@ -257,7 +257,7 @@ _Sent from lakdecors and events website enquiry form._`;
                 value={formData.eventLocation}
                 onChange={handleChange}
                 placeholder="e.g. Ganapathichettikulam / Pondicherry venue"
-                className={`w-full px-4 py-3 rounded-xl bg-[#FAF8F4] border text-[#29251F] text-sm focus:outline-none focus:ring-2 focus:ring-[#B18B59]/50 transition-all ${
+                className={`w-full px-4 py-3 rounded-xl bg-[#EDE4D5] border text-[#29251F] text-sm focus:outline-none focus:ring-2 focus:ring-[#B18B59]/50 transition-all ${
                   errors.eventLocation
                     ? 'border-red-400 bg-red-50/20'
                     : 'border-stone-200 hover:border-stone-300'
@@ -279,7 +279,7 @@ _Sent from lakdecors and events website enquiry form._`;
                 name="guestCount"
                 value={formData.guestCount}
                 onChange={handleChange}
-                className="w-full px-4 py-3 rounded-xl bg-[#FAF8F4] border border-stone-200 text-[#29251F] text-sm focus:outline-none focus:ring-2 focus:ring-[#B18B59]/50 transition-all cursor-pointer"
+                className="w-full px-4 py-3 rounded-xl bg-[#EDE4D5] border border-stone-200 text-[#29251F] text-sm focus:outline-none focus:ring-2 focus:ring-[#B18B59]/50 transition-all cursor-pointer"
               >
                 <option value="Under 100 Guests (Intimate)">Under 100 Guests (Intimate)</option>
                 <option value="100 - 300 Guests">100 - 300 Guests</option>
@@ -300,7 +300,7 @@ _Sent from lakdecors and events website enquiry form._`;
               value={formData.requirements}
               onChange={handleChange}
               placeholder="Tell us about your preferred colors (e.g. pastel blush, temple gold), stage size, specific flower wishes, or traditional ceremonies..."
-              className="w-full px-4 py-3 rounded-xl bg-[#FAF8F4] border border-stone-200 text-[#29251F] text-sm focus:outline-none focus:ring-2 focus:ring-[#B18B59]/50 transition-all resize-none"
+              className="w-full px-4 py-3 rounded-xl bg-[#EDE4D5] border border-stone-200 text-[#29251F] text-sm focus:outline-none focus:ring-2 focus:ring-[#B18B59]/50 transition-all resize-none"
             />
           </div>
 
@@ -346,7 +346,7 @@ _Sent from lakdecors and events website enquiry form._`;
           </div>
 
           {/* Quick Summary Card */}
-          <div className="bg-[#FAF8F4] rounded-2xl p-5 max-w-md mx-auto text-left text-xs space-y-2 border border-stone-200/80">
+          <div className="bg-[#EDE4D5] rounded-2xl p-5 max-w-md mx-auto text-left text-xs space-y-2 border border-stone-200/80">
             <div className="flex justify-between border-b border-stone-200/60 pb-2">
               <span className="text-stone-500">Event:</span>
               <span className="font-semibold text-[#29251F]">{formData.eventType}</span>
@@ -374,7 +374,7 @@ _Sent from lakdecors and events website enquiry form._`;
 
             <button
               onClick={() => setSubmitted(false)}
-              className="px-6 py-3.5 rounded-xl text-sm font-medium text-stone-600 hover:text-[#29251F] bg-white border border-stone-200 hover:bg-stone-50 transition-colors w-full sm:w-auto"
+              className="px-6 py-3.5 rounded-xl text-sm font-medium text-stone-600 hover:text-[#29251F] bg-[#F3ECE1] border border-stone-200 hover:bg-[#E8DFD0] transition-colors w-full sm:w-auto"
             >
               Edit Details / New Enquiry
             </button>

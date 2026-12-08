@@ -47,7 +47,7 @@ export const VideoModal: React.FC<VideoModalProps> = ({
           </div>
           <button
             onClick={onClose}
-            className="p-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
+            className="p-1.5 rounded-full bg-white/10 hover:bg-[#F3ECE1]/20 text-white transition-colors"
             aria-label="Close Modal"
           >
             <X className="w-5 h-5" />

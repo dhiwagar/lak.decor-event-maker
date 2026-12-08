@@ -21,10 +21,10 @@ export const ContactPage: React.FC = () => {
   return (
     <div>
       <SEO
-        title="Contact Wedding & Event Decorators in Pondicherry | lakdecors and events"
-        description="Get in touch with lakdecors and events for wedding, birthday, and celebration decorations in Pondicherry. Studio at Ganapathichettikulam. Call +91 95972 65450 or book via WhatsApp."
+        title="Contact Wedding Planner & Decorators Pondicherry | lakdecors and events"
+        description="Contact lakdecors and events at +91 95972 65450 for wedding management, wedding decoration, birthday & corporate event management in Pondicherry."
         canonicalUrl="https://www.lakdecor.com/contact"
-        keywords="contact wedding decorator pondicherry, book event decorator puducherry, ganapathichettikulam stage decorator"
+        keywords="wedding planner in pondicherry, wedding management in pondicherry, contact wedding decorators pondicherry"
         structuredData={[
           getLocalBusinessSchema(),
           getBreadcrumbSchema([
@@ -43,7 +43,7 @@ export const ContactPage: React.FC = () => {
       />
 
       {/* Main Contact & Form Section */}
-      <section className="py-20 lg:py-28 bg-[#FAF8F4]">
+      <section className="py-20 lg:py-28 bg-[#EDE4D5]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="EVENT RESERVATIONS"
@@ -56,7 +56,7 @@ export const ContactPage: React.FC = () => {
             {/* Left: Contact Info & Studio Details (5 cols) */}
             <div className="lg:col-span-5 space-y-8">
               {/* Studio Info Card */}
-              <div className="bg-white rounded-3xl p-8 border border-stone-200/80 shadow-lg space-y-6">
+              <div className="bg-[#F3ECE1] rounded-3xl p-8 border border-stone-200/80 shadow-lg space-y-6">
                 <div>
                   <span className="text-xs font-semibold uppercase tracking-widest text-[#B18B59] block mb-1">
                     GANAPATHICHETTIKULAM STUDIO
@@ -75,7 +75,7 @@ export const ContactPage: React.FC = () => {
                     href={`tel:+91${siteConfig.phone}`}
                     className="flex items-start gap-3 text-stone-700 hover:text-[#7A245A] transition-colors group"
                   >
-                    <div className="w-9 h-9 rounded-xl bg-[#FAF8F4] border border-stone-200 text-[#7A245A] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+                    <div className="w-9 h-9 rounded-xl bg-[#EDE4D5] border border-stone-200 text-[#7A245A] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
                       <Phone className="w-4 h-4" />
                     </div>
                     <div>
@@ -111,7 +111,7 @@ export const ContactPage: React.FC = () => {
                     href={`mailto:${siteConfig.email}`}
                     className="flex items-start gap-3 text-stone-700 hover:text-[#7A245A] transition-colors group"
                   >
-                    <div className="w-9 h-9 rounded-xl bg-[#FAF8F4] border border-stone-200 text-[#B18B59] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+                    <div className="w-9 h-9 rounded-xl bg-[#EDE4D5] border border-stone-200 text-[#B18B59] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
                       <Mail className="w-4 h-4" />
                     </div>
                     <div>
@@ -144,7 +144,7 @@ export const ContactPage: React.FC = () => {
 
                   {/* Address */}
                   <div className="flex items-start gap-3 text-stone-700">
-                    <div className="w-9 h-9 rounded-xl bg-[#FAF8F4] border border-stone-200 text-[#7A245A] flex items-center justify-center flex-shrink-0">
+                    <div className="w-9 h-9 rounded-xl bg-[#EDE4D5] border border-stone-200 text-[#7A245A] flex items-center justify-center flex-shrink-0">
                       <MapPin className="w-4 h-4" />
                     </div>
                     <div>
@@ -159,7 +159,7 @@ export const ContactPage: React.FC = () => {
 
                   {/* Operating Hours */}
                   <div className="flex items-start gap-3 text-stone-700">
-                    <div className="w-9 h-9 rounded-xl bg-[#FAF8F4] border border-stone-200 text-[#B18B59] flex items-center justify-center flex-shrink-0">
+                    <div className="w-9 h-9 rounded-xl bg-[#EDE4D5] border border-stone-200 text-[#B18B59] flex items-center justify-center flex-shrink-0">
                       <Clock className="w-4 h-4" />
                     </div>
                     <div>
@@ -171,7 +171,7 @@ export const ContactPage: React.FC = () => {
                   </div>
                 </div>
 
-                <div className="p-4 bg-[#FAF8F4] rounded-2xl border border-stone-200/80 text-xs text-stone-600 flex items-center gap-2.5">
+                <div className="p-4 bg-[#EDE4D5] rounded-2xl border border-stone-200/80 text-xs text-stone-600 flex items-center gap-2.5">
                   <ShieldCheck className="w-5 h-5 text-[#7A245A] flex-shrink-0" />
                   <span>
                     Direct WhatsApp response within 15 minutes during studio hours.

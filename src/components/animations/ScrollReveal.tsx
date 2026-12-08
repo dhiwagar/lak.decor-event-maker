@@ -14,13 +14,13 @@ export const ScrollReveal: React.FC<ScrollRevealProps> = ({
   children,
   delay = 0,
   duration = 0.7,
-  y = 25,
-  x = 0,
+  y: _y = 25,
+  x: _x = 0,
   className = '',
 }) => {
   return (
     <motion.div
-      initial={{ opacity: 0, y, x }}
+      initial={false}
       whileInView={{ opacity: 1, y: 0, x: 0 }}
       viewport={{ once: true, margin: '-50px' }}
       transition={{

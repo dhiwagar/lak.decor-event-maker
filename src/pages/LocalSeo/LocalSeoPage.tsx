@@ -106,7 +106,7 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
   );
 
   return (
-    <div className="min-h-screen bg-[#FAF8F4]">
+    <div className="min-h-screen bg-[#EDE4D5]">
       {/* 1. Dynamic SEO Metadata & Schema */}
       <SEO
         title={pageData.metaTitle}
@@ -129,11 +129,11 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
       />
 
       {/* 3. Quick Local Trust Bar */}
-      <section className="bg-white border-b border-stone-200/80 py-6">
+      <section className="bg-[#F3ECE1] border-b border-stone-200/80 py-6">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-full bg-[#FAF8F4] border border-stone-200 flex items-center justify-center text-[#B18B59] flex-shrink-0">
+              <div className="w-10 h-10 rounded-full bg-[#EDE4D5] border border-stone-200 flex items-center justify-center text-[#B18B59] flex-shrink-0">
                 <MapPin className="w-5 h-5" />
               </div>
               <div>
@@ -149,7 +149,7 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
             <div className="flex items-center gap-3">
               <a
                 href={`tel:+91${siteConfig.phone}`}
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-stone-300 text-xs sm:text-sm font-semibold text-[#29251F] hover:border-[#7A245A] hover:text-[#7A245A] transition-colors bg-white shadow-xs"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-stone-300 text-xs sm:text-sm font-semibold text-[#29251F] hover:border-[#7A245A] hover:text-[#7A245A] transition-colors bg-[#F3ECE1] shadow-xs"
               >
                 <Phone className="w-4 h-4 text-[#B18B59]" />
                 <span>Call +91 95972 65450</span>
@@ -193,10 +193,10 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
                 {pageData.features.map((f, i) => (
                   <SpotlightCard
                     key={i}
-                    className="p-6 sm:p-7 rounded-2xl bg-white border border-stone-200/80 shadow-xs"
+                    className="p-6 sm:p-7 rounded-2xl bg-[#F3ECE1] border border-stone-200/80 shadow-xs"
                   >
                     <div className="flex items-start gap-4">
-                      <div className="w-10 h-10 rounded-xl bg-[#FAF8F4] border border-stone-200 text-[#7A245A] flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <div className="w-10 h-10 rounded-xl bg-[#EDE4D5] border border-stone-200 text-[#7A245A] flex items-center justify-center flex-shrink-0 mt-0.5">
                         <Sparkles className="w-5 h-5 text-[#B18B59]" />
                       </div>
                       <div>
@@ -213,7 +213,7 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
               </div>
 
               {/* Popular Local Venues */}
-              <div className="bg-[#FAF7F5] rounded-3xl p-6 sm:p-8 border border-stone-200/80">
+              <div className="bg-[#EDE4D5] rounded-3xl p-6 sm:p-8 border border-stone-200/80">
                 <div className="flex items-center gap-2 mb-4">
                   <Building className="w-5 h-5 text-[#88245D]" />
                   <h3 className="text-lg sm:text-xl font-serif font-bold text-[#231E26]">
@@ -239,7 +239,7 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
                   {pageData.keyInclusions.map((item, idx) => (
                     <div
                       key={idx}
-                      className="flex items-start gap-3 p-3.5 rounded-xl bg-white border border-stone-200/60"
+                      className="flex items-start gap-3 p-3.5 rounded-xl bg-[#F3ECE1] border border-stone-200/60"
                     >
                       <CheckCircle2 className="w-4 h-4 text-[#88245D] flex-shrink-0 mt-0.5" />
                       <span className="text-xs sm:text-sm text-stone-700 font-medium">
@@ -253,7 +253,7 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
 
             {/* Right 5 cols: Event Booking Form Card */}
             <div className="lg:col-span-5 lg:sticky lg:top-28">
-              <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-xl border border-stone-200/80">
+              <div className="bg-[#F3ECE1] rounded-3xl p-6 sm:p-8 shadow-xl border border-stone-200/80">
                 <div className="text-center mb-6">
                   <span className="text-[10px] font-bold tracking-[0.25em] uppercase text-[#88245D] block mb-1">
                     FAST WHATSAPP QUOTE
@@ -275,7 +275,7 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
       </section>
 
       {/* 5. Real Event Gallery Showcase */}
-      <section className="py-16 sm:py-20 bg-white border-y border-stone-200/80">
+      <section className="py-16 sm:py-20 bg-[#F3ECE1] border-y border-stone-200/80">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="REAL CELEBRATIONS"
@@ -288,7 +288,7 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
             {galleryItems.map((item) => (
               <div
                 key={item.id}
-                className="group rounded-3xl overflow-hidden bg-white border border-stone-200/80 shadow-xs hover:shadow-xl transition-all duration-300 cursor-pointer flex flex-col touch-manipulation transform-gpu will-change-transform"
+                className="group rounded-3xl overflow-hidden bg-[#F3ECE1] border border-stone-200/80 shadow-xs hover:shadow-xl transition-all duration-300 cursor-pointer flex flex-col touch-manipulation transform-gpu will-change-transform"
                 onClick={() => handleSelectGalleryItem(item)}
               >
                 <div className="relative h-64 overflow-hidden bg-stone-100">
@@ -301,7 +301,7 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
                   />
                 </div>
 
-                <div className="p-4 flex items-center justify-between gap-3 bg-white">
+                <div className="p-4 flex items-center justify-between gap-3 bg-[#F3ECE1]">
                   <div>
                     <span className="text-[10px] font-bold uppercase tracking-wider text-[#B18B59] block">
                       Pondicherry Setup
@@ -310,7 +310,7 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
                       {item.title}
                     </h4>
                   </div>
-                  <div className="w-8 h-8 rounded-full bg-[#FAF8F4] border border-stone-200 flex items-center justify-center text-stone-500 group-hover:text-[#7A245A] flex-shrink-0">
+                  <div className="w-8 h-8 rounded-full bg-[#EDE4D5] border border-stone-200 flex items-center justify-center text-stone-500 group-hover:text-[#7A245A] flex-shrink-0">
                     <Maximize2 className="w-3.5 h-3.5" />
                   </div>
                 </div>
@@ -321,7 +321,7 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
           <div className="mt-10 text-center">
             <Link
               to="/gallery"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-stone-300 text-xs sm:text-sm font-semibold text-[#29251F] hover:border-[#7A245A] hover:text-[#7A245A] transition-all bg-[#FAF8F4]"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-stone-300 text-xs sm:text-sm font-semibold text-[#29251F] hover:border-[#7A245A] hover:text-[#7A245A] transition-all bg-[#EDE4D5]"
             >
               <span>Explore Complete 42+ Event Photo Gallery &rarr;</span>
             </Link>
@@ -331,9 +331,9 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
 
       {/* 5.5 Targeted Searches & Neighborhood Coverage */}
       {pageData.targetKeywords && pageData.targetKeywords.length > 0 && (
-        <section className="py-12 bg-white border-b border-stone-200/80">
+        <section className="py-12 bg-[#F3ECE1] border-b border-stone-200/80">
           <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="bg-[#FAF8F4] rounded-3xl p-6 sm:p-8 border border-stone-200/80">
+            <div className="bg-[#EDE4D5] rounded-3xl p-6 sm:p-8 border border-stone-200/80">
               <div className="flex items-center gap-2 mb-3">
                 <Sparkles className="w-4 h-4 text-[#88245D]" />
                 <h3 className="text-sm font-bold tracking-wider uppercase text-[#88245D]">
@@ -347,7 +347,7 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
                 {pageData.targetKeywords.map((kw, i) => (
                   <span
                     key={i}
-                    className="px-3 py-1.5 rounded-full bg-white border border-stone-200 text-stone-700 text-xs font-medium shadow-2xs hover:border-[#88245D] hover:text-[#88245D] transition-colors"
+                    className="px-3 py-1.5 rounded-full bg-[#F3ECE1] border border-stone-200 text-stone-700 text-xs font-medium shadow-2xs hover:border-[#88245D] hover:text-[#88245D] transition-colors"
                   >
                     ✓ {kw}
                   </span>
@@ -376,7 +376,7 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
       )}
 
       {/* 6. Local FAQ Accordion */}
-      <section className="py-16 sm:py-24 bg-[#FAF8F4]">
+      <section className="py-16 sm:py-24 bg-[#EDE4D5]">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <div className="inline-flex items-center gap-2 text-xs font-bold tracking-[0.25em] uppercase text-[#88245D] mb-2">
@@ -397,10 +397,12 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
               return (
                 <div
                   key={idx}
-                  className="rounded-2xl bg-white border border-stone-200/80 overflow-hidden shadow-xs transition-all"
+                  className="rounded-2xl bg-[#F3ECE1] border border-stone-200/80 overflow-hidden shadow-xs transition-all"
                 >
                   <button
                     onClick={() => handleToggleFaq(idx)}
+                    aria-expanded={isOpen}
+                    aria-controls={`faq-answer-${idx}`}
                     className="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif text-base sm:text-lg font-bold text-[#29251F] hover:text-[#7A245A] transition-colors touch-manipulation cursor-pointer"
                   >
                     <span>{faq.question}</span>
@@ -411,18 +413,20 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
                     />
                   </button>
 
-                  {isOpen && (
-                    <div className="px-6 pb-5 pt-1 text-xs sm:text-sm text-stone-600 leading-relaxed font-light border-t border-stone-100">
-                      {faq.answer}
-                    </div>
-                  )}
+                  <div
+                    id={`faq-answer-${idx}`}
+                    hidden={!isOpen}
+                    className="px-6 pb-5 pt-1 text-xs sm:text-sm text-stone-600 leading-relaxed font-light border-t border-stone-100"
+                  >
+                    {faq.answer}
+                  </div>
                 </div>
               );
             })}
           </div>
 
           {/* Direct Assistance CTA */}
-          <div className="mt-12 text-center p-6 rounded-2xl bg-white border border-stone-200/80">
+          <div className="mt-12 text-center p-6 rounded-2xl bg-[#F3ECE1] border border-stone-200/80">
             <h4 className="font-serif font-bold text-lg text-[#29251F] mb-1">
               Have a specific venue requirement or Muhurtham query?
             </h4>
@@ -432,7 +436,7 @@ export const LocalSeoPage: React.FC<LocalSeoPageProps> = ({ customSlug }) => {
             <div className="flex flex-wrap items-center justify-center gap-3">
               <a
                 href={`tel:+91${siteConfig.phone}`}
-                className="px-5 py-2.5 rounded-full bg-[#FAF8F4] border border-stone-300 text-xs font-semibold text-[#29251F] hover:border-[#7A245A] hover:text-[#7A245A] transition-colors"
+                className="px-5 py-2.5 rounded-full bg-[#EDE4D5] border border-stone-300 text-xs font-semibold text-[#29251F] hover:border-[#7A245A] hover:text-[#7A245A] transition-colors"
               >
                 Call +91 95972 65450
               </a>

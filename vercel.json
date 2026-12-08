@@ -46,11 +46,5 @@
         }
       ]
     }
-  ],
-  "rewrites": [
-    {
-      "source": "/((?!assets/|favicon.*|apple-touch-icon.*|robots\\.txt|sitemap\\.xml|google.*\\.html|.*\\.(?:png|jpg|jpeg|webp|svg|ico|json|txt|xml)$).*)",
-      "destination": "/index.html"
-    }
   ]
 }

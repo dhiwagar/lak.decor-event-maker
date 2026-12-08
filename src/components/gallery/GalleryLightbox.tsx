@@ -60,7 +60,7 @@ export const GalleryLightbox: React.FC<GalleryLightboxProps> = ({
 
         <button
           onClick={onClose}
-          className="p-2.5 rounded-full bg-white/10 hover:bg-white/25 text-white transition-colors"
+          className="p-2.5 rounded-full bg-white/10 hover:bg-[#F3ECE1]/25 text-white transition-colors"
           aria-label="Close Lightbox"
         >
           <X className="w-6 h-6" />
@@ -73,7 +73,7 @@ export const GalleryLightbox: React.FC<GalleryLightboxProps> = ({
           e.stopPropagation();
           onPrev();
         }}
-        className="absolute left-4 top-1/2 -translate-y-1/2 p-3 rounded-full bg-white/10 hover:bg-white/25 text-white transition-colors z-20"
+        className="absolute left-4 top-1/2 -translate-y-1/2 p-3 rounded-full bg-white/10 hover:bg-[#F3ECE1]/25 text-white transition-colors z-20"
         aria-label="Previous Image"
       >
         <ChevronLeft className="w-7 h-7" />
@@ -84,7 +84,7 @@ export const GalleryLightbox: React.FC<GalleryLightboxProps> = ({
           e.stopPropagation();
           onNext();
         }}
-        className="absolute right-4 top-1/2 -translate-y-1/2 p-3 rounded-full bg-white/10 hover:bg-white/25 text-white transition-colors z-20"
+        className="absolute right-4 top-1/2 -translate-y-1/2 p-3 rounded-full bg-white/10 hover:bg-[#F3ECE1]/25 text-white transition-colors z-20"
         aria-label="Next Image"
       >
         <ChevronRight className="w-7 h-7" />

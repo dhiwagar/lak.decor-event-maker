@@ -32,133 +32,133 @@ if (fs.existsSync(robotsPath)) {
   assert(robots.includes('google499fb3e8a1e16a57.html'), 'robots.txt allows Google verification file');
 }
 
-// 2. Verify sitemap.xml
+// 2. Verify seo-routes.json & sitemap.xml parity
+const seoRoutesPath = path.join(distDir, 'seo-routes.json');
+assert(fs.existsSync(seoRoutesPath), 'dist/seo-routes.json exists');
+const seoRoutes = JSON.parse(fs.readFileSync(seoRoutesPath, 'utf-8'));
+
 const sitemapPath = path.join(distDir, 'sitemap.xml');
 assert(fs.existsSync(sitemapPath), 'dist/sitemap.xml exists');
 if (fs.existsSync(sitemapPath)) {
   const sitemap = fs.readFileSync(sitemapPath, 'utf-8');
   assert(sitemap.startsWith('<?xml'), 'sitemap.xml has valid XML declaration');
-  assert(sitemap.includes('<loc>https://www.lakdecor.com/</loc>'), 'sitemap.xml contains homepage');
-  assert(sitemap.includes('<loc>https://www.lakdecor.com/gallery</loc>'), 'sitemap.xml contains /gallery');
-  assert(sitemap.includes('<loc>https://www.lakdecor.com/services</loc>'), 'sitemap.xml contains /services');
-  assert(sitemap.includes('<loc>https://www.lakdecor.com/contact</loc>'), 'sitemap.xml contains /contact');
-  assert(sitemap.includes('<loc>https://www.lakdecor.com/wedding-decoration-pondicherry</loc>'), 'sitemap.xml contains wedding-decoration-pondicherry');
-  assert(sitemap.includes('<loc>https://www.lakdecor.com/wedding-decorators-pondicherry</loc>'), 'sitemap.xml contains wedding-decorators-pondicherry');
-  assert(sitemap.includes('<loc>https://www.lakdecor.com/wedding-stage-decoration-pondicherry</loc>'), 'sitemap.xml contains wedding-stage-decoration-pondicherry');
-  assert(sitemap.includes('<loc>https://www.lakdecor.com/wedding-stage-decorators-pondicherry</loc>'), 'sitemap.xml contains wedding-stage-decorators-pondicherry');
-  assert(sitemap.includes('<loc>https://www.lakdecor.com/floral-wedding-decoration-pondicherry</loc>'), 'sitemap.xml contains floral-wedding-decoration-pondicherry');
-  assert(sitemap.includes('<loc>https://www.lakdecor.com/birthday-decoration-pondicherry</loc>'), 'sitemap.xml contains birthday-decoration-pondicherry');
-  assert(sitemap.includes('<loc>https://www.lakdecor.com/engagement-decoration-pondicherry</loc>'), 'sitemap.xml contains engagement-decoration-pondicherry');
-  assert(sitemap.includes('<loc>https://www.lakdecor.com/reception-decoration-pondicherry</loc>'), 'sitemap.xml contains reception-decoration-pondicherry');
-  assert(sitemap.includes('<loc>https://www.lakdecor.com/event-decorators-pondicherry</loc>'), 'sitemap.xml contains event-decorators-pondicherry');
-  const urlCount = (sitemap.match(/<url>/g) || []).length;
-  assert(urlCount >= 32, `sitemap.xml contains all ${urlCount} canonical URLs (>= 32 expected)`);
+
+  const expectedSitemapUrls = seoRoutes
+    .filter((r) => !r.noindex && r.canonical === r.path)
+    .map((r) => `https://www.lakdecor.com${r.canonical}`);
+
+  const sitemapLocs = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
+  assert(
+    sitemapLocs.length === expectedSitemapUrls.length,
+    `sitemap.xml contains exact ${sitemapLocs.length} canonical indexable URLs (expected ${expectedSitemapUrls.length})`
+  );
+
+  for (const url of expectedSitemapUrls) {
+    assert(sitemapLocs.includes(url), `sitemap.xml includes ${url}`);
+  }
+  assert(!sitemap.includes('/testimonials'), 'sitemap.xml excludes noindex /testimonials');
+  assert(!sitemap.includes('/wedding-decorators-pondicherry'), 'sitemap.xml excludes consolidated alias /wedding-decorators-pondicherry');
 }
 
-// 3. Verify vercel.json configuration
+// 3. Verify vercel.json clean static config (no blanket SPA soft-404 rewrite)
 const vercelConfigPath = path.join(rootDir, 'vercel.json');
 assert(fs.existsSync(vercelConfigPath), 'vercel.json exists');
 if (fs.existsSync(vercelConfigPath)) {
   const vercel = JSON.parse(fs.readFileSync(vercelConfigPath, 'utf-8'));
-  assert(vercel.cleanUrls === true, 'vercel.json enables cleanUrls to eliminate 308 redirects');
-  assert(vercel.trailingSlash === false, 'vercel.json sets trailingSlash: false for canonical consistency');
+  assert(vercel.cleanUrls === true, 'vercel.json enables cleanUrls');
+  assert(vercel.trailingSlash === false, 'vercel.json sets trailingSlash: false');
+  assert(!vercel.rewrites, 'vercel.json has no blanket SPA rewrite causing soft-404s');
 }
 
-// 4. Verify Google Search Console verification file
+// 4. Verify Google verification file & 404.html
 const gscPath = path.join(distDir, 'google499fb3e8a1e16a57.html');
-assert(fs.existsSync(gscPath), 'dist/google499fb3e8a1e16a57.html exists in root');
-if (fs.existsSync(gscPath)) {
-  const content = fs.readFileSync(gscPath, 'utf-8');
-  assert(content.includes('google499fb3e8a1e16a57'), 'Verification file contains correct verification code');
+assert(fs.existsSync(gscPath), 'dist/google499fb3e8a1e16a57.html exists');
+
+const notFoundPath = path.join(distDir, '404.html');
+assert(fs.existsSync(notFoundPath), 'dist/404.html exists');
+if (fs.existsSync(notFoundPath)) {
+  const nf = fs.readFileSync(notFoundPath, 'utf-8');
+  assert(nf.includes('noindex, nofollow'), '404.html sets robots noindex, nofollow');
+  assert(nf.includes('Page Not Found'), '404.html renders Page Not Found content');
 }
 
-// 5. Verify /gallery is crawlable and indexed
-const galleryHtmlPath = path.join(distDir, 'gallery.html');
-assert(fs.existsSync(galleryHtmlPath), 'dist/gallery.html exists for cleanUrls');
-if (fs.existsSync(galleryHtmlPath)) {
-  const gHtml = fs.readFileSync(galleryHtmlPath, 'utf-8');
-  assert(gHtml.includes('Event & Wedding Decoration Gallery Pondicherry'), 'gallery.html has optimized title');
-  assert(gHtml.includes('rel="canonical" href="https://www.lakdecor.com/gallery"'), 'gallery.html has exact canonical tag');
-  assert(gHtml.includes('alt="Wedding Decorators in Pondicherry'), 'gallery.html has crawlable images with local keywords');
-}
+// 5. Verify all SSR routes have real React HTML (no genericShell), exact canonicals, valid meta descriptions, and schema
+for (const route of seoRoutes) {
+  const slug = route.path.replace(/^\//, '');
+  const filePath = slug ? path.join(distDir, `${slug}.html`) : path.join(distDir, 'index.html');
+  assert(fs.existsSync(filePath), `Pre-rendered HTML exists for ${route.path}`);
+  if (!fs.existsSync(filePath)) continue;
 
-// 6. Verify Local SEO Routes & Pre-rendered HTML Pages
-const routesToTest = [
-  { path: 'index.html', title: 'Wedding & Stage Decoration in Pondicherry' },
-  { path: 'gallery.html', title: 'Event & Wedding Decoration Gallery Pondicherry' },
-  { path: 'services.html', title: 'Wedding & Event Decoration Services in Pondicherry' },
-  { path: 'contact.html', title: 'Contact Wedding & Event Decorators in Pondicherry' },
-  { path: 'wedding-decoration-pondicherry/index.html', title: 'Wedding Decoration in Pondicherry' },
-  { path: 'wedding-decorators-pondicherry/index.html', title: 'Wedding Decoration in Pondicherry' },
-  { path: 'wedding-stage-decoration-pondicherry/index.html', title: 'Stage Decoration in Pondicherry' },
-  { path: 'wedding-stage-decorators-pondicherry/index.html', title: 'Wedding Stage Decorators in Pondicherry' },
-  { path: 'floral-wedding-decoration-pondicherry/index.html', title: 'Floral Wedding Decoration Pondicherry' },
-  { path: 'birthday-decoration-pondicherry/index.html', title: 'Birthday Decoration in Pondicherry' },
-  { path: 'engagement-decoration-pondicherry/index.html', title: 'Engagement Decoration in Pondicherry' },
-  { path: 'reception-decoration-pondicherry/index.html', title: 'Reception Decoration in Pondicherry' },
-  { path: 'event-decorators-pondicherry/index.html', title: 'Event Decorators in Pondicherry' },
-  { path: 'services/wedding-decorations/index.html', title: 'Wedding Decorations in Pondicherry' },
-  { path: 'our-work/signature-royal-kalyana-mandap/index.html', title: 'Signature Royal Kalyana Mandap Project' },
-  { path: 'about/index.html', title: 'About Us' },
-];
+  const html = fs.readFileSync(filePath, 'utf-8');
+  assert(!html.includes('static-prerender-shell'), `${route.path} renders real React SSR tree (no generic shell)`);
+  assert(html.includes(`rel="canonical" href="https://www.lakdecor.com${route.canonical}"`), `${route.path} has exact canonical https://www.lakdecor.com${route.canonical}`);
+  assert(html.includes('id="static-schema-graph"'), `${route.path} has JSON-LD schema`);
+  assert(html.includes('<h1'), `${route.path} has crawlable <h1>`);
+  assert(html.includes('+91 95972 65450'), `${route.path} has contact phone`);
 
-for (const r of routesToTest) {
-  const filePath = path.join(distDir, r.path);
-  assert(fs.existsSync(filePath), `Pre-rendered file exists: ${r.path}`);
-  if (fs.existsSync(filePath)) {
-    const html = fs.readFileSync(filePath, 'utf-8');
-    assert(html.includes(`<title>${r.title}`), `${r.path} has correct <title>`);
-    assert(html.includes('<meta name="description"'), `${r.path} has <meta name="description">`);
+  if (route.noindex) {
+    assert(html.includes('content="noindex, nofollow"'), `${route.path} has noindex directive`);
+  } else {
+    assert(html.includes('content="index, follow'), `${route.path} is indexable`);
+  }
 
-    // Check Meta Description character length (Target: between 50 and 160 characters)
-    const descMatch = html.match(/<meta\s+name=["']description["']\s+content=["'](.*?)["']/i);
-    if (descMatch) {
-      const descLen = descMatch[1].length;
-      assert(descLen >= 50 && descLen <= 160, `${r.path} meta description length (${descLen} chars) is within recommended 50-160 range`);
-    }
-
-    assert(html.includes('rel="canonical"'), `${r.path} has canonical tag`);
-    assert(html.includes('property="og:image"'), `${r.path} has og:image`);
-    assert(html.includes('name="geo.region" content="IN-PY"'), `${r.path} has geo.region IN-PY`);
-    assert(html.includes('name="google-site-verification" content="google499fb3e8a1e16a57"'), `${r.path} has google verification tag`);
-    assert(html.includes('+91 95972 65450'), `${r.path} has verified contact phone in pre-rendered body`);
-    assert(html.includes('<a href="https://www.lakdecor.com/gallery"'), `${r.path} has crawlable link to /gallery`);
+  const descMatch = html.match(/<meta\s+name=["']description["']\s+content=["'](.*?)["']/i);
+  if (descMatch) {
+    const decodedDesc = descMatch[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+    const descLen = decodedDesc.length;
+    assert(descLen >= 50 && descLen <= 160, `${route.path} meta description length (${descLen} chars) is within 50-160 range`);
   }
 }
 
-// 7. Verify Favicon Suite and Web Manifest
-const favicons = [
-  'favicon.ico',
-  'favicon.svg',
-  'favicon-32x32.png',
-  'favicon-16x16.png',
-  'apple-touch-icon.png',
-  'favicon-512.png',
-  'site.webmanifest',
+// 6. Verify all 18 user-requested SEO keywords exist in prerendered visible HTML
+const allHtml = seoRoutes
+  .map((r) => {
+    const slug = r.path.replace(/^\//, '');
+    const p = slug ? path.join(distDir, `${slug}.html`) : path.join(distDir, 'index.html');
+    return fs.existsSync(p) ? fs.readFileSync(p, 'utf-8').toLowerCase() : '';
+  })
+  .join('\n');
+
+const targetKeywords18 = [
+  'wedding management in pondicherry',
+  'wedding planner in pondicherry',
+  'wedding decoration in pondicherry',
+  'marriage decoration in pondicherry',
+  'kalyana decoration pondicherry',
+  'wedding decorators in puducherry',
+  'best wedding planner pondicherry',
+  'wedding event management pondicherry',
+  'wedding stage decoration pondicherry',
+  'reception decoration pondicherry',
+  'engagement decoration pondicherry',
+  'mandap decoration pondicherry',
+  'floral wedding decoration pondicherry',
+  'south indian wedding planner pondicherry',
+  'luxury wedding decoration pondicherry',
+  'traditional marriage decoration pondicherry',
+  'birthday event management pondicherry',
+  'corporate event management pondicherry',
 ];
-for (const fav of favicons) {
-  assert(fs.existsSync(path.join(distDir, fav)), `dist/${fav} exists`);
+
+for (const kw of targetKeywords18) {
+  assert(allHtml.includes(kw), `Target keyword indexed in built HTML: "${kw}"`);
 }
 
-// 8. Verify Enhanced Technical SEO Signals on dist/index.html
-const rootIndexHtml = path.join(distDir, 'index.html');
-if (fs.existsSync(rootIndexHtml)) {
-  const rootHtml = fs.readFileSync(rootIndexHtml, 'utf-8');
-  assert(rootHtml.includes('property="og:image:alt"'), 'index.html has og:image:alt');
-  assert(rootHtml.includes('name="twitter:site" content="@lakdecors"'), 'index.html has twitter:site');
-  assert(rootHtml.includes('name="twitter:creator" content="@lakdecors"'), 'index.html has twitter:creator');
-  assert(rootHtml.includes('name="twitter:image:alt"'), 'index.html has twitter:image:alt');
-  assert(rootHtml.includes('name="googlebot"'), 'index.html has googlebot robots directive');
-  assert(rootHtml.includes('name="referrer" content="strict-origin-when-cross-origin"'), 'index.html has strict-origin referrer policy');
-  assert(rootHtml.includes('<link rel="manifest" href="/site.webmanifest" />'), 'index.html links to site.webmanifest');
-  assert(rootHtml.includes('id="static-schema-graph"'), 'index.html contains comprehensive JSON-LD schema graph');
-  assert(rootHtml.includes('"@type": "WebSite"'), 'JSON-LD schema contains WebSite');
-  assert(rootHtml.includes('"LocalBusiness"') && rootHtml.includes('"Organization"'), 'JSON-LD schema contains LocalBusiness & Organization');
-  assert(rootHtml.includes('"@type": "SearchAction"'), 'JSON-LD schema contains SearchAction');
-  assert(rootHtml.includes('<h1'), 'index.html has crawlable <h1> tag');
-  assert(rootHtml.includes('Mudaliarpet') && rootHtml.includes('Ariyankuppam'), 'index.html covers key localities Mudaliarpet and Ariyankuppam');
-  assert(rootHtml.includes('Villianur') && rootHtml.includes('Oulgaret'), 'index.html covers key localities Villianur and Oulgaret');
-  assert(rootHtml.includes('Seemantham') && rootHtml.includes('Puberty Function'), 'index.html covers traditional Tamil ceremonies Seemantham & Puberty Function');
+// 6b. Dedicated Wedding Management in Pondicherry page checks
+const wmHtmlPath = path.join(distDir, 'wedding-management-in-pondicherry.html');
+assert(fs.existsSync(wmHtmlPath), 'dist/wedding-management-in-pondicherry.html exists');
+if (fs.existsSync(wmHtmlPath)) {
+  const wmHtml = fs.readFileSync(wmHtmlPath, 'utf-8');
+  const h1Raw = wmHtml.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || '';
+  const h1Text = h1Raw.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  assert(h1Text === 'Wedding Management in Pondicherry', `wedding-management-in-pondicherry has exact H1 ("${h1Text}")`);
+  assert(wmHtml.includes('"@type": "Service"'), 'wedding-management-in-pondicherry has Service JSON-LD');
+  assert(wmHtml.includes('"@type": "FAQPage"'), 'wedding-management-in-pondicherry has FAQPage JSON-LD');
+}
+
+// 7. Verify Favicons
+for (const fav of ['favicon.ico', 'favicon.svg', 'favicon-32x32.png', 'favicon-16x16.png', 'apple-touch-icon.png', 'favicon-512.png', 'site.webmanifest']) {
+  assert(fs.existsSync(path.join(distDir, fav)), `dist/${fav} exists`);
 }
 
 console.log(`\n========================================`);

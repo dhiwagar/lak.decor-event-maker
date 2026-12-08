@@ -43,10 +43,11 @@ export const TestimonialsPage: React.FC = () => {
   return (
     <div>
       <SEO
-        title="Client Reviews & Testimonials | lakdecors and events Pondicherry"
-        description="Read real client testimonials and reviews for lakdecors and events. Trusted wedding and birthday party decoration specialists in Pondicherry & Puducherry."
+        title="Client Feedback & Reviews | lakdecors and events Pondicherry"
+        description="Explore client feedback shared with lakdecors and events and contact our Pondicherry wedding planner & decoration team to discuss your celebration."
         canonicalUrl="https://www.lakdecor.com/testimonials"
-        keywords="wedding decorator reviews pondicherry, event decorator ratings puducherry, lak decor customer feedback"
+        keywords="best wedding planner pondicherry, wedding decorators in puducherry, lakdecors and events reviews"
+        noindex={true}
         structuredData={[
           getLocalBusinessSchema(),
           getBreadcrumbSchema([
@@ -65,7 +66,7 @@ export const TestimonialsPage: React.FC = () => {
       />
 
       {/* Featured Big Editorial Quote Carousel */}
-      <section className="py-20 bg-[#FAF8F4]">
+      <section className="py-20 bg-[#EDE4D5]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="FEATURED MEMORY"
@@ -81,7 +82,7 @@ export const TestimonialsPage: React.FC = () => {
       </section>
 
       {/* Reviews Grid */}
-      <section className="py-20 lg:py-28 bg-[#F6F1EA]">
+      <section className="py-20 lg:py-28 bg-[#E4D9C7]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10">
             <h3 className="text-3xl font-serif font-medium text-[#29251F]">
@@ -94,7 +95,7 @@ export const TestimonialsPage: React.FC = () => {
                   onClick={() => setFilter(c.id)}
                   className={`px-5 py-2 rounded-full text-xs sm:text-sm font-medium transition-all ${filter === c.id
                     ? 'luxury-gradient-btn shadow-md text-white'
-                    : 'bg-white text-stone-600 border border-stone-200 hover:border-[#B18B59]'
+                    : 'bg-[#F3ECE1] text-stone-600 border border-stone-200 hover:border-[#B18B59]'
                     }`}
                 >
                   {c.label}
@@ -107,11 +108,11 @@ export const TestimonialsPage: React.FC = () => {
             {filtered.map((t) => (
               <SpotlightCard
                 key={t.id}
-                className="bg-white rounded-3xl p-8 border border-stone-200/80 shadow-md flex flex-col justify-between"
+                className="bg-[#F3ECE1] rounded-3xl p-8 border border-stone-200/80 shadow-md flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
-                    <span className="px-3 py-1 rounded-full text-[11px] font-semibold bg-[#FAF8F4] text-[#7A245A] border border-stone-200">
+                    <span className="px-3 py-1 rounded-full text-[11px] font-semibold bg-[#EDE4D5] text-[#7A245A] border border-stone-200">
                       {t.eventType}
                     </span>
                     <div className="flex text-amber-400">
@@ -127,7 +128,7 @@ export const TestimonialsPage: React.FC = () => {
                 </div>
 
                 <div className="pt-4 border-t border-stone-100 flex items-center gap-3">
-                  <div className="w-11 h-11 rounded-full border border-[#B18B59] bg-[#FAF8F4] text-[#7A245A] flex items-center justify-center" aria-hidden="true"><UserRound className="w-5 h-5" /></div>
+                  <div className="w-11 h-11 rounded-full border border-[#B18B59] bg-[#EDE4D5] text-[#7A245A] flex items-center justify-center" aria-hidden="true"><UserRound className="w-5 h-5" /></div>
                   <div>
                     <h4 className="text-sm font-semibold text-[#29251F] flex items-center gap-1">
                       {t.clientName}

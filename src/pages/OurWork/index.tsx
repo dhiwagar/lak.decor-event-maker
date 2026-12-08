@@ -26,12 +26,12 @@ export const OurWorkPage: React.FC = () => {
   });
 
   return (
-    <div className="min-h-screen bg-[#FAF8F4]">
+    <div className="min-h-screen bg-[#EDE4D5]">
       <SEO
-        title="Our Work & Featured Projects | Event Decorators in Pondicherry"
-        description="Explore real event decoration case studies in Pondicherry: royal weddings, reception stages, outdoor lawn ceremonies, and milestone celebrations by lakdecors and events."
+        title="Decoration Portfolio & Wedding Case Studies | lakdecors and events Pondicherry"
+        description="Explore wedding management, floral reception stages, kalyana mandaps, and birthday event setups from the lakdecors and events Pondicherry portfolio."
         canonicalUrl="https://www.lakdecor.com/our-work"
-        keywords="event decoration projects pondicherry, wedding stage case studies puducherry, lak decor portfolio"
+        keywords="luxury wedding decoration pondicherry, traditional marriage decoration pondicherry, wedding planner in pondicherry"
         structuredData={[
           getLocalBusinessSchema(),
           getBreadcrumbSchema([
@@ -63,7 +63,7 @@ export const OurWorkPage: React.FC = () => {
                 className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300 ${
                   activeCategory === cat.id
                     ? 'luxury-gradient-btn shadow-md text-white scale-105'
-                    : 'bg-white text-stone-600 hover:text-[#7A245A] border border-stone-200/80 hover:border-[#B18B59]/40'
+                    : 'bg-[#F3ECE1] text-stone-600 hover:text-[#7A245A] border border-stone-200/80 hover:border-[#B18B59]/40'
                 }`}
               >
                 {cat.label}
@@ -76,7 +76,7 @@ export const OurWorkPage: React.FC = () => {
             {filteredProjects.map((project) => (
               <SpotlightCard
                 key={project.id}
-                className="bg-white rounded-3xl border border-stone-200/80 shadow-md hover:shadow-xl transition-all duration-500 overflow-hidden flex flex-col group"
+                className="bg-[#F3ECE1] rounded-3xl border border-stone-200/80 shadow-md hover:shadow-xl transition-all duration-500 overflow-hidden flex flex-col group"
               >
                 <Link to={`/our-work/${project.slug}`} className="flex flex-col h-full">
                   {/* Clean Hero Photo - Smooth zoom only, NO text overlay */}
@@ -93,7 +93,7 @@ export const OurWorkPage: React.FC = () => {
                   <div className="p-6 flex-1 flex flex-col justify-between">
                     <div>
                       <div className="flex items-center justify-between gap-2 mb-2.5">
-                        <span className="text-[10px] font-bold tracking-wider uppercase text-[#B18B59] bg-[#FAF8F4] px-2.5 py-0.5 rounded-full border border-stone-200/60">
+                        <span className="text-[10px] font-bold tracking-wider uppercase text-[#B18B59] bg-[#EDE4D5] px-2.5 py-0.5 rounded-full border border-stone-200/60">
                           {project.categoryLabel}
                         </span>
                         <div className="flex items-center gap-1 text-xs text-stone-400">

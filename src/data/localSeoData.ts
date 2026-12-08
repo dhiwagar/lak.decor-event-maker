@@ -27,18 +27,147 @@ export interface LocalSeoPageData {
 }
 
 export const localSeoPages: Record<string, LocalSeoPageData> = {
+  'wedding-management-in-pondicherry': {
+    slug: 'wedding-management-in-pondicherry',
+    path: '/wedding-management-in-pondicherry',
+    metaTitle: 'Wedding Management in Pondicherry | Best Wedding Planner | lakdecors',
+    metaDescription:
+      'Complete wedding management in Pondicherry by lakdecors and events. South Indian wedding planner, mandap decor & stage execution. +91 95972 65450.',
+    h1: 'Wedding Management in Pondicherry',
+    badge: 'WEDDING MANAGEMENT & PLANNER IN PONDICHERRY',
+    leadParagraph:
+      'lakdecors and events offers complete wedding management in Pondicherry and Puducherry. As a trusted wedding planner in Pondicherry and South Indian wedding planner Pondicherry families rely on, we manage end-to-end wedding event management Pondicherry — from 3D stage concepts, Kalyana mandap decoration, Haldi & Mehendi setups, and reception staging to venue logistics and on-time overnight execution.',
+    heroImage: '/assets/images/real/emerald-wedding-stage-floral-chandeliers.webp',
+    targetKeywords: [
+      'Wedding Management in Pondicherry',
+      'Wedding Event Management Pondicherry',
+      'Wedding Planner in Pondicherry',
+      'Best Wedding Planner Pondicherry',
+      'South Indian Wedding Planner Pondicherry',
+      'Wedding Decoration in Pondicherry',
+      'Marriage Decoration in Pondicherry',
+      'Kalyana Decoration Pondicherry',
+      'Luxury Wedding Decoration Pondicherry',
+      'Traditional Marriage Decoration Pondicherry',
+      'Mandap Decoration Pondicherry',
+      'Wedding Decorators in Puducherry',
+    ],
+    serviceAreas: [
+      'Pondicherry City',
+      'Puducherry',
+      'White Town (French Quarter)',
+      'Lawspet',
+      'Mudaliarpet',
+      'Ariyankuppam',
+      'Villianur',
+      'Oulgaret',
+      'Kalapet',
+      'ECR Beach Resorts',
+      'Cuddalore',
+      'Villupuram',
+    ],
+    popularVenues: [
+      'Accord Puducherry & Shenbaga Hotel Convention Centre',
+      'The Sunway Manor & Anandha Inn Convention Centre',
+      'Beachside Resorts & Lawns along Pondicherry ECR',
+      'Heritage Courtyards & Boutique Villas in White Town',
+      'Anandha Thirumana Nilayam, AVRK Mahal & NT Mahal',
+      'Kalyana Mandapams across Lawspet, Mudaliarpet, Ariyankuppam & Villianur',
+    ],
+    keyInclusions: [
+      'End-to-End Wedding Management in Pondicherry from Concept to Post-Event Teardown',
+      'Custom 3D Stage & Mandap Moodboards Aligned with Ceremony Schedules',
+      'Complete Multi-Ritual Styling (Engagement, Haldi, Mehendi, Muhurtham & Reception)',
+      'Fresh Exotic Floral Sourcing, Cold-Chain Preservation & Temple Garland Craftsmanship',
+      'Structural Truss Rigging, Calibrated 3000K Stage Lighting & Entrance Walkways',
+      'Dedicated On-Site Wedding Production Coordinator Throughout Every Ritual',
+    ],
+    features: [
+      {
+        title: 'Turnkey South Indian Wedding Management in Pondicherry',
+        description:
+          'From early-morning Tamil Muhurtham mandaps and Nischayathartham ceremonies to grand evening receptions, our wedding event management Pondicherry team coordinates every visual, structural, and floral timeline seamlessly.',
+      },
+      {
+        title: 'Bespoke Design, In-House Fabrication & Lighting',
+        description:
+          'With our own Pondicherry carpentry, floral design, and stage lighting workshop, we deliver luxury wedding decoration Pondicherry and traditional marriage decoration Pondicherry packages without middlemen delays.',
+      },
+      {
+        title: 'Venue Coordination Across Puducherry & ECR',
+        description:
+          'Whether hosting an intimate White Town heritage wedding, a grand Lawspet or Villianur mandapam celebration, or a breezy ECR beach resort ceremony, our crew handles site checks, power loads, and wind-safe rigging.',
+      },
+    ],
+    galleryImages: [
+      {
+        url: '/assets/images/real/emerald-wedding-stage-floral-chandeliers.webp',
+        title: 'Grand Emerald & Floral Chandelier Stage',
+        caption: 'Turnkey wedding management and luxury floral stage styling in Pondicherry.',
+      },
+      {
+        url: '/assets/images/real/signature-royal-wedding-mandap.webp',
+        title: 'Royal Kalyana Mandap Setup',
+        caption: 'Hand-carved pillars with fragrant Madurai jasmine garlands.',
+      },
+      {
+        url: '/assets/images/real/reception-modern-petal-stage.webp',
+        title: 'Sculptural Wave Reception Production',
+        caption: 'Coordinated evening reception stage with crystal lighting.',
+      },
+      {
+        url: '/assets/images/real/haldi-mehendi-floral-swing.webp',
+        title: 'Pre-Wedding Haldi & Mehendi Setup',
+        caption: 'Vibrant marigold garden swing and traditional brass urlis.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What does wedding management in Pondicherry include with lakdecors and events?',
+        answer:
+          'Our wedding management in Pondicherry covers full visual planning, 3D stage and mandap design, engagement, Haldi, Mehendi, Muhurtham, and reception decor coordination, floral sourcing, lighting rigging, entrance walkways, and dedicated on-site execution.',
+      },
+      {
+        question: 'How early should we book wedding event management in Pondicherry?',
+        answer:
+          'For peak Tamil Muhurtham seasons, we recommend booking 2 to 6 months ahead so our wedding planner Pondicherry team can complete venue measurements, finalize your custom moodboard, and reserve your production crew.',
+      },
+      {
+        question: 'Do you manage both traditional South Indian weddings and luxury resort weddings in Puducherry?',
+        answer:
+          'Yes. As an experienced South Indian wedding planner Pondicherry studio, we handle traditional temple mandapams across Lawspet, Mudaliarpet, and Villianur as well as luxury beach and convention centre weddings along ECR and White Town.',
+      },
+      {
+        question: 'Can you handle wedding management outside Pondicherry city?',
+        answer:
+          'Yes, our team regularly manages weddings and event setups across Puducherry, Cuddalore, Villupuram, Tindivanam, and the Chennai ECR corridor.',
+      },
+    ],
+  },
+
   'wedding-decoration-pondicherry': {
     slug: 'wedding-decoration-pondicherry',
     path: '/wedding-decoration-pondicherry',
-    metaTitle: 'Wedding Decoration in Pondicherry | lakdecors and events',
+    metaTitle: 'Wedding Decoration & Wedding Planner in Pondicherry | lakdecors and events',
     metaDescription:
-      'Wedding decoration in Pondicherry with floral mandaps, traditional marriage stages and entrance decor. Explore our work and call +91 95972 65450.',
-    h1: 'Wedding Decoration in Pondicherry',
-    badge: 'PONDICHERRY WEDDING SPECIALISTS',
+      'Wedding decoration, wedding management & wedding planner in Pondicherry. Kalyana decoration, floral mandaps & traditional marriage stages. Call +91 95972 65450.',
+    h1: 'Wedding Decoration & Management in Pondicherry',
+    badge: 'PONDICHERRY WEDDING PLANNER & DECOR SPECIALISTS',
     leadParagraph:
-      'lakdecors and events offers wedding decoration in Pondicherry, from traditional temple Kalyana mandaps and jasmine garlands to floral marriage stages and outdoor venue setups. Explore our designs and discuss your venue, colours and event date with our team.',
+      'lakdecors and events is your trusted wedding planner in Pondicherry for complete wedding management in Pondicherry, luxury wedding decoration Pondicherry, and traditional marriage decoration Pondicherry. From Kalyana decoration Pondicherry with temple mandaps and jasmine garlands to full wedding event management Pondicherry across Puducherry, we coordinate every stage, floral entrance, and ceremony detail.',
     heroImage: '/assets/images/real/signature-royal-wedding-mandap.webp',
     targetKeywords: [
+      'Wedding Management in Pondicherry',
+      'Wedding Planner in Pondicherry',
+      'Best Wedding Planner Pondicherry',
+      'Wedding Event Management Pondicherry',
+      'South Indian Wedding Planner Pondicherry',
+      'Wedding Decoration in Pondicherry',
+      'Marriage Decoration in Pondicherry',
+      'Kalyana Decoration Pondicherry',
+      'Luxury Wedding Decoration Pondicherry',
+      'Traditional Marriage Decoration Pondicherry',
+      'Mandap Decoration Pondicherry',
       'Wedding Decorators in Pondicherry',
       'Best Wedding Decorators in Pondicherry',
       'Wedding Decoration Services Pondicherry',
@@ -100,9 +229,9 @@ export const localSeoPages: Record<string, LocalSeoPageData> = {
     ],
     features: [
       {
-        title: 'Heritage & Contemporary Mandap Artistry',
+        title: 'South Indian Wedding Planner & Traditional Marriage Artistry',
         description:
-          'Whether you desire an authentic South Indian temple wedding mandap with traditional brass bells and kuthu vilakku or a chic pastel floral canopy, our master florists fabricate custom setups tailored to your heritage.',
+          'As a dedicated South Indian wedding planner Pondicherry families trust, we blend authentic temple brass bells and kuthu vilakku with luxury wedding decoration Pondicherry palettes for traditional marriage decoration Pondicherry and Kalyana decoration Pondicherry.',
       },
       {
         title: 'Coastal Climate Freshness Guarantee',
@@ -110,9 +239,9 @@ export const localSeoPages: Record<string, LocalSeoPageData> = {
           'Pondicherry’s coastal humidity requires specialized floral preservation. We utilize cold-chain storage and hydration micro-misting protocols so every petal remains vibrant throughout your Muhurtham.',
       },
       {
-        title: 'Complete Wedding Event Planning',
+        title: 'Complete Wedding Event Management in Pondicherry',
         description:
-          'Our production team handles structural load tests, municipal venue permits, power distributions, and strict overnight deadlines with zero stress for the bride, groom, and family.',
+          'Whether you need the best wedding planner Pondicherry coordination or turnkey wedding event management Pondicherry, our production team handles stage rigging, lighting, timelines, and overnight installation with zero stress.',
       },
     ],
     galleryImages: [
@@ -139,9 +268,9 @@ export const localSeoPages: Record<string, LocalSeoPageData> = {
     ],
     faqs: [
       {
-        question: 'Who are the best wedding decorators in Pondicherry?',
+        question: 'Who is the best wedding planner and decorator in Pondicherry?',
         answer:
-          'lakdecors and events is recognized among the premier wedding decorators in Pondicherry, known for authentic South Indian temple mandaps, contemporary floral stages, and turnkey marriage event execution.',
+          'lakdecors and events is recognized among the premier wedding decorators in Puducherry and the best wedding planner Pondicherry team for complete wedding management in Pondicherry, traditional marriage decoration Pondicherry, and luxury wedding decoration Pondicherry.',
       },
       {
         question: 'How early should we book our wedding decoration in Pondicherry?',
@@ -164,19 +293,23 @@ export const localSeoPages: Record<string, LocalSeoPageData> = {
   'wedding-stage-decoration-pondicherry': {
     slug: 'wedding-stage-decoration-pondicherry',
     path: '/wedding-stage-decoration-pondicherry',
-    metaTitle: 'Stage Decoration in Pondicherry | Wedding Stages | lakdecors and events',
+    metaTitle: 'Wedding Stage & Mandap Decoration Pondicherry | lakdecors and events',
     metaDescription:
-      'Stage decoration in Pondicherry for weddings, receptions and engagements. Explore floral backdrops, mandaps and couple seating. Call +91 95972 65450.',
-    h1: 'Stage Decoration in Pondicherry for Weddings & Receptions',
-    badge: 'STAGE ARTISTRY & MANDAP SPECIALISTS',
+      'Wedding stage decoration Pondicherry & mandap decoration Pondicherry for marriage ceremonies, kalyana mandapams & receptions. Call +91 95972 65450.',
+    h1: 'Wedding Stage & Mandap Decoration in Pondicherry',
+    badge: 'STAGE ARTISTRY & MANDAP DECORATION SPECIALISTS',
     leadParagraph:
-      'Plan your stage decoration in Pondicherry with lakdecors and events. Choose traditional golden mandaps, floral wedding backdrops or contemporary reception stages, with couple seating and lighting coordinated for your venue and celebration.',
+      'Plan your wedding stage decoration Pondicherry and mandap decoration Pondicherry with lakdecors and events. Choose traditional marriage decoration Pondicherry golden mandaps, kalyana decoration Pondicherry floral backdrops, or luxury reception stages with coordinated lighting.',
     heroImage: '/assets/images/real/wedding-royal-golden-mandap.webp',
     targetKeywords: [
+      'Wedding Stage Decoration Pondicherry',
+      'Mandap Decoration Pondicherry',
+      'Kalyana Decoration Pondicherry',
+      'Traditional Marriage Decoration Pondicherry',
+      'Marriage Decoration in Pondicherry',
       'Wedding Stage Decoration in Pondicherry',
       'Wedding Stage Decorators in Pondicherry',
       'Best Wedding Stage Decoration in Pondicherry',
-      'Wedding Stage Decoration Pondicherry',
       'Wedding Stage Decoration Puducherry',
       'Wedding Stage Decorators Pondicherry',
       'Marriage Stage Decoration in Pondicherry',
@@ -383,15 +516,16 @@ export const localSeoPages: Record<string, LocalSeoPageData> = {
   'birthday-decoration-pondicherry': {
     slug: 'birthday-decoration-pondicherry',
     path: '/birthday-decoration-pondicherry',
-    metaTitle: 'Birthday Decoration in Pondicherry | 1st Birthday Decorators',
+    metaTitle: 'Birthday Decoration & Birthday Event Management Pondicherry | lakdecors',
     metaDescription:
-      'Creative birthday party decoration in Pondicherry. Organic pastel balloon arches, 3D marquee letters & theme styling across Puducherry. Call +91 95972 65450.',
-    h1: 'Birthday Party Decoration in Pondicherry',
-    badge: 'MILESTONE BIRTHDAY ARTISTRY',
+      'Birthday decoration & birthday event management Pondicherry. Organic balloon arches, 3D marquee letters & kids party themes. Call +91 95972 65450.',
+    h1: 'Birthday Decoration & Event Management in Pondicherry',
+    badge: 'BIRTHDAY EVENT MANAGEMENT & DECOR ARTISTRY',
     leadParagraph:
-      'Celebrate your child’s 1st birthday, sweet sixteen, or golden jubilee with imaginative, vibrant thematic decor in Pondicherry. From pastel balloon clouds to retro neon signs, we craft magical wonderlands.',
+      'Celebrate your child’s 1st birthday, sweet sixteen, or golden jubilee with complete birthday event management Pondicherry and thematic birthday decor in Puducherry. From pastel balloon clouds to retro neon signs, we craft magical wonderlands.',
     heroImage: '/assets/images/real/birthday-sarvesh-balloon-clouds.webp',
     targetKeywords: [
+      'Birthday Event Management Pondicherry',
       'Birthday Decoration in Pondicherry',
       'Birthday Decorators in Pondicherry',
       'Best Birthday Decoration Pondicherry',
@@ -490,13 +624,13 @@ export const localSeoPages: Record<string, LocalSeoPageData> = {
   'engagement-decoration-pondicherry': {
     slug: 'engagement-decoration-pondicherry',
     path: '/engagement-decoration-pondicherry',
-    metaTitle: 'Engagement Decoration in Pondicherry | Ring Ceremony Stages',
+    metaTitle: 'Engagement Decoration Pondicherry | Ring Ceremony Stages',
     metaDescription:
-      'Romantic engagement decoration in Pondicherry. Circular floral rings, couple arches, neon signs & ring ceremony stages in Puducherry. Call +91 95972 65450.',
-    h1: 'Engagement Ceremony Decoration in Pondicherry',
+      'Romantic engagement decoration Pondicherry. Circular floral rings, couple arches, neon signs & ring ceremony stages in Puducherry. Call +91 95972 65450.',
+    h1: 'Engagement Decoration in Pondicherry',
     badge: 'ROMANTIC ENGAGEMENT DESIGNS',
     leadParagraph:
-      'Begin your journey to forever with captivating, romance-infused engagement stages in Pondicherry. We craft circular floral wreaths, suspended botanical clouds, and fairy light curtains that set the perfect backdrop for your ring exchange.',
+      'Begin your journey to forever with captivating, romance-infused engagement decoration Pondicherry stages. We craft circular floral wreaths, suspended botanical clouds, and fairy light curtains that set the perfect backdrop for your ring exchange.',
     heroImage: '/assets/images/real/engagement-floral-halo-ring.webp',
     targetKeywords: [
       'Engagement Decoration Pondicherry',
@@ -587,15 +721,17 @@ export const localSeoPages: Record<string, LocalSeoPageData> = {
   'reception-decoration-pondicherry': {
     slug: 'reception-decoration-pondicherry',
     path: '/reception-decoration-pondicherry',
-    metaTitle: 'Reception Decoration in Pondicherry | Wedding Stage Backdrops',
+    metaTitle: 'Reception Decoration Pondicherry | Wedding Stage Backdrops',
     metaDescription:
-      'Grand wedding reception decoration in Pondicherry. Sculptural wave stages, crystal chandeliers, floral runways & couple seating. Call +91 95972 65450.',
-    h1: 'Reception Stage Decoration in Pondicherry',
+      'Grand reception decoration Pondicherry & luxury wedding decoration. Sculptural wave stages, crystal chandeliers & floral runways. Call +91 95972 65450.',
+    h1: 'Reception Decoration in Pondicherry',
     badge: 'GRAND BALLROOM & RECEPTION STAGES',
     leadParagraph:
-      'Make your celebratory grand finale unforgettable with dramatic reception staging in Pondicherry. We engineer sculptural 3D wave backdrops, suspended floral cloud runways, and sparkling crystal chandelier canopies.',
+      'Make your celebratory grand finale unforgettable with dramatic reception decoration Pondicherry and luxury wedding decoration Pondicherry staging. We engineer sculptural 3D wave backdrops, suspended floral cloud runways, and sparkling crystal chandelier canopies.',
     heroImage: '/assets/images/real/reception-modern-petal-stage.webp',
     targetKeywords: [
+      'Reception Decoration Pondicherry',
+      'Luxury Wedding Decoration Pondicherry',
       'Reception Stage Decoration Pondicherry',
       'Reception Decorators in Pondicherry',
       'Best Reception Stage Decoration Pondicherry',
@@ -685,15 +821,20 @@ export const localSeoPages: Record<string, LocalSeoPageData> = {
   'event-decorators-pondicherry': {
     slug: 'event-decorators-pondicherry',
     path: '/event-decorators-pondicherry',
-    metaTitle: 'Event Decorators in Pondicherry | Wedding & Party Planners',
+    metaTitle: 'Event Decorators & Corporate Event Management Pondicherry | lakdecors',
     metaDescription:
-      'Top event decorators in Pondicherry for weddings, birthdays, baby showers & corporate galas. Full-service event planning & decor. Call +91 95972 65450.',
-    h1: 'Event Decorators in Pondicherry & Puducherry',
-    badge: 'FULL-SERVICE EVENT DECORATION STUDIO',
+      'Wedding, birthday & corporate event management Pondicherry by lakdecors and events. Complete stage decor & planning in Puducherry. Call +91 95972 65450.',
+    h1: 'Event Decorators & Management in Pondicherry',
+    badge: 'FULL-SERVICE EVENT MANAGEMENT & DECOR STUDIO',
     leadParagraph:
-      'From corporate gala dinners and product launches to traditional South Indian Valaikappu (baby shower) ceremonies and joyful Haldi swings, lakdecors and events provides end-to-end decor production across Pondicherry.',
+      'From corporate event management Pondicherry gala dinners and birthday event management Pondicherry parties to wedding event management Pondicherry, traditional Valaikappu ceremonies, and joyful Haldi swings, lakdecors and events provides end-to-end planning and decor across Puducherry.',
     heroImage: '/assets/images/real/banquet-hall-red-carpet-aisle.webp',
     targetKeywords: [
+      'Wedding Event Management Pondicherry',
+      'Birthday Event Management Pondicherry',
+      'Corporate Event Management Pondicherry',
+      'Wedding Management in Pondicherry',
+      'Wedding Planner in Pondicherry',
       'Event Decorators in Pondicherry',
       'Best Event Decorators Pondicherry',
       'Event Decoration Services Pondicherry',

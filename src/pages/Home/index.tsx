@@ -86,10 +86,10 @@ export const HomePage: React.FC = () => {
   ];
 
   return (
-    <div className="overflow-hidden bg-[#FAF7F5]">
+    <div className="overflow-hidden bg-[#EDE4D5]">
       <SEO
-        title="Wedding & Stage Decoration in Pondicherry | lakdecors and events"
-        description="Wedding and stage decoration in Pondicherry by lakdecors and events. Explore floral mandaps, reception stages and real event photos. Call +91 95972 65450."
+        title="Wedding Planner & Decoration in Pondicherry | lakdecors and events"
+        description="Wedding management in Pondicherry, wedding planner & luxury wedding decoration. Kalyana mandaps, stages, birthday & corporate events. +91 95972 65450."
         keywords={ALL_TARGET_KEYWORDS_100.join(', ')}
         canonical="/"
         image="/assets/images/real/signature-royal-wedding-mandap.webp"
@@ -100,7 +100,7 @@ export const HomePage: React.FC = () => {
       <HeroSection onVideoClick={() => setVideoModalOpen(true)} />
 
       {/* 2. ABOUT & PROCESS SECTION (Side-by-side cards matching exact mockup layout) */}
-      <section className="py-12 sm:py-16 lg:py-20 bg-[#FAF7F5] relative">
+      <section className="py-12 sm:py-16 lg:py-20 bg-[#EDE4D5] relative">
         {/* Subtle decorative leaf watermark */}
         <div className="absolute top-10 right-0 w-64 h-64 pointer-events-none opacity-20">
           <svg viewBox="0 0 200 200" fill="none" className="w-full h-full text-[#88245D]">
@@ -115,7 +115,7 @@ export const HomePage: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
 
             {/* Left Card: About Élan Events (7 cols) */}
-            <div className="lg:col-span-7 bg-white rounded-[28px] sm:rounded-[36px] p-6 sm:p-8 lg:p-9 shadow-sm border border-stone-200/60 flex flex-col justify-between">
+            <div className="lg:col-span-7 bg-[#F3ECE1] rounded-[28px] sm:rounded-[36px] p-6 sm:p-8 lg:p-9 shadow-sm border border-stone-200/60 flex flex-col justify-between">
               <div className="grid grid-cols-1 sm:grid-cols-12 gap-6 items-center">
 
                 {/* Video / Thumbnail preview on left */}
@@ -129,7 +129,7 @@ export const HomePage: React.FC = () => {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
                   <div className="absolute inset-0 bg-black/35 group-hover:bg-black/20 transition-colors flex items-center justify-center">
-                    <div className="w-14 h-14 rounded-full bg-white text-[#88245D] flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform">
+                    <div className="w-14 h-14 rounded-full bg-[#F3ECE1] text-[#88245D] flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform">
                       <Play className="w-6 h-6 ml-1 fill-current" />
                     </div>
                   </div>
@@ -196,7 +196,7 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Right Card: From Your Vision to a Beautiful Reality (5 cols) */}
-            <div className="lg:col-span-5 bg-gradient-to-br from-[#F5EEF9] to-[#EBE2F5] rounded-[28px] sm:rounded-[36px] p-6 sm:p-8 lg:p-9 shadow-sm border border-[#E4D6ED] flex flex-col justify-center">
+            <div className="lg:col-span-5 bg-gradient-to-br from-[#EAE0D6] to-[#DFD2CC] rounded-[28px] sm:rounded-[36px] p-6 sm:p-8 lg:p-9 shadow-sm border border-[#E4D6ED] flex flex-col justify-center">
               <div className="text-center mb-6">
                 <h3 className="text-2xl sm:text-3xl font-serif font-bold text-[#231E26] leading-tight">
                   From Your Vision <br />
@@ -213,7 +213,7 @@ export const HomePage: React.FC = () => {
 
                   {/* Step 1 */}
                   <div className="flex flex-col items-center">
-                    <div className="w-12 h-12 rounded-full bg-white border-2 border-[#88245D] flex items-center justify-center text-[#88245D] shadow-sm mb-2">
+                    <div className="w-12 h-12 rounded-full bg-[#F3ECE1] border-2 border-[#88245D] flex items-center justify-center text-[#88245D] shadow-sm mb-2">
                       <MessageSquare className="w-5 h-5" />
                     </div>
                     <span className="w-5 h-5 rounded-full bg-[#88245D] text-white text-[10px] font-bold flex items-center justify-center mb-1.5 shadow-sm">
@@ -226,7 +226,7 @@ export const HomePage: React.FC = () => {
 
                   {/* Step 2 */}
                   <div className="flex flex-col items-center">
-                    <div className="w-12 h-12 rounded-full bg-white border-2 border-[#88245D] flex items-center justify-center text-[#88245D] shadow-sm mb-2">
+                    <div className="w-12 h-12 rounded-full bg-[#F3ECE1] border-2 border-[#88245D] flex items-center justify-center text-[#88245D] shadow-sm mb-2">
                       <Palette className="w-5 h-5" />
                     </div>
                     <span className="w-5 h-5 rounded-full bg-[#88245D] text-white text-[10px] font-bold flex items-center justify-center mb-1.5 shadow-sm">
@@ -239,7 +239,7 @@ export const HomePage: React.FC = () => {
 
                   {/* Step 3 */}
                   <div className="flex flex-col items-center">
-                    <div className="w-12 h-12 rounded-full bg-white border-2 border-[#88245D] flex items-center justify-center text-[#88245D] shadow-sm mb-2">
+                    <div className="w-12 h-12 rounded-full bg-[#F3ECE1] border-2 border-[#88245D] flex items-center justify-center text-[#88245D] shadow-sm mb-2">
                       <CheckCircle className="w-5 h-5" />
                     </div>
                     <span className="w-5 h-5 rounded-full bg-[#88245D] text-white text-[10px] font-bold flex items-center justify-center mb-1.5 shadow-sm">
@@ -252,7 +252,7 @@ export const HomePage: React.FC = () => {
 
                   {/* Step 4 */}
                   <div className="flex flex-col items-center">
-                    <div className="w-12 h-12 rounded-full bg-white border-2 border-[#88245D] flex items-center justify-center text-[#88245D] shadow-sm mb-2">
+                    <div className="w-12 h-12 rounded-full bg-[#F3ECE1] border-2 border-[#88245D] flex items-center justify-center text-[#88245D] shadow-sm mb-2">
                       <PartyPopper className="w-5 h-5" />
                     </div>
                     <span className="w-5 h-5 rounded-full bg-[#88245D] text-white text-[10px] font-bold flex items-center justify-center mb-1.5 shadow-sm">
@@ -273,7 +273,7 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* 3. OUR SERVICES SECTION (Exact 6-Card Grid with Bottom Overlay Labels) */}
-      <section className="py-12 sm:py-16 lg:py-20 bg-[#FAF7F5]">
+      <section className="py-12 sm:py-16 lg:py-20 bg-[#EDE4D5]">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
 
           {/* Section Header */}
@@ -325,7 +325,7 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* 4. FEATURED PORTFOLIO MASONRY GALLERY */}
-      <section className="py-16 sm:py-20 lg:py-24 bg-white">
+      <section className="py-16 sm:py-20 lg:py-24 bg-[#F3ECE1]">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <span className="text-xs font-bold tracking-[0.25em] uppercase text-[#88245D] block mb-2">
@@ -344,7 +344,7 @@ export const HomePage: React.FC = () => {
           <div className="mt-12 text-center">
             <Link
               to="/gallery"
-              className="bg-white hover:bg-stone-50 text-[#88245D] border-2 border-[#88245D] px-8 py-3 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase inline-flex items-center gap-2 shadow-sm transition-all"
+              className="bg-[#F3ECE1] hover:bg-[#E8DFD0] text-[#88245D] border-2 border-[#88245D] px-8 py-3 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase inline-flex items-center gap-2 shadow-sm transition-all"
             >
               <span>Explore Full Portfolio Gallery</span>
               <ArrowRight className="w-4 h-4" />
@@ -354,7 +354,7 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* 4.5 LOCAL SEO SPOTLIGHT: PONDICHERRY WEDDING DECORATION */}
-      <section className="py-16 sm:py-20 lg:py-24 bg-[#FAF7F5] border-t border-stone-200/60">
+      <section className="py-16 sm:py-20 lg:py-24 bg-[#EDE4D5] border-t border-stone-200/60">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
           
           <div className="text-center mb-12 max-w-3xl mx-auto">
@@ -362,10 +362,10 @@ export const HomePage: React.FC = () => {
               PONDICHERRY &amp; PUDUCHERRY SPECIALISTS
             </span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-serif font-bold text-[#231E26] tracking-tight">
-              Premier Wedding Decorators in Pondicherry
+              Best Wedding Planner &amp; Decorators in Puducherry
             </h2>
             <p className="text-sm sm:text-base text-[#554E58] mt-3 leading-relaxed">
-              From majestic South Indian temple mandaps and modern 3D sculptural reception stages to romantic coastal beach setups along the ECR, <strong>lakdecors and events</strong> is your trusted celebration styling partner.
+              From South Indian wedding planner Pondicherry coordination, Kalyana decoration Pondicherry, and traditional marriage decoration Pondicherry to luxury wedding decoration Pondicherry, wedding event management Pondicherry, birthday event management Pondicherry, and corporate event management Pondicherry, <strong>lakdecors and events</strong> is your trusted partner.
             </p>
           </div>
 
@@ -373,7 +373,7 @@ export const HomePage: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             
             {/* Card 1: Wedding Decoration in Pondicherry */}
-            <div className="bg-white rounded-3xl p-6 sm:p-7 border border-stone-200/80 shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            <div className="bg-[#F3ECE1] rounded-3xl p-6 sm:p-7 border border-stone-200/80 shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
               <div>
                 <div className="w-12 h-12 rounded-2xl bg-[#88245D]/10 text-[#88245D] flex items-center justify-center mb-5 group-hover:bg-[#88245D] group-hover:text-white transition-colors">
                   <Sparkles className="w-6 h-6" />
@@ -382,29 +382,38 @@ export const HomePage: React.FC = () => {
                   Wedding Decoration in Pondicherry
                 </h3>
                 <p className="text-xs sm:text-sm text-[#554E58] leading-relaxed mb-4">
-                  Explore traditional mandaps, carved pillars, floral garlands and entrance ideas. Discuss the ceremony layout and your preferred decoration style.
+                  Full wedding management in Pondicherry, marriage decoration in Pondicherry, and Kalyana decoration Pondicherry with carved pillars, floral garlands, and entrance styling.
                 </p>
               </div>
-              <Link
-                to="/wedding-decoration-pondicherry"
-                className="text-xs sm:text-sm font-bold text-[#88245D] inline-flex items-center gap-1.5 hover:gap-2.5 transition-all"
-              >
-                <span>Explore Wedding Decor</span>
-                <ArrowRight className="w-4 h-4" />
-              </Link>
+              <div className="flex flex-wrap items-center gap-4 pt-1">
+                <Link
+                  to="/wedding-management-in-pondicherry"
+                  className="text-xs sm:text-sm font-bold text-[#88245D] inline-flex items-center gap-1.5 hover:gap-2.5 transition-all"
+                >
+                  <span>Wedding Management</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+                <Link
+                  to="/wedding-decoration-pondicherry"
+                  className="text-xs sm:text-sm font-bold text-[#88245D] inline-flex items-center gap-1.5 hover:gap-2.5 transition-all"
+                >
+                  <span>Explore Wedding Decor</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+              </div>
             </div>
 
             {/* Card 2: Wedding Stage Decoration in Pondicherry */}
-            <div className="bg-white rounded-3xl p-6 sm:p-7 border border-stone-200/80 shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            <div className="bg-[#F3ECE1] rounded-3xl p-6 sm:p-7 border border-stone-200/80 shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
               <div>
                 <div className="w-12 h-12 rounded-2xl bg-[#B18B59]/15 text-[#8E6838] flex items-center justify-center mb-5 group-hover:bg-[#B18B59] group-hover:text-white transition-colors">
                   <Gem className="w-6 h-6" />
                 </div>
                 <h3 className="text-xl font-serif font-bold text-[#231E26] mb-2">
-                  Stage Decoration in Pondicherry
+                  Wedding Stage &amp; Mandap Decoration Pondicherry
                 </h3>
                 <p className="text-xs sm:text-sm text-[#554E58] leading-relaxed mb-4">
-                  Compare temple-inspired stages, floral backdrops and couple seating. Plan the scale and lighting around your hall dimensions.
+                  Bespoke wedding stage decoration Pondicherry and mandap decoration Pondicherry with traditional marriage backdrops, couple seating, and lighting planned for your hall.
                 </p>
               </div>
               <Link
@@ -417,16 +426,16 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Card 3: Floral Wedding Decoration */}
-            <div className="bg-white rounded-3xl p-6 sm:p-7 border border-stone-200/80 shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            <div className="bg-[#F3ECE1] rounded-3xl p-6 sm:p-7 border border-stone-200/80 shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
               <div>
                 <div className="w-12 h-12 rounded-2xl bg-[#88245D]/10 text-[#88245D] flex items-center justify-center mb-5 group-hover:bg-[#88245D] group-hover:text-white transition-colors">
                   <Flower2 className="w-6 h-6" />
                 </div>
                 <h3 className="text-xl font-serif font-bold text-[#231E26] mb-2">
-                  Floral Wedding Decoration
+                  Floral Wedding Decoration Pondicherry
                 </h3>
                 <p className="text-xs sm:text-sm text-[#554E58] leading-relaxed mb-4">
-                  Explore floral canopies, garlands and arches. Discuss colour choices, flower availability and the venue setting with our team.
+                  Fresh floral wedding decoration Pondicherry with jasmine garlands, floral canopies, and arches tailored to your ceremony and venue setting.
                 </p>
               </div>
               <Link
@@ -439,16 +448,16 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Card 4: Reception Decoration in Pondicherry */}
-            <div className="bg-white rounded-3xl p-6 sm:p-7 border border-stone-200/80 shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            <div className="bg-[#F3ECE1] rounded-3xl p-6 sm:p-7 border border-stone-200/80 shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
               <div>
                 <div className="w-12 h-12 rounded-2xl bg-[#88245D]/10 text-[#88245D] flex items-center justify-center mb-5 group-hover:bg-[#88245D] group-hover:text-white transition-colors">
                   <Wine className="w-6 h-6" />
                 </div>
                 <h3 className="text-xl font-serif font-bold text-[#231E26] mb-2">
-                  Reception Decoration
+                  Reception Decoration Pondicherry
                 </h3>
                 <p className="text-xs sm:text-sm text-[#554E58] leading-relaxed mb-4">
-                  Sculptural 3D wave backdrops, suspended floral cloud runways, high-gloss mirrors, and ambient mood lighting designed for ballroom celebrations.
+                  Luxury wedding decoration Pondicherry &amp; reception decoration Pondicherry with 3D wave backdrops, suspended floral runways, crystal chandeliers, and mood lighting.
                 </p>
               </div>
               <Link
@@ -461,16 +470,16 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Card 5: Engagement Ceremony Decoration */}
-            <div className="bg-white rounded-3xl p-6 sm:p-7 border border-stone-200/80 shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            <div className="bg-[#F3ECE1] rounded-3xl p-6 sm:p-7 border border-stone-200/80 shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
               <div>
                 <div className="w-12 h-12 rounded-2xl bg-[#B18B59]/15 text-[#8E6838] flex items-center justify-center mb-5 group-hover:bg-[#B18B59] group-hover:text-white transition-colors">
                   <Heart className="w-6 h-6" />
                 </div>
                 <h3 className="text-xl font-serif font-bold text-[#231E26] mb-2">
-                  Engagement Decoration
+                  Engagement Decoration Pondicherry
                 </h3>
                 <p className="text-xs sm:text-sm text-[#554E58] leading-relaxed mb-4">
-                  Romantic infinity circular floral halo arches, blush rose bouquets, ring ceremony pedestals, and customized couple neon signboards.
+                  Romantic engagement decoration Pondicherry featuring infinity floral halo arches, blush rose bouquets, ring ceremony pedestals, and couple neon signboards.
                 </p>
               </div>
               <Link
@@ -483,16 +492,16 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Card 6: Birthday & Event Styling */}
-            <div className="bg-white rounded-3xl p-6 sm:p-7 border border-stone-200/80 shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            <div className="bg-[#F3ECE1] rounded-3xl p-6 sm:p-7 border border-stone-200/80 shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
               <div>
                 <div className="w-12 h-12 rounded-2xl bg-[#88245D]/10 text-[#88245D] flex items-center justify-center mb-5 group-hover:bg-[#88245D] group-hover:text-white transition-colors">
                   <Cake className="w-6 h-6" />
                 </div>
                 <h3 className="text-xl font-serif font-bold text-[#231E26] mb-2">
-                  Birthday &amp; Party Decoration
+                  Birthday &amp; Corporate Event Management
                 </h3>
                 <p className="text-xs sm:text-sm text-[#554E58] leading-relaxed mb-4">
-                  Organic double-stuffed pastel balloon arches, 3D character props, dessert table plinths, and 4ft marquee LED numbers for milestone birthdays.
+                  Turnkey birthday event management Pondicherry with pastel balloon arches &amp; marquee numbers, plus corporate event management Pondicherry for galas and conferences.
                 </p>
               </div>
               <Link
@@ -507,7 +516,7 @@ export const HomePage: React.FC = () => {
           </div>
 
           {/* Service Areas & Venue Coverage Strip */}
-          <div className="mt-12 bg-white rounded-3xl p-6 sm:p-8 border border-stone-200/80 shadow-sm">
+          <div className="mt-12 bg-[#F3ECE1] rounded-3xl p-6 sm:p-8 border border-stone-200/80 shadow-sm">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
               <div className="lg:col-span-4 flex items-start gap-3">
                 <div className="w-10 h-10 rounded-xl bg-[#88245D]/10 text-[#88245D] flex items-center justify-center flex-shrink-0 mt-0.5">
@@ -531,7 +540,7 @@ export const HomePage: React.FC = () => {
                 ].map((loc) => (
                   <span
                     key={loc}
-                    className="px-3.5 py-1.5 rounded-full bg-[#FAF7F5] border border-stone-200 text-stone-700"
+                    className="px-3.5 py-1.5 rounded-full bg-[#EDE4D5] border border-stone-200 text-stone-700"
                   >
                     📍 {loc}
                   </span>
@@ -545,7 +554,7 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* 5. TESTIMONIALS SLIDER */}
-      <section className="py-16 sm:py-20 bg-[#FAF7F5]">
+      <section className="py-16 sm:py-20 bg-[#EDE4D5]">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <span className="text-xs font-bold tracking-[0.25em] uppercase text-[#88245D] block mb-2">

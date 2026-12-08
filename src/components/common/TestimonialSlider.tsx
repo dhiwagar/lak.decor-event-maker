@@ -40,12 +40,12 @@ export const TestimonialSlider: React.FC = () => {
     <div className="relative max-w-4xl mx-auto px-4 sm:px-6">
       <div className="glass-card rounded-3xl p-8 sm:p-12 md:p-16 relative overflow-hidden shadow-2xl border border-stone-200/80">
         {/* Background watermark quote icon */}
-        <Quote className="absolute right-6 bottom-6 w-32 h-32 text-[#FAF8F4]/80 pointer-events-none -rotate-12" />
+        <Quote className="absolute right-6 bottom-6 w-32 h-32 text-[#EDE4D5]/80 pointer-events-none -rotate-12" />
 
         <div className="relative z-10">
           {/* Top category & rating */}
           <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-semibold bg-[#FAF8F4] text-[#7A245A] border border-stone-200">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-semibold bg-[#EDE4D5] text-[#7A245A] border border-stone-200">
               <Sparkles className="w-3.5 h-3.5 text-[#B18B59]" />
               <span>{current.eventType}</span>
             </div>
@@ -79,7 +79,7 @@ export const TestimonialSlider: React.FC = () => {
           {/* Client Details & Event Location */}
           <div className="mt-8 pt-6 border-t border-stone-200/60 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="flex items-center gap-4">
-              <div className="w-12 h-12 rounded-full border-2 border-[#B18B59] bg-[#FAF8F4] text-[#7A245A] flex items-center justify-center" aria-hidden="true"><UserRound className="w-6 h-6" /></div>
+              <div className="w-12 h-12 rounded-full border-2 border-[#B18B59] bg-[#EDE4D5] text-[#7A245A] flex items-center justify-center" aria-hidden="true"><UserRound className="w-6 h-6" /></div>
               <div>
                 <h4 className="text-base font-semibold text-[#29251F] flex items-center gap-1.5">
                   {current.clientName}
@@ -103,7 +103,7 @@ export const TestimonialSlider: React.FC = () => {
             <div className="flex items-center gap-2 self-end sm:self-auto">
               <button
                 onClick={prev}
-                className="w-10 h-10 rounded-full bg-white border border-stone-200 hover:border-[#B18B59] text-stone-700 hover:text-[#7A245A] flex items-center justify-center transition-all shadow-sm"
+                className="w-10 h-10 rounded-full bg-[#F3ECE1] border border-stone-200 hover:border-[#B18B59] text-stone-700 hover:text-[#7A245A] flex items-center justify-center transition-all shadow-sm"
                 aria-label="Previous Testimonial"
               >
                 <ChevronLeft className="w-5 h-5" />
@@ -113,7 +113,7 @@ export const TestimonialSlider: React.FC = () => {
               </span>
               <button
                 onClick={next}
-                className="w-10 h-10 rounded-full bg-white border border-stone-200 hover:border-[#B18B59] text-stone-700 hover:text-[#7A245A] flex items-center justify-center transition-all shadow-sm"
+                className="w-10 h-10 rounded-full bg-[#F3ECE1] border border-stone-200 hover:border-[#B18B59] text-stone-700 hover:text-[#7A245A] flex items-center justify-center transition-all shadow-sm"
                 aria-label="Next Testimonial"
               >
                 <ChevronRight className="w-5 h-5" />

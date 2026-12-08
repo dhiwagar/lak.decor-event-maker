@@ -9,9 +9,10 @@ import {
   ArrowRight,
   Calendar,
 } from 'lucide-react';
-import logo from '../../assets/logo.webp';
 import { siteConfig } from '../../data/siteConfig';
 import { servicesData } from '../../data/services';
+
+const logo = '/assets/logo.webp';
 
 export const Navbar: React.FC = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -60,8 +61,8 @@ export const Navbar: React.FC = () => {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-white/95 backdrop-blur-md py-2.5 sm:py-3 shadow-sm border-b border-stone-200/60'
-          : 'bg-[#FAF7F5]/90 backdrop-blur-md py-3 sm:py-3.5 border-b border-stone-200/40'
+          ? 'bg-[#F3ECE1]/95 backdrop-blur-md py-2.5 sm:py-3 shadow-sm border-b border-stone-200/60'
+          : 'bg-[#EDE4D5]/90 backdrop-blur-md py-3 sm:py-3.5 border-b border-stone-200/40'
       }`}
     >
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
@@ -75,7 +76,7 @@ export const Navbar: React.FC = () => {
             <img
               src={logo}
               alt="lakdecors and events"
-              className="h-12 sm:h-14 w-auto max-w-[112px] object-contain group-hover:scale-[1.03] transition-transform"
+              className="h-12 sm:h-14 w-auto max-w-[112px] object-contain mix-blend-multiply group-hover:scale-[1.03] transition-transform"
             />
           </Link>
 
@@ -108,12 +109,12 @@ export const Navbar: React.FC = () => {
 
                     {/* Services Dropdown */}
                     {servicesDropdownOpen && (
-                      <div className="absolute top-full -left-16 w-[520px] bg-white/98 backdrop-blur-xl border border-stone-200/90 shadow-2xl rounded-2xl p-4 grid grid-cols-2 gap-2 animate-in fade-in slide-in-from-top-2 duration-200 z-50">
+                      <div className="absolute top-full -left-16 w-[520px] bg-[#F3ECE1]/98 backdrop-blur-xl border border-stone-200/90 shadow-2xl rounded-2xl p-4 grid grid-cols-2 gap-2 animate-in fade-in slide-in-from-top-2 duration-200 z-50">
                         {servicesData.map((service) => (
                           <Link
                             key={service.id}
                             to={`/services/${service.slug}`}
-                            className="flex items-start gap-3 p-2 rounded-xl hover:bg-[#FAF7F5] transition-all group/item"
+                            className="flex items-start gap-3 p-2 rounded-xl hover:bg-[#EDE4D5] transition-all group/item"
                           >
                             <img
                               src={service.heroImage}
@@ -170,7 +171,7 @@ export const Navbar: React.FC = () => {
             {/* Phone Pill */}
             <a
               href={`tel:+91${siteConfig.phone}`}
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold text-[#231E26] bg-white border border-stone-200/90 hover:border-[#B18B59] hover:text-[#7A245A] transition-all shadow-sm whitespace-nowrap flex-shrink-0"
+              className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold text-[#231E26] bg-[#F3ECE1] border border-stone-200/90 hover:border-[#B18B59] hover:text-[#7A245A] transition-all shadow-sm whitespace-nowrap flex-shrink-0"
               title="Call Studio"
             >
               <Phone className="w-3.5 h-3.5 text-[#B18B59] flex-shrink-0" />
@@ -205,7 +206,7 @@ export const Navbar: React.FC = () => {
           <div className="flex items-center gap-2 xl:hidden flex-shrink-0">
             <a
               href={`tel:+91${siteConfig.phone}`}
-              className="p-2 rounded-full bg-white border border-stone-200 text-[#7A245A] shadow-sm flex-shrink-0"
+              className="p-2 rounded-full bg-[#F3ECE1] border border-stone-200 text-[#7A245A] shadow-sm flex-shrink-0"
               aria-label="Call Now"
             >
               <Phone className="w-4 h-4" />
@@ -223,7 +224,7 @@ export const Navbar: React.FC = () => {
             </a>
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-xl bg-white border border-stone-200 text-[#231E26] shadow-sm flex-shrink-0"
+              className="p-2 rounded-xl bg-[#F3ECE1] border border-stone-200 text-[#231E26] shadow-sm flex-shrink-0"
               aria-label="Toggle Menu"
             >
               {mobileMenuOpen ? (
@@ -239,7 +240,7 @@ export const Navbar: React.FC = () => {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="xl:hidden fixed inset-x-0 top-[58px] sm:top-[62px] bg-white/98 backdrop-blur-2xl border-b border-stone-200 shadow-2xl p-6 transition-all duration-300 max-h-[85vh] overflow-y-auto">
+        <div className="xl:hidden fixed inset-x-0 top-[58px] sm:top-[62px] bg-[#F3ECE1]/98 backdrop-blur-2xl border-b border-stone-200 shadow-2xl p-6 transition-all duration-300 max-h-[85vh] overflow-y-auto">
           <div className="flex flex-col gap-3">
             {navLinks.map((link) => (
               <Link
@@ -259,7 +260,7 @@ export const Navbar: React.FC = () => {
             ))}
 
             <div className="pt-4 flex flex-col gap-3">
-              <div className="p-3 bg-[#FAF7F5] rounded-xl border border-stone-200/60">
+              <div className="p-3 bg-[#EDE4D5] rounded-xl border border-stone-200/60">
                 <p className="text-xs text-[#8A685E] font-semibold mb-1">
                   Direct Decor Specialist Hotline:
                 </p>

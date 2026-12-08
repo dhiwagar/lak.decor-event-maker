@@ -7,6 +7,24 @@ export interface SeoKeywordCluster {
 
 export const TARGET_SEO_KEYWORDS_100: SeoKeywordCluster[] = [
   {
+    id: 'wedding-planner-management',
+    name: '0. Wedding Management & Planner Keywords',
+    description: 'High-intent wedding management, wedding planner, and full-service event management queries in Pondicherry',
+    keywords: [
+      'Wedding Management in Pondicherry',
+      'Wedding Planner in Pondicherry',
+      'Best Wedding Planner Pondicherry',
+      'Wedding Event Management Pondicherry',
+      'South Indian Wedding Planner Pondicherry',
+      'Kalyana Decoration Pondicherry',
+      'Mandap Decoration Pondicherry',
+      'Luxury Wedding Decoration Pondicherry',
+      'Traditional Marriage Decoration Pondicherry',
+      'Birthday Event Management Pondicherry',
+      'Corporate Event Management Pondicherry',
+    ],
+  },
+  {
     id: 'wedding-stage',
     name: '1. Wedding Stage Decoration (1–20)',
     description: 'Commercial high-intent queries for wedding stage, mandap, and marriage backdrops in Pondicherry',

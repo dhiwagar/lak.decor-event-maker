@@ -19,6 +19,7 @@ import { EventEnquiryForm } from '../../components/forms/EventEnquiryForm';
 import { SpotlightCard } from '../../components/animations/SpotlightCard';
 import { SEO } from '../../components/common/SEO';
 import { getServiceSchema, getBreadcrumbSchema, getFaqSchema } from '../../utils/seoSchemas';
+import { servicePrimaryPath } from '../../data/seoRoutes';
 
 export const ServiceDetailsPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -43,18 +44,19 @@ export const ServiceDetailsPage: React.FC = () => {
     return <Navigate to="/services" replace />;
   }
 
+  const primaryPath = servicePrimaryPath(service.slug);
   const schemas = [
     getServiceSchema({
       name: `${service.title} in Pondicherry`,
       description: service.shortDescription,
-      url: `https://www.lakdecor.com/services/${service.slug}`,
+      url: `https://www.lakdecor.com${primaryPath}`,
       image: `https://www.lakdecor.com${service.heroImage}`,
       serviceType: service.title,
     }),
     getBreadcrumbSchema([
       { name: 'Home', url: 'https://www.lakdecor.com/' },
       { name: 'Services', url: 'https://www.lakdecor.com/services' },
-      { name: service.title, url: `https://www.lakdecor.com/services/${service.slug}` },
+      { name: service.title, url: `https://www.lakdecor.com${primaryPath}` },
     ]),
     ...(service.faq && service.faq.length > 0
       ? [getFaqSchema(service.faq)]
@@ -65,9 +67,9 @@ export const ServiceDetailsPage: React.FC = () => {
     <div>
       <SEO
         title={`${service.title} in Pondicherry | lakdecors and events`}
-        description={`${service.shortDescription} Premier event decoration services in Pondicherry & Puducherry by lakdecors and events.`}
-        canonicalUrl={`https://www.lakdecor.com/services/${service.slug}`}
-        keywords={`${service.title.toLowerCase()} pondicherry, ${service.title.toLowerCase()} puducherry, stage decoration pondicherry, event decorators pondicherry`}
+        description={`Explore ${service.title.toLowerCase()} in Pondicherry & Puducherry by lakdecors and events. Bespoke stages, florals & event setup. Call +91 95972 65450.`}
+        canonicalUrl={`https://www.lakdecor.com${primaryPath}`}
+        keywords={`${service.title.toLowerCase()} pondicherry, ${service.tags.join(', ').toLowerCase()}, wedding management in pondicherry, corporate event management pondicherry, birthday event management pondicherry`}
         structuredData={schemas}
       />
       {/* Page Banner */}
@@ -83,7 +85,7 @@ export const ServiceDetailsPage: React.FC = () => {
       />
 
       {/* Overview & Inclusions */}
-      <section className="py-20 lg:py-28 bg-[#FAF8F4]">
+      <section className="py-20 lg:py-28 bg-[#EDE4D5]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
             {/* Left Content */}
@@ -104,7 +106,7 @@ export const ServiceDetailsPage: React.FC = () => {
               </div>
 
               {/* What is Included Feature Grid */}
-              <div className="bg-white rounded-3xl p-6 sm:p-8 border border-stone-200/80 shadow-md">
+              <div className="bg-[#F3ECE1] rounded-3xl p-6 sm:p-8 border border-stone-200/80 shadow-md">
                 <h3 className="text-xl font-serif font-medium text-[#29251F] mb-4 flex items-center gap-2">
                   <Sparkles className="w-5 h-5 text-[#B18B59]" />
                   What We Provide in This Service:
@@ -132,7 +134,7 @@ export const ServiceDetailsPage: React.FC = () => {
                       <div
                         key={i}
                         onClick={() => handleSelectGalleryImg(theme.image)}
-                        className="bg-white rounded-2xl overflow-hidden border border-stone-200/80 shadow-sm hover:shadow-md transition-shadow group cursor-pointer transform-gpu will-change-transform touch-manipulation"
+                        className="bg-[#F3ECE1] rounded-2xl overflow-hidden border border-stone-200/80 shadow-sm hover:shadow-md transition-shadow group cursor-pointer transform-gpu will-change-transform touch-manipulation"
                       >
                         <div className="h-44 overflow-hidden bg-stone-100 relative">
                           <img
@@ -162,7 +164,7 @@ export const ServiceDetailsPage: React.FC = () => {
 
               {/* Planning Timeline */}
               {service.planningTimeline && (
-                <div className="bg-[#F6F1EA] rounded-3xl p-6 sm:p-8 border border-stone-200">
+                <div className="bg-[#E4D9C7] rounded-3xl p-6 sm:p-8 border border-stone-200">
                   <h3 className="text-xl font-serif font-medium text-[#29251F] mb-5 flex items-center gap-2">
                     <Clock className="w-5 h-5 text-[#B18B59]" />
                     Planning & Execution Journey:
@@ -171,7 +173,7 @@ export const ServiceDetailsPage: React.FC = () => {
                     {service.planningTimeline.map((item, i) => (
                       <div
                         key={i}
-                        className="flex items-start gap-4 p-3.5 bg-white/80 rounded-xl"
+                        className="flex items-start gap-4 p-3.5 bg-[#F3ECE1]/80 rounded-xl"
                       >
                         <span className="px-2.5 py-1 rounded-md bg-[#7A245A] text-white text-xs font-semibold">
                           {item.duration}
@@ -193,7 +195,7 @@ export const ServiceDetailsPage: React.FC = () => {
 
             {/* Right Sticky Column: Direct Booking Form */}
             <div className="lg:col-span-5 sticky top-28 space-y-6">
-              <div className="bg-white rounded-3xl p-6 sm:p-8 border border-stone-200/80 shadow-xl">
+              <div className="bg-[#F3ECE1] rounded-3xl p-6 sm:p-8 border border-stone-200/80 shadow-xl">
                 <div className="text-center mb-6">
                   <span className="text-xs font-semibold uppercase tracking-widest text-[#B18B59] block mb-1">
                     BOOK THIS THEME
@@ -242,7 +244,7 @@ export const ServiceDetailsPage: React.FC = () => {
 
       {/* Gallery Showcase for this Service */}
       {service.galleryImages && service.galleryImages.length > 0 && (
-        <section className="py-20 bg-[#F6F1EA]">
+        <section className="py-20 bg-[#E4D9C7]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <SectionHeading
               badge="INSPIRATION & PORTFOLIO"
@@ -274,7 +276,7 @@ export const ServiceDetailsPage: React.FC = () => {
 
       {/* FAQ Section */}
       {service.faq && service.faq.length > 0 && (
-        <section className="py-20 bg-[#FAF8F4]">
+        <section className="py-20 bg-[#EDE4D5]">
           <div className="max-w-3xl mx-auto px-4 sm:px-6">
             <SectionHeading
               badge="FREQUENTLY ASKED"
@@ -286,10 +288,12 @@ export const ServiceDetailsPage: React.FC = () => {
               {service.faq.map((item, i) => (
                 <div
                   key={i}
-                  className="bg-white rounded-2xl border border-stone-200/80 overflow-hidden shadow-sm"
+                  className="bg-[#F3ECE1] rounded-2xl border border-stone-200/80 overflow-hidden shadow-sm"
                 >
                   <button
                     onClick={() => toggleFaq(i)}
+                    aria-expanded={activeFaq === i}
+                    aria-controls={`service-faq-answer-${i}`}
                     className="w-full p-5 text-left flex items-center justify-between gap-4 font-serif font-medium text-lg text-[#29251F] hover:text-[#7A245A] transition-colors"
                   >
                     <span>{item.question}</span>
@@ -297,11 +301,13 @@ export const ServiceDetailsPage: React.FC = () => {
                       {activeFaq === i ? '−' : '+'}
                     </span>
                   </button>
-                  {activeFaq === i && (
-                    <div className="px-5 pb-5 text-sm text-stone-600 font-light leading-relaxed border-t border-stone-100 pt-3">
-                      {item.answer}
-                    </div>
-                  )}
+                  <div
+                    id={`service-faq-answer-${i}`}
+                    hidden={activeFaq !== i}
+                    className="px-5 pb-5 text-sm text-stone-600 font-light leading-relaxed border-t border-stone-100 pt-3"
+                  >
+                    {item.answer}
+                  </div>
                 </div>
               ))}
             </div>

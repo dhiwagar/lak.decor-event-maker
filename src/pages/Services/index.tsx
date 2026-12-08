@@ -50,10 +50,10 @@ export const ServicesPage: React.FC = () => {
   return (
     <div>
       <SEO
-        title="Event & Wedding Decoration Services in Pondicherry | lakdecors and events"
-        description="Comprehensive decoration services in Pondicherry: luxury wedding mandaps, engagement stages, birthday theme backdrops, reception setups, and traditional flower decor across Puducherry."
+        title="Wedding & Event Management Services in Pondicherry | lakdecors and events"
+        description="Wedding decoration, wedding event management, birthday event management & corporate event management in Pondicherry. Explore mandaps, floral stages & themes."
         canonicalUrl="https://www.lakdecor.com/services"
-        keywords="wedding decoration services pondicherry, event decorators pondicherry, reception stage decoration puducherry, birthday party decorators pondicherry"
+        keywords="wedding event management pondicherry, wedding decoration in pondicherry, birthday event management pondicherry, corporate event management pondicherry"
         structuredData={[
           getLocalBusinessSchema(),
           getBreadcrumbSchema([
@@ -72,7 +72,7 @@ export const ServicesPage: React.FC = () => {
       />
 
       {/* Services List Section */}
-      <section className="py-20 lg:py-28 bg-[#FAF8F4]">
+      <section className="py-20 lg:py-28 bg-[#EDE4D5]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="10 SIGNATURE CATEGORIES"
@@ -90,7 +90,7 @@ export const ServicesPage: React.FC = () => {
                 className={`px-5 py-2 rounded-full text-xs sm:text-sm font-medium transition-all ${
                   filter === c.id
                     ? 'luxury-gradient-btn shadow-md text-white'
-                    : 'bg-white text-stone-600 border border-stone-200 hover:border-[#B18B59]'
+                    : 'bg-[#F3ECE1] text-stone-600 border border-stone-200 hover:border-[#B18B59]'
                 }`}
               >
                 {c.label}
@@ -105,7 +105,7 @@ export const ServicesPage: React.FC = () => {
               return (
                 <SpotlightCard
                   key={service.id}
-                  className="bg-white rounded-3xl border border-stone-200/80 shadow-lg overflow-hidden group"
+                  className="bg-[#F3ECE1] rounded-3xl border border-stone-200/80 shadow-lg overflow-hidden group"
                 >
                   <div
                     className={`grid grid-cols-1 lg:grid-cols-12 items-center ${
@@ -126,7 +126,7 @@ export const ServicesPage: React.FC = () => {
                       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-60" />
 
                       <div className="absolute top-4 left-4">
-                        <span className="px-3.5 py-1 rounded-full text-xs font-semibold bg-white/90 backdrop-blur-md text-[#7A245A] shadow-sm">
+                        <span className="px-3.5 py-1 rounded-full text-xs font-semibold bg-[#F3ECE1]/90 backdrop-blur-md text-[#7A245A] shadow-sm">
                           0{idx + 1} • {service.tags[0]}
                         </span>
                       </div>
@@ -178,7 +178,7 @@ export const ServicesPage: React.FC = () => {
 
                         <Link
                           to="/contact"
-                          className="px-6 py-3 rounded-full text-xs sm:text-sm font-semibold text-[#29251F] bg-[#FAF8F4] border border-stone-200 hover:border-[#B18B59] hover:text-[#7A245A] transition-all"
+                          className="px-6 py-3 rounded-full text-xs sm:text-sm font-semibold text-[#29251F] bg-[#EDE4D5] border border-stone-200 hover:border-[#B18B59] hover:text-[#7A245A] transition-all"
                         >
                           Enquire for this Service
                         </Link>

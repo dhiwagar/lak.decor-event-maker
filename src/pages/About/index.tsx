@@ -49,10 +49,10 @@ export const AboutPage: React.FC = () => {
   return (
     <div>
       <SEO
-        title="About Us | lakdecors and events | Wedding Decorators in Pondicherry"
-        description="Learn about lakdecors and events, Pondicherry's premier wedding and event decorators. Crafting bespoke luxury floral mandaps, reception stages, and birthday setups across Puducherry."
+        title="About lakdecors and events | Wedding Planner & Decorators Pondicherry"
+        description="Meet lakdecors and events, a South Indian wedding planner & event management studio in Pondicherry and Puducherry crafting mandaps, stages & celebration decor."
         canonicalUrl="https://www.lakdecor.com/about"
-        keywords="about lak decor, wedding decorators pondicherry, event styling puducherry, luxury stage decorators"
+        keywords="about lakdecors and events, south indian wedding planner pondicherry, wedding management in pondicherry, wedding decorators in puducherry"
         structuredData={[
           getLocalBusinessSchema(),
           getBreadcrumbSchema([
@@ -72,7 +72,7 @@ export const AboutPage: React.FC = () => {
       />
 
       {/* Brand Story Editorial Section */}
-      <section className="py-20 lg:py-28 bg-[#FAF8F4]">
+      <section className="py-20 lg:py-28 bg-[#EDE4D5]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
             {/* Left: Asymmetric image gallery */}
@@ -85,7 +85,7 @@ export const AboutPage: React.FC = () => {
                     className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
                   />
                 </div>
-                <div className="rounded-2xl p-6 bg-white border border-stone-200 shadow-sm text-center">
+                <div className="rounded-2xl p-6 bg-[#F3ECE1] border border-stone-200 shadow-sm text-center">
                   <span className="text-3xl font-serif font-bold text-[#7A245A] block">
                     {siteConfig.eventsCompleted}+
                   </span>
@@ -145,7 +145,7 @@ export const AboutPage: React.FC = () => {
 
               <div className="pt-4 grid grid-cols-2 gap-4 border-t border-stone-200">
                 <div className="flex items-start gap-3">
-                  <div className="w-9 h-9 rounded-xl bg-[#FAF8F4] border border-stone-200 text-[#7A245A] flex items-center justify-center flex-shrink-0">
+                  <div className="w-9 h-9 rounded-xl bg-[#EDE4D5] border border-stone-200 text-[#7A245A] flex items-center justify-center flex-shrink-0">
                     <Sparkles className="w-4 h-4" />
                   </div>
                   <div>
@@ -159,7 +159,7 @@ export const AboutPage: React.FC = () => {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="w-9 h-9 rounded-xl bg-[#FAF8F4] border border-stone-200 text-[#B18B59] flex items-center justify-center flex-shrink-0">
+                  <div className="w-9 h-9 rounded-xl bg-[#EDE4D5] border border-stone-200 text-[#B18B59] flex items-center justify-center flex-shrink-0">
                     <Clock className="w-4 h-4" />
                   </div>
                   <div>
@@ -178,7 +178,7 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* Vision & Mission Cards */}
-      <section className="py-20 bg-[#F6F1EA]">
+      <section className="py-20 bg-[#E4D9C7]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="OUR GUIDING COMPASS"
@@ -188,7 +188,7 @@ export const AboutPage: React.FC = () => {
           />
 
           <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-8">
-            <SpotlightCard className="bg-white p-8 rounded-3xl border border-stone-200/80 shadow-md">
+            <SpotlightCard className="bg-[#F3ECE1] p-8 rounded-3xl border border-stone-200/80 shadow-md">
               <div className="w-12 h-12 rounded-2xl bg-[#7A245A]/10 text-[#7A245A] flex items-center justify-center mb-6">
                 <Compass className="w-6 h-6" />
               </div>
@@ -202,7 +202,7 @@ export const AboutPage: React.FC = () => {
               </p>
             </SpotlightCard>
 
-            <SpotlightCard className="bg-white p-8 rounded-3xl border border-stone-200/80 shadow-md">
+            <SpotlightCard className="bg-[#F3ECE1] p-8 rounded-3xl border border-stone-200/80 shadow-md">
               <div className="w-12 h-12 rounded-2xl bg-[#B18B59]/15 text-[#8E6838] flex items-center justify-center mb-6">
                 <Palette className="w-6 h-6" />
               </div>
@@ -216,7 +216,7 @@ export const AboutPage: React.FC = () => {
               </p>
             </SpotlightCard>
 
-            <SpotlightCard className="bg-white p-8 rounded-3xl border border-stone-200/80 shadow-md">
+            <SpotlightCard className="bg-[#F3ECE1] p-8 rounded-3xl border border-stone-200/80 shadow-md">
               <div className="w-12 h-12 rounded-2xl bg-[#7A245A]/10 text-[#7A245A] flex items-center justify-center mb-6">
                 <Heart className="w-6 h-6" />
               </div>
@@ -269,7 +269,7 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* CTA */}
-      <section className="py-20 bg-[#FAF8F4] text-center">
+      <section className="py-20 bg-[#EDE4D5] text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl sm:text-4xl font-serif font-medium text-[#29251F] mb-4">
             Ready to bring your dream celebration to life?
@@ -288,7 +288,7 @@ export const AboutPage: React.FC = () => {
               href={`https://wa.me/91${siteConfig.whatsapp}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-8 py-3.5 rounded-full text-sm font-semibold text-[#29251F] bg-white border border-stone-200 hover:border-[#B18B59] hover:text-[#7A245A] transition-all shadow-sm flex items-center gap-2"
+              className="px-8 py-3.5 rounded-full text-sm font-semibold text-[#29251F] bg-[#F3ECE1] border border-stone-200 hover:border-[#B18B59] hover:text-[#7A245A] transition-all shadow-sm flex items-center gap-2"
             >
               <MessageCircle className="w-4 h-4 text-[#25D366]" />
               <span>WhatsApp Specialist ({siteConfig.phoneDisplay})</span>

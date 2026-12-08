@@ -30,7 +30,7 @@ export const PageBanner: React.FC<PageBannerProps> = ({
           alt={title}
           className="w-full h-full object-cover object-center opacity-30 transform scale-105 transition-transform duration-1000"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#FAF8F4] via-[#1C1917]/70 to-[#1C1917]/90" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#EDE4D5] via-[#1C1917]/75 via-20% to-[#1C1917]/90" />
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">

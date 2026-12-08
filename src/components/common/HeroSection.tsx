@@ -66,7 +66,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onVideoClick }) => {
   ];
 
   return (
-    <div className="relative pt-20 sm:pt-24 pb-12 lg:pb-16 bg-[#FAF7F5] overflow-hidden">
+    <div className="relative pt-20 sm:pt-24 pb-12 lg:pb-16 bg-[#EDE4D5] overflow-hidden">
       {/* Decorative Botanical Leaf Flourishes (Top Left) */}
       <div className="absolute top-12 left-0 w-48 sm:w-64 h-64 pointer-events-none opacity-40 z-0">
         <svg viewBox="0 0 200 200" fill="none" className="w-full h-full text-[#992667]">
@@ -95,7 +95,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onVideoClick }) => {
 
       {/* Main Curved Hero Section Container */}
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="relative rounded-[32px] sm:rounded-[44px] overflow-hidden bg-gradient-to-r from-[#F6EEF8] via-[#FAF3FA] to-[#FAF7F5] border border-stone-200/50 shadow-sm">
+        <div className="relative rounded-[32px] sm:rounded-[44px] overflow-hidden bg-gradient-to-r from-[#E9DFD6] via-[#ECE2D8] to-[#EDE4D5] border border-stone-200/50 shadow-sm">
           <div className="grid grid-cols-1 lg:grid-cols-12 min-h-[520px] lg:min-h-[580px] items-stretch">
             
             {/* Left Content Column (5.5 cols) */}
@@ -104,7 +104,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onVideoClick }) => {
               {/* Category Tag */}
               <div>
                 <span className="text-[11px] sm:text-xs font-bold tracking-[0.25em] uppercase text-[#88245D]">
-                  WEDDING DECORATORS IN PONDICHERRY • lakdecors and events
+                  WEDDING PLANNER &amp; DECORATORS IN PUDUCHERRY • lakdecors and events
                 </span>
               </div>
 
@@ -129,7 +129,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onVideoClick }) => {
 
               {/* Subheading */}
               <p className="text-xs sm:text-sm lg:text-[15px] text-[#554E58] font-normal leading-relaxed max-w-md">
-                Wedding and stage decoration in Pondicherry for marriage ceremonies, receptions and engagements. Explore floral mandaps, traditional backdrops and custom event decor across Puducherry.
+                Complete wedding management in Pondicherry and wedding decoration in Pondicherry by the best wedding planner Pondicherry team. From Kalyana decoration Pondicherry, mandap decoration Pondicherry, and traditional marriage decoration Pondicherry to reception, engagement, birthday, and corporate event management Pondicherry.
               </p>
 
               {/* CTA Action Buttons */}
@@ -144,7 +144,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onVideoClick }) => {
 
                 <Link
                   to="/our-work"
-                  className="bg-white hover:bg-stone-50 text-[#88245D] border border-[#88245D]/40 hover:border-[#88245D] px-6 sm:px-7 py-3 rounded-full text-xs sm:text-sm font-semibold tracking-wide flex items-center gap-2 shadow-sm transition-all"
+                  className="bg-[#F3ECE1] hover:bg-[#E8DFD0] text-[#88245D] border border-[#88245D]/40 hover:border-[#88245D] px-6 sm:px-7 py-3 rounded-full text-xs sm:text-sm font-semibold tracking-wide flex items-center gap-2 shadow-sm transition-all"
                 >
                   <Play className="w-3.5 h-3.5 fill-[#88245D]" />
                   <span>View Our Work</span>
@@ -183,13 +183,13 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onVideoClick }) => {
 
                 {/* Warm Golden Fairy Light Vignette Glow */}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none" />
-                <div className="absolute inset-0 bg-gradient-to-r from-[#F6EEF8]/40 via-transparent to-transparent hidden lg:block pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-r from-[#E9DFD6]/40 via-transparent to-transparent hidden lg:block pointer-events-none" />
 
                 {/* Subtle Floating Interactive Video Pill */}
                 {onVideoClick && (
                   <button
                     onClick={onVideoClick}
-                    className="absolute bottom-6 right-6 bg-white/90 hover:bg-white text-[#88245D] px-4 py-2 rounded-full text-xs font-semibold shadow-lg backdrop-blur-md flex items-center gap-2 transition-all transform hover:scale-105"
+                    className="absolute bottom-6 right-6 bg-[#F3ECE1]/90 hover:bg-[#F3ECE1] text-[#88245D] px-4 py-2 rounded-full text-xs font-semibold shadow-lg backdrop-blur-md flex items-center gap-2 transition-all transform hover:scale-105"
                   >
                     <Play className="w-3.5 h-3.5 fill-[#88245D]" />
                     <span>Watch Decor Film</span>
@@ -203,16 +203,16 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onVideoClick }) => {
 
         {/* 6-Category Quick Access Floating Strip (Overlapping Bottom) */}
         <div className="mt-6 lg:-mt-10 relative z-20">
-          <div className="bg-white rounded-[24px] sm:rounded-[32px] p-3 sm:p-4 shadow-[0_15px_40px_-10px_rgba(136,36,93,0.12)] border border-stone-200/80">
+          <div className="bg-[#F3ECE1] rounded-[24px] sm:rounded-[32px] p-3 sm:p-4 shadow-[0_15px_40px_-10px_rgba(136,36,93,0.12)] border border-stone-200/80">
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2 sm:gap-3">
               {quickCategories.map((item) => (
                 <Link
                   key={item.title}
                   to={item.path}
-                  className="flex items-center justify-between p-2.5 sm:p-3 rounded-2xl bg-[#FAF7F9] hover:bg-[#F3E7F2] border border-stone-100 hover:border-[#88245D]/30 transition-all duration-300 group"
+                  className="flex items-center justify-between p-2.5 sm:p-3 rounded-2xl bg-[#E8DFD0] hover:bg-[#E4D6D2] border border-stone-100 hover:border-[#88245D]/30 transition-all duration-300 group"
                 >
                   <div className="flex items-center gap-2.5 min-w-0">
-                    <div className="w-9 h-9 rounded-full bg-white text-[#88245D] flex items-center justify-center flex-shrink-0 shadow-sm border border-stone-200/50 group-hover:scale-110 transition-transform">
+                    <div className="w-9 h-9 rounded-full bg-[#F3ECE1] text-[#88245D] flex items-center justify-center flex-shrink-0 shadow-sm border border-stone-200/50 group-hover:scale-110 transition-transform">
                       {item.icon}
                     </div>
                     <span className="text-xs font-bold text-[#2A232E] group-hover:text-[#88245D] leading-tight transition-colors line-clamp-2">

@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
 import { ScrollToTop } from './components/common/ScrollToTop';
@@ -17,12 +17,13 @@ import { ProjectDetailsPage } from './pages/ProjectDetails';
 import { TestimonialsPage } from './pages/Testimonials';
 import { ContactPage } from './pages/Contact';
 import { LocalSeoPage } from './pages/LocalSeo/LocalSeoPage';
+import { NotFoundPage } from './pages/NotFound';
 
 export const AppContent: React.FC = () => {
   return (
     <>
       <ScrollToTop />
-      <div className="min-h-screen flex flex-col bg-[#FAF8F4] text-[#29251F] selection:bg-[#B18B59] selection:text-white">
+      <div className="min-h-screen flex flex-col bg-[#EDE4D5] text-[#29251F] selection:bg-[#B18B59] selection:text-white">
         {/* Sticky Luxury Navbar */}
         <Navbar />
 
@@ -40,6 +41,14 @@ export const AppContent: React.FC = () => {
             <Route path="/contact" element={<ContactPage />} />
 
             {/* Targeted Local SEO Routes for Pondicherry */}
+            <Route
+              path="/wedding-management-in-pondicherry"
+              element={<LocalSeoPage customSlug="wedding-management-in-pondicherry" />}
+            />
+            <Route
+              path="/wedding-management-pondicherry"
+              element={<LocalSeoPage customSlug="wedding-management-in-pondicherry" />}
+            />
             <Route
               path="/wedding-decoration-pondicherry"
               element={<LocalSeoPage customSlug="wedding-decoration-pondicherry" />}
@@ -77,7 +86,7 @@ export const AppContent: React.FC = () => {
               element={<LocalSeoPage customSlug="event-decorators-pondicherry" />}
             />
 
-            <Route path="*" element={<Navigate to="/" replace />} />
+            <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </main>
 

@@ -12,10 +12,10 @@ export const GalleryPage: React.FC = () => {
   return (
     <div>
       <SEO
-        title="Event Decoration Gallery Pondicherry | Mandap, Reception & Birthday Photos"
-        description="Browse our portfolio of wedding mandaps, reception stages, birthday themes, and flower decorations crafted in Pondicherry by lakdecors and events."
+        title="Wedding & Event Decoration Gallery Pondicherry | lakdecors and events"
+        description="Browse portfolio photos of wedding mandaps, kalyana decoration, reception stages, birthday themes & engagement backdrops in Pondicherry."
         canonicalUrl="https://www.lakdecor.com/gallery"
-        keywords="wedding decoration photos pondicherry, reception stage gallery puducherry, birthday stage photos pondicherry"
+        keywords="kalyana decoration pondicherry, mandap decoration pondicherry, wedding stage decoration pondicherry, reception decoration pondicherry"
         structuredData={[
           getLocalBusinessSchema(),
           getBreadcrumbSchema([
@@ -34,7 +34,7 @@ export const GalleryPage: React.FC = () => {
       />
 
       {/* Main Gallery Section */}
-      <section className="py-20 lg:py-28 bg-[#FAF8F4]">
+      <section className="py-20 lg:py-28 bg-[#EDE4D5]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="MASTERFUL PHOTOGRAPHY"
@@ -49,6 +49,9 @@ export const GalleryPage: React.FC = () => {
               Welcome to the official gallery of <strong className="font-semibold text-[#29251F]">lakdecors and events</strong>. Browse real photographs of our bespoke wedding mandaps, grand reception stages, thematic 1st birthday celebrations, and traditional flower decorations delivered across Pondicherry and Puducherry.
             </p>
             <div className="mt-4 flex flex-wrap items-center justify-center gap-3 text-xs font-medium text-[#7A245A]">
+              <Link to="/wedding-management-in-pondicherry" className="hover:underline">
+                • Wedding Management in Pondicherry
+              </Link>
               <Link to="/wedding-decoration-pondicherry" className="hover:underline">
                 • Wedding Decorators in Pondicherry
               </Link>

@@ -30,7 +30,7 @@ export const FloatingWhatsApp: React.FC = () => {
       {/* Friendly Tooltip Bubble */}
       {showTooltip && (
         <div
-          className="bg-white text-[#29251F] text-xs px-3.5 py-2 rounded-xl shadow-xl border border-stone-200/80 flex items-center gap-2 max-w-xs transition-opacity duration-200 select-none"
+          className="bg-[#F3ECE1] text-[#29251F] text-xs px-3.5 py-2 rounded-xl shadow-xl border border-stone-200/80 flex items-center gap-2 max-w-xs transition-opacity duration-200 select-none"
         >
           <div className="flex-1 pointer-events-none">
             <span className="font-semibold block text-[#7A245A]">

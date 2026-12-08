@@ -61,10 +61,10 @@ export const ProjectDetailsPage: React.FC = () => {
       />
 
       {/* Case Study Details Section */}
-      <section className="py-20 lg:py-28 bg-[#FAF8F4]">
+      <section className="py-20 lg:py-28 bg-[#EDE4D5]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Quick Meta Stats Strip */}
-          <div className="bg-white rounded-2xl sm:rounded-3xl p-6 sm:p-8 border border-stone-200/80 shadow-md mb-16 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+          <div className="bg-[#F3ECE1] rounded-2xl sm:rounded-3xl p-6 sm:p-8 border border-stone-200/80 shadow-md mb-16 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
             <div>
               <span className="text-xs uppercase tracking-wider text-stone-400 block mb-1">
                 Category
@@ -138,7 +138,7 @@ export const ProjectDetailsPage: React.FC = () => {
               </div>
 
               {/* Challenges and Production Engineering */}
-              <div className="bg-[#F6F1EA] rounded-3xl p-6 sm:p-8 border border-stone-200">
+              <div className="bg-[#E4D9C7] rounded-3xl p-6 sm:p-8 border border-stone-200">
                 <h3 className="text-xl font-serif font-medium text-[#29251F] mb-3 flex items-center gap-2">
                   <Sparkles className="w-5 h-5 text-[#B18B59]" />
                   Planning a Similar Design
@@ -150,7 +150,7 @@ export const ProjectDetailsPage: React.FC = () => {
 
               {/* Client Quote Card */}
               {project.testimonialQuote && (
-                <div className="bg-white rounded-3xl p-8 border border-stone-200 shadow-md relative overflow-hidden">
+                <div className="bg-[#F3ECE1] rounded-3xl p-8 border border-stone-200 shadow-md relative overflow-hidden">
                   <Quote className="absolute right-4 bottom-4 w-24 h-24 text-stone-100 pointer-events-none" />
                   <div className="relative z-10 space-y-4">
                     <p className="text-lg sm:text-xl font-serif italic text-[#29251F] leading-relaxed">
@@ -172,7 +172,7 @@ export const ProjectDetailsPage: React.FC = () => {
 
             {/* Right Sticky Column */}
             <div className="lg:col-span-4 sticky top-28 space-y-6">
-              <div className="bg-white rounded-3xl p-6 sm:p-8 border border-stone-200/80 shadow-xl">
+              <div className="bg-[#F3ECE1] rounded-3xl p-6 sm:p-8 border border-stone-200/80 shadow-xl">
                 <span className="text-xs font-semibold uppercase tracking-widest text-[#B18B59] block mb-1">
                   INSPIRED BY THIS THEME?
                 </span>
@@ -196,7 +196,7 @@ export const ProjectDetailsPage: React.FC = () => {
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full py-3.5 rounded-xl text-center text-xs font-semibold text-[#29251F] bg-[#FAF8F4] border border-stone-200 hover:border-[#B18B59] hover:text-[#7A245A] transition-colors flex items-center justify-center gap-2"
+                    className="w-full py-3.5 rounded-xl text-center text-xs font-semibold text-[#29251F] bg-[#EDE4D5] border border-stone-200 hover:border-[#B18B59] hover:text-[#7A245A] transition-colors flex items-center justify-center gap-2"
                   >
                     <MessageCircle className="w-4 h-4 text-[#25D366]" />
                     <span>WhatsApp Inquiry ({siteConfig.phoneDisplay})</span>
@@ -205,7 +205,7 @@ export const ProjectDetailsPage: React.FC = () => {
               </div>
 
               {/* Tags */}
-              <div className="p-6 bg-[#FAF8F4] rounded-2xl border border-stone-200/60">
+              <div className="p-6 bg-[#EDE4D5] rounded-2xl border border-stone-200/60">
                 <span className="text-xs font-semibold text-stone-500 block mb-3 uppercase tracking-wider">
                   Event Style Tags:
                 </span>
@@ -213,7 +213,7 @@ export const ProjectDetailsPage: React.FC = () => {
                   {project.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="px-3 py-1 rounded-full text-xs bg-white text-[#7A245A] border border-stone-200"
+                      className="px-3 py-1 rounded-full text-xs bg-[#F3ECE1] text-[#7A245A] border border-stone-200"
                     >
                       {tag}
                     </span>
@@ -232,7 +232,7 @@ export const ProjectDetailsPage: React.FC = () => {
               {relatedProjects.map((rel) => (
                 <SpotlightCard
                   key={rel.id}
-                  className="bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-md group"
+                  className="bg-[#F3ECE1] rounded-3xl border border-stone-200 overflow-hidden shadow-md group"
                 >
                   <Link to={`/our-work/${rel.slug}`} className="block">
                     <div className="h-56 overflow-hidden">

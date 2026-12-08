@@ -57,7 +57,7 @@ export const SpotlightCard: React.FC<SpotlightCardProps> = ({
       onMouseMove={handleMouseMove}
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
-      className={`relative rounded-2xl border border-[#FAF8F4]/20 overflow-hidden transform-gpu will-change-transform ${className}`}
+      className={`relative rounded-2xl border border-[#EDE4D5]/20 overflow-hidden transform-gpu will-change-transform ${className}`}
     >
       <div
         ref={spotlightRef}

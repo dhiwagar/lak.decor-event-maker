@@ -10,7 +10,7 @@ export const getLocalBusinessSchema = () => {
     name: siteConfig.name,
     alternateName: ['lakdecors and events', 'lakdecor', 'LAK Event Maker'],
     description:
-      'Premier wedding and event decoration studio based in Pondicherry. Specializing in royal temple Kalyana mandaps, luxury reception stages, milestone birthdays, floral arches, and theme decorations across Puducherry and Tamil Nadu.',
+      'South Indian wedding planner, wedding management in Pondicherry, and premier wedding & event decoration studio. Specializing in Kalyana mandap decoration, luxury reception stages, engagement backdrops, birthday event management, and corporate event management across Puducherry and Tamil Nadu.',
     url: BASE_URL,
     telephone: `+91${siteConfig.phone}`,
     email: siteConfig.email,
@@ -85,32 +85,48 @@ export const getLocalBusinessSchema = () => {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'Wedding Decoration in Pondicherry',
-            description: 'Grand royal Kalyana Mandaps, sacred temple pillars, and floral aisle decoration.',
+            name: 'Wedding Management & Wedding Planner in Pondicherry',
+            description: 'End-to-end South Indian wedding planner Pondicherry services, wedding event management, and traditional marriage decoration.',
           },
         },
         {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'Birthday Party Decoration in Pondicherry',
-            description: 'Organic balloon cloud installations, 3D character props, and illuminated marquee letters.',
+            name: 'Wedding & Kalyana Mandap Decoration Pondicherry',
+            description: 'Grand royal Kalyana decoration, mandap decoration Pondicherry, sacred temple pillars, and floral aisle decoration.',
           },
         },
         {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'Reception Stage Decoration in Pondicherry',
-            description: 'Sculptural wave backdrops, crystal chandeliers, and dynamic ambient wash lighting.',
+            name: 'Birthday Event Management Pondicherry',
+            description: 'Complete birthday event management, organic balloon cloud installations, 3D character props, and illuminated marquee letters.',
           },
         },
         {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'Engagement Ceremony Decoration in Pondicherry',
-            description: 'Infinity circular floral halos and bespoke romantic couple stages.',
+            name: 'Reception Decoration Pondicherry',
+            description: 'Luxury wedding reception stage decoration, sculptural wave backdrops, crystal chandeliers, and dynamic ambient lighting.',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Engagement Decoration Pondicherry',
+            description: 'Infinity circular floral halos and bespoke romantic couple stages for ring ceremonies.',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Corporate Event Management Pondicherry',
+            description: 'Turnkey corporate event management, gala dinner stages, branded backdrops, and conference production in Puducherry.',
           },
         },
         {

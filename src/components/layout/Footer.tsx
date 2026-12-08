@@ -12,9 +12,10 @@ import {
   ShieldCheck,
   Sparkles,
 } from 'lucide-react';
-import logo from '../../assets/logo.webp';
 import { siteConfig } from '../../data/siteConfig';
 import { servicesData } from '../../data/services';
+
+const logo = '/assets/logo.webp';
 
 export const Footer: React.FC = () => {
   return (
@@ -257,19 +258,31 @@ export const Footer: React.FC = () => {
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
             <div>
               <span className="text-[11px] font-bold uppercase tracking-widest text-[#B18B59] block mb-1">
-                Local Event Decoration in Pondicherry & Puducherry
+                Wedding Planner &amp; Event Management in Pondicherry &amp; Puducherry
               </span>
               <p className="text-xs text-stone-400">
-                Specialized wedding mandaps, reception stages, and milestone birthday decor across Pondicherry, Cuddalore, Villupuram & ECR.
+                Wedding management in Pondicherry, kalyana mandaps, reception stages, birthday event management &amp; corporate event management across Puducherry, Cuddalore &amp; Villupuram.
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-stone-300">
+              <Link to="/wedding-management-in-pondicherry" className="hover:text-amber-200 transition-colors">
+                Wedding Management in Pondicherry
+              </Link>
+              <span className="text-stone-700">•</span>
               <Link to="/wedding-decoration-pondicherry" className="hover:text-amber-200 transition-colors">
-                Wedding Decorators Pondicherry
+                Wedding Planner &amp; Decoration Pondicherry
+              </Link>
+              <span className="text-stone-700">•</span>
+              <Link to="/wedding-stage-decoration-pondicherry" className="hover:text-amber-200 transition-colors">
+                Wedding Stage &amp; Mandap Decoration Pondicherry
+              </Link>
+              <span className="text-stone-700">•</span>
+              <Link to="/floral-wedding-decoration-pondicherry" className="hover:text-amber-200 transition-colors">
+                Floral Wedding Decoration Pondicherry
               </Link>
               <span className="text-stone-700">•</span>
               <Link to="/birthday-decoration-pondicherry" className="hover:text-amber-200 transition-colors">
-                Birthday Decoration Pondicherry
+                Birthday Event Management Pondicherry
               </Link>
               <span className="text-stone-700">•</span>
               <Link to="/engagement-decoration-pondicherry" className="hover:text-amber-200 transition-colors">
@@ -277,11 +290,15 @@ export const Footer: React.FC = () => {
               </Link>
               <span className="text-stone-700">•</span>
               <Link to="/reception-decoration-pondicherry" className="hover:text-amber-200 transition-colors">
-                Reception Stage Decor Pondicherry
+                Reception Decoration Pondicherry
+              </Link>
+              <span className="text-stone-700">•</span>
+              <Link to="/services/corporate-event-decorations" className="hover:text-amber-200 transition-colors">
+                Corporate Event Management Pondicherry
               </Link>
               <span className="text-stone-700">•</span>
               <Link to="/event-decorators-pondicherry" className="hover:text-amber-200 transition-colors">
-                Event Decorators Puducherry
+                Wedding Decorators in Puducherry
               </Link>
             </div>
           </div>
