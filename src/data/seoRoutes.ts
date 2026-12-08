@@ -69,6 +69,7 @@ const core: [string, string, string, string, string][] = [
 ];
 
 const consolidated: Record<string, string> = {
+  '/wedding-event-management-pondicherry': '/wedding-event-management-in-pondicherry',
   '/wedding-management-pondicherry': '/wedding-management-in-pondicherry',
   '/wedding-decorators-pondicherry': '/wedding-decoration-pondicherry',
   '/wedding-stage-decorators-pondicherry': '/wedding-stage-decoration-pondicherry',
@@ -120,6 +121,7 @@ const routes: RouteSeo[] = [
 ];
 
 for (const path of [
+  '/wedding-event-management-pondicherry',
   '/wedding-management-pondicherry',
   '/wedding-decorators-pondicherry',
   '/wedding-stage-decorators-pondicherry',

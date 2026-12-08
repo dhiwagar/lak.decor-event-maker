@@ -85,6 +85,14 @@ export const getLocalBusinessSchema = () => {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
+            name: 'Wedding Event Management in Pondicherry',
+            description: 'Full-service wedding event management in Pondicherry covering engagement, Haldi, mandap setup, reception staging, lighting, and venue coordination.',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
             name: 'Wedding Management & Wedding Planner in Pondicherry',
             description: 'End-to-end South Indian wedding planner Pondicherry services, wedding event management, and traditional marriage decoration.',
           },

@@ -12,6 +12,7 @@ export const TARGET_SEO_KEYWORDS_100: SeoKeywordCluster[] = [
     description: 'High-intent wedding management, wedding planner, and full-service event management queries in Pondicherry',
     keywords: [
       'Wedding Management in Pondicherry',
+      'Wedding Event Management in Pondicherry',
       'Wedding Planner in Pondicherry',
       'Best Wedding Planner Pondicherry',
       'Wedding Event Management Pondicherry',

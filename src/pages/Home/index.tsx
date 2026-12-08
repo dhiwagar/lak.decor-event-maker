@@ -394,6 +394,13 @@ export const HomePage: React.FC = () => {
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <Link
+                  to="/wedding-event-management-in-pondicherry"
+                  className="text-xs sm:text-sm font-bold text-[#88245D] inline-flex items-center gap-1.5 hover:gap-2.5 transition-all"
+                >
+                  <span>Wedding Event Management</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+                <Link
                   to="/wedding-decoration-pondicherry"
                   className="text-xs sm:text-sm font-bold text-[#88245D] inline-flex items-center gap-1.5 hover:gap-2.5 transition-all"
                 >

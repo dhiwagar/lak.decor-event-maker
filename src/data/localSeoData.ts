@@ -27,6 +27,124 @@ export interface LocalSeoPageData {
 }
 
 export const localSeoPages: Record<string, LocalSeoPageData> = {
+  'wedding-event-management-in-pondicherry': {
+    slug: 'wedding-event-management-in-pondicherry',
+    path: '/wedding-event-management-in-pondicherry',
+    metaTitle: 'Wedding Event Management in Pondicherry | lakdecors and events',
+    metaDescription:
+      'Wedding event management in Pondicherry by lakdecors and events. Mandap setup, Haldi, engagement, reception stages & planning. Call +91 95972 65450.',
+    h1: 'Wedding Event Management in Pondicherry',
+    badge: 'WEDDING EVENT MANAGEMENT IN PONDICHERRY',
+    leadParagraph:
+      'lakdecors and events delivers full-service wedding event management in Pondicherry and Puducherry. From engagement ring ceremony stages, marigold Haldi & Mehendi setups, and sacred Kalyana mandapams to grand reception ballrooms and guest welcome walkways, our team handles end-to-end styling, floral sourcing, lighting, and venue coordination.',
+    heroImage: '/assets/images/real/wedding-grand-floral-chandelier.webp',
+    targetKeywords: [
+      'Wedding Event Management in Pondicherry',
+      'Wedding Event Management Pondicherry',
+      'Wedding Management in Pondicherry',
+      'Wedding Planner in Pondicherry',
+      'Best Wedding Planner Pondicherry',
+      'South Indian Wedding Planner Pondicherry',
+      'Wedding Decoration in Pondicherry',
+      'Marriage Decoration in Pondicherry',
+      'Kalyana Decoration Pondicherry',
+      'Wedding Decorators in Puducherry',
+      'Mandap Decoration Pondicherry',
+      'Reception Decoration Pondicherry',
+    ],
+    serviceAreas: [
+      'Pondicherry City',
+      'Puducherry',
+      'White Town (French Quarter)',
+      'Lawspet',
+      'Mudaliarpet',
+      'Ariyankuppam',
+      'Villianur',
+      'Oulgaret',
+      'Kalapet',
+      'ECR Beach Resorts',
+      'Cuddalore',
+      'Villupuram',
+    ],
+    popularVenues: [
+      'Accord Puducherry & Shenbaga Hotel Convention Centre',
+      'The Sunway Manor & Anandha Inn Convention Centre',
+      'Beachfront Wedding Resorts along Pondicherry ECR',
+      'Heritage Boutique Courtyards in White Town, Puducherry',
+      'Anandha Thirumana Nilayam, AVRK Mahal & NT Mahal',
+      'Marriage Mandapams in Lawspet, Mudaliarpet, Ariyankuppam & Villianur',
+    ],
+    keyInclusions: [
+      'Dedicated Wedding Event Management Team from Blueprinting to Wrap-Up',
+      'Coordinated Multi-Event Styling (Engagement, Haldi, Mehendi, Muhurtham & Reception)',
+      'Custom Structural Stage Trusses, Floral Chandeliers & Entrance Gateways',
+      'Fresh Madurai Jasmine, Marigold, Rose & Exotic Orchid Cold-Chain Supply',
+      'Warm 3000K Photography-Calibrated Stage Lighting & Aisle Lanterns',
+      'On-Site Production Supervision Ensuring Zero-Delay Muhurtham Readiness',
+    ],
+    features: [
+      {
+        title: 'Multi-Ritual Wedding Event Coordination',
+        description:
+          'We manage visual transitions across back-to-back wedding functions—transforming your venue smoothly from vibrant yellow Haldi and Mehendi mornings to traditional Kalyana Muhurthams and evening receptions.',
+      },
+      {
+        title: 'Custom Stage Engineering & Venue Layout Planning',
+        description:
+          'Every hall and beach lawn has unique sightlines, ceiling heights, and power points. Our wedding event management in Pondicherry team maps stage dimensions, couple seating, and guest walkways before installation.',
+      },
+      {
+        title: 'Transparent Packages & Direct In-House Crew',
+        description:
+          'Because carpentry, floristry, drapery, and lighting are managed by our own Pondicherry studio crew, you receive itemized proposals and reliable overnight execution without third-party markups.',
+      },
+    ],
+    galleryImages: [
+      {
+        url: '/assets/images/real/wedding-grand-floral-chandelier.webp',
+        title: 'Floral Chandelier Wedding Stage',
+        caption: 'Suspended floral ceiling and crystal drops for grand Pondicherry weddings.',
+      },
+      {
+        url: '/assets/images/real/emerald-wedding-stage-floral-chandeliers.webp',
+        title: 'Emerald & Gold Wedding Production',
+        caption: 'Full-stage wedding event management setup with lush floral framing.',
+      },
+      {
+        url: '/assets/images/real/reception-suspended-cloud-runway.webp',
+        title: 'Suspended Cloud Reception Runway',
+        caption: 'Coordinated evening reception aisle and floral overhead canopy.',
+      },
+      {
+        url: '/assets/images/real/haldi-marigold-ganesha-wall.webp',
+        title: 'Marigold Ganesha Haldi Backdrop',
+        caption: 'Traditional pre-wedding ceremony styling in Pondicherry.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What services are covered under wedding event management in Pondicherry?',
+        answer:
+          'Our wedding event management in Pondicherry covers full event concept design, venue site inspection, engagement, Haldi, Mehendi, mandap, and reception staging, fresh floral arrangements, stage lighting, entrance decor, and on-site coordination.',
+      },
+      {
+        question: 'Do you manage multi-day South Indian weddings in Pondicherry?',
+        answer:
+          'Yes, our crew specializes in 2-day and 3-day Tamil and South Indian weddings across Pondicherry and Puducherry, handling overnight stage turnarounds between Haldi, Nichayathartham, Muhurtham, and Reception.',
+      },
+      {
+        question: 'Can we customize wedding event management packages based on our venue and guest count?',
+        answer:
+          'Yes! Share your venue name, event dates, and preferred style via WhatsApp or our enquiry form, and our Pondicherry planners will prepare an itemized proposal tailored to your hall or beach lawn.',
+      },
+      {
+        question: 'Which areas around Pondicherry do you cover for wedding event management?',
+        answer:
+          'We cover all of Pondicherry and Puducherry including White Town, Lawspet, Mudaliarpet, Ariyankuppam, Villianur, Oulgaret, Kalapet, and ECR resorts, as well as Cuddalore and Villupuram.',
+      },
+    ],
+  },
+
   'wedding-management-in-pondicherry': {
     slug: 'wedding-management-in-pondicherry',
     path: '/wedding-management-in-pondicherry',

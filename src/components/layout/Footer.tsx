@@ -269,6 +269,10 @@ export const Footer: React.FC = () => {
                 Wedding Management in Pondicherry
               </Link>
               <span className="text-stone-700">•</span>
+              <Link to="/wedding-event-management-in-pondicherry" className="hover:text-amber-200 transition-colors">
+                Wedding Event Management in Pondicherry
+              </Link>
+              <span className="text-stone-700">•</span>
               <Link to="/wedding-decoration-pondicherry" className="hover:text-amber-200 transition-colors">
                 Wedding Planner &amp; Decoration Pondicherry
               </Link>

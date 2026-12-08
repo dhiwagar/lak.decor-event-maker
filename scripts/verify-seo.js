@@ -127,6 +127,7 @@ const targetKeywords18 = [
   'kalyana decoration pondicherry',
   'wedding decorators in puducherry',
   'best wedding planner pondicherry',
+  'wedding event management in pondicherry',
   'wedding event management pondicherry',
   'wedding stage decoration pondicherry',
   'reception decoration pondicherry',
@@ -144,16 +145,21 @@ for (const kw of targetKeywords18) {
   assert(allHtml.includes(kw), `Target keyword indexed in built HTML: "${kw}"`);
 }
 
-// 6b. Dedicated Wedding Management in Pondicherry page checks
-const wmHtmlPath = path.join(distDir, 'wedding-management-in-pondicherry.html');
-assert(fs.existsSync(wmHtmlPath), 'dist/wedding-management-in-pondicherry.html exists');
-if (fs.existsSync(wmHtmlPath)) {
-  const wmHtml = fs.readFileSync(wmHtmlPath, 'utf-8');
-  const h1Raw = wmHtml.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || '';
-  const h1Text = h1Raw.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
-  assert(h1Text === 'Wedding Management in Pondicherry', `wedding-management-in-pondicherry has exact H1 ("${h1Text}")`);
-  assert(wmHtml.includes('"@type": "Service"'), 'wedding-management-in-pondicherry has Service JSON-LD');
-  assert(wmHtml.includes('"@type": "FAQPage"'), 'wedding-management-in-pondicherry has FAQPage JSON-LD');
+// 6b. Dedicated Wedding Management & Wedding Event Management in Pondicherry page checks
+for (const slugCheck of [
+  { file: 'wedding-management-in-pondicherry.html', h1: 'Wedding Management in Pondicherry' },
+  { file: 'wedding-event-management-in-pondicherry.html', h1: 'Wedding Event Management in Pondicherry' },
+]) {
+  const pageHtmlPath = path.join(distDir, slugCheck.file);
+  assert(fs.existsSync(pageHtmlPath), `dist/${slugCheck.file} exists`);
+  if (fs.existsSync(pageHtmlPath)) {
+    const pageHtml = fs.readFileSync(pageHtmlPath, 'utf-8');
+    const h1Raw = pageHtml.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || '';
+    const h1Text = h1Raw.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+    assert(h1Text === slugCheck.h1, `${slugCheck.file} has exact H1 ("${h1Text}")`);
+    assert(pageHtml.includes('"@type": "Service"'), `${slugCheck.file} has Service JSON-LD`);
+    assert(pageHtml.includes('"@type": "FAQPage"'), `${slugCheck.file} has FAQPage JSON-LD`);
+  }
 }
 
 // 7. Verify Favicons

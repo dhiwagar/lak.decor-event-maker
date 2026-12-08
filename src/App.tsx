@@ -42,6 +42,14 @@ export const AppContent: React.FC = () => {
 
             {/* Targeted Local SEO Routes for Pondicherry */}
             <Route
+              path="/wedding-event-management-in-pondicherry"
+              element={<LocalSeoPage customSlug="wedding-event-management-in-pondicherry" />}
+            />
+            <Route
+              path="/wedding-event-management-pondicherry"
+              element={<LocalSeoPage customSlug="wedding-event-management-in-pondicherry" />}
+            />
+            <Route
               path="/wedding-management-in-pondicherry"
               element={<LocalSeoPage customSlug="wedding-management-in-pondicherry" />}
             />

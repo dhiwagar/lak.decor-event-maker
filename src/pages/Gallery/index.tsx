@@ -52,6 +52,9 @@ export const GalleryPage: React.FC = () => {
               <Link to="/wedding-management-in-pondicherry" className="hover:underline">
                 • Wedding Management in Pondicherry
               </Link>
+              <Link to="/wedding-event-management-in-pondicherry" className="hover:underline">
+                • Wedding Event Management in Pondicherry
+              </Link>
               <Link to="/wedding-decoration-pondicherry" className="hover:underline">
                 • Wedding Decorators in Pondicherry
               </Link>
