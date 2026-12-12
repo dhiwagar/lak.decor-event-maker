@@ -49,10 +49,10 @@ export const AboutPage: React.FC = () => {
   return (
     <div>
       <SEO
-        title="About lakdecors and events | Wedding Planner & Decorators Pondicherry"
-        description="Meet lakdecors and events, a South Indian wedding planner & event management studio in Pondicherry and Puducherry crafting mandaps, stages & celebration decor."
+        title="About lakdecors and events | Wedding Planner in Pondicherry"
+        description="Meet lakdecors and events, a trusted wedding planner in Pondicherry and Pondicherry event management studio crafting mandap & traditional stage decor."
         canonicalUrl="https://www.lakdecor.com/about"
-        keywords="about lakdecors and events, south indian wedding planner pondicherry, wedding management in pondicherry, wedding decorators in puducherry"
+        keywords="wedding planner in Pondicherry, Pondicherry event management, best wedding decoration at Pondicherry"
         structuredData={[
           getLocalBusinessSchema(),
           getBreadcrumbSchema([

@@ -12,10 +12,10 @@ export const GalleryPage: React.FC = () => {
   return (
     <div>
       <SEO
-        title="Wedding & Event Decoration Gallery Pondicherry | lakdecors and events"
-        description="Browse portfolio photos of wedding mandaps, kalyana decoration, reception stages, birthday themes & engagement backdrops in Pondicherry."
+        title="Pondicherry Wedding Stage & Mandap Decoration Gallery | lakdecors"
+        description="Browse real photos of Pondicherry wedding stage decoration, mandap decoration in Pondicherry & traditional stage decoration at Pondicherry."
         canonicalUrl="https://www.lakdecor.com/gallery"
-        keywords="kalyana decoration pondicherry, mandap decoration pondicherry, wedding stage decoration pondicherry, reception decoration pondicherry"
+        keywords="Pondicherry wedding stage decoration, mandap decoration in Pondicherry, traditional stage decoration at Pondicherry, best wedding decoration at Pondicherry"
         structuredData={[
           getLocalBusinessSchema(),
           getBreadcrumbSchema([

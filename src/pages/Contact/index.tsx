@@ -21,10 +21,10 @@ export const ContactPage: React.FC = () => {
   return (
     <div>
       <SEO
-        title="Contact Wedding Planner & Decorators Pondicherry | lakdecors and events"
-        description="Contact lakdecors and events at +91 95972 65450 for wedding management, wedding decoration, birthday & corporate event management in Pondicherry."
+        title="Contact Wedding Planner in Pondicherry | Pondicherry Event Management"
+        description="Contact lakdecors and events at +91 95972 65450 for Pondicherry wedding stage decoration, mandap decoration in Pondicherry & Pondicherry event management."
         canonicalUrl="https://www.lakdecor.com/contact"
-        keywords="wedding planner in pondicherry, wedding management in pondicherry, contact wedding decorators pondicherry"
+        keywords="wedding planner in Pondicherry, Pondicherry event management, Pondicherry wedding stage decoration, mandap decoration in Pondicherry"
         structuredData={[
           getLocalBusinessSchema(),
           getBreadcrumbSchema([

@@ -50,10 +50,10 @@ export const ServicesPage: React.FC = () => {
   return (
     <div>
       <SEO
-        title="Wedding & Event Management Services in Pondicherry | lakdecors and events"
-        description="Wedding decoration, wedding event management, birthday event management & corporate event management in Pondicherry. Explore mandaps, floral stages & themes."
+        title="Pondicherry Event Management & Stage Decoration Services | lakdecors"
+        description="Explore Pondicherry wedding stage decoration, mandap decoration in Pondicherry, traditional stage decoration at Pondicherry & Pondicherry event management."
         canonicalUrl="https://www.lakdecor.com/services"
-        keywords="wedding event management pondicherry, wedding decoration in pondicherry, birthday event management pondicherry, corporate event management pondicherry"
+        keywords="Pondicherry wedding stage decoration, mandap decoration in Pondicherry, Pondicherry event management, traditional stage decoration at Pondicherry"
         structuredData={[
           getLocalBusinessSchema(),
           getBreadcrumbSchema([

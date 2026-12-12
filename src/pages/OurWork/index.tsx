@@ -28,10 +28,10 @@ export const OurWorkPage: React.FC = () => {
   return (
     <div className="min-h-screen bg-[#EDE4D5]">
       <SEO
-        title="Decoration Portfolio & Wedding Case Studies | lakdecors and events Pondicherry"
-        description="Explore wedding management, floral reception stages, kalyana mandaps, and birthday event setups from the lakdecors and events Pondicherry portfolio."
+        title="Best Wedding Decoration at Pondicherry Portfolio | lakdecors"
+        description="View best wedding decoration at Pondicherry case studies including mandap decoration in Pondicherry and traditional stage decoration at Pondicherry."
         canonicalUrl="https://www.lakdecor.com/our-work"
-        keywords="luxury wedding decoration pondicherry, traditional marriage decoration pondicherry, wedding planner in pondicherry"
+        keywords="best wedding decoration at Pondicherry, mandap decoration in Pondicherry, traditional stage decoration at Pondicherry, wedding planner in Pondicherry"
         structuredData={[
           getLocalBusinessSchema(),
           getBreadcrumbSchema([

@@ -104,14 +104,14 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onVideoClick }) => {
               {/* Category Tag */}
               <div>
                 <span className="text-[11px] sm:text-xs font-bold tracking-[0.25em] uppercase text-[#88245D]">
-                  WEDDING PLANNER &amp; DECORATORS IN PUDUCHERRY • lakdecors and events
+                  PONDICHERRY EVENT MANAGEMENT &amp; WEDDING PLANNER IN PONDICHERRY
                 </span>
               </div>
 
               {/* Main Headline with Romantic Script Accent */}
               <div>
                 <h1 className="text-3xl sm:text-4xl lg:text-[42px] xl:text-[48px] font-serif font-bold text-[#231E26] leading-[1.14] tracking-tight">
-                  Wedding Decoration in Pondicherry
+                  Pondicherry Wedding Stage Decoration
                 </h1>
                 <div className="flex items-center gap-2 mt-1 sm:mt-2">
                   <span className="font-script text-5xl sm:text-6xl lg:text-7xl text-[#88245D] font-normal leading-none transform -rotate-1 inline-block">
@@ -129,7 +129,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onVideoClick }) => {
 
               {/* Subheading */}
               <p className="text-xs sm:text-sm lg:text-[15px] text-[#554E58] font-normal leading-relaxed max-w-md">
-                Complete wedding management in Pondicherry and wedding decoration in Pondicherry by the best wedding planner Pondicherry team. From Kalyana decoration Pondicherry, mandap decoration Pondicherry, and traditional marriage decoration Pondicherry to reception, engagement, birthday, and corporate event management Pondicherry.
+                Trusted wedding planner in Pondicherry and Pondicherry event management studio for mandap decoration in Pondicherry, traditional stage decoration at Pondicherry, and the best wedding decoration at Pondicherry.
               </p>
 
               {/* CTA Action Buttons */}

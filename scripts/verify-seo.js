@@ -120,25 +120,12 @@ const allHtml = seoRoutes
   .join('\n');
 
 const targetKeywords18 = [
-  'wedding management in pondicherry',
+  'pondicherry wedding stage decoration',
+  'mandap decoration in pondicherry',
   'wedding planner in pondicherry',
-  'wedding decoration in pondicherry',
-  'marriage decoration in pondicherry',
-  'kalyana decoration pondicherry',
-  'wedding decorators in puducherry',
-  'best wedding planner pondicherry',
-  'wedding event management in pondicherry',
-  'wedding event management pondicherry',
-  'wedding stage decoration pondicherry',
-  'reception decoration pondicherry',
-  'engagement decoration pondicherry',
-  'mandap decoration pondicherry',
-  'floral wedding decoration pondicherry',
-  'south indian wedding planner pondicherry',
-  'luxury wedding decoration pondicherry',
-  'traditional marriage decoration pondicherry',
-  'birthday event management pondicherry',
-  'corporate event management pondicherry',
+  'pondicherry event management',
+  'traditional stage decoration at pondicherry',
+  'best wedding decoration at pondicherry',
 ];
 
 for (const kw of targetKeywords18) {
@@ -149,13 +136,16 @@ for (const kw of targetKeywords18) {
 for (const slugCheck of [
   { file: 'wedding-management-in-pondicherry.html', h1: 'Wedding Management in Pondicherry' },
   { file: 'wedding-event-management-in-pondicherry.html', h1: 'Wedding Event Management in Pondicherry' },
+  { file: 'wedding-stage-decoration-pondicherry.html', h1: 'Pondicherry Wedding Stage Decoration & Mandap Decoration' },
+  { file: 'wedding-decoration-pondicherry.html', h1: 'Best Wedding Decoration at Pondicherry' },
+  { file: 'event-decorators-pondicherry.html', h1: 'Pondicherry Event Management & Celebration Decorators' },
 ]) {
   const pageHtmlPath = path.join(distDir, slugCheck.file);
   assert(fs.existsSync(pageHtmlPath), `dist/${slugCheck.file} exists`);
   if (fs.existsSync(pageHtmlPath)) {
     const pageHtml = fs.readFileSync(pageHtmlPath, 'utf-8');
     const h1Raw = pageHtml.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || '';
-    const h1Text = h1Raw.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+    const h1Text = h1Raw.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
     assert(h1Text === slugCheck.h1, `${slugCheck.file} has exact H1 ("${h1Text}")`);
     assert(pageHtml.includes('"@type": "Service"'), `${slugCheck.file} has Service JSON-LD`);
     assert(pageHtml.includes('"@type": "FAQPage"'), `${slugCheck.file} has FAQPage JSON-LD`);

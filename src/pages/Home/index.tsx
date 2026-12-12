@@ -88,8 +88,8 @@ export const HomePage: React.FC = () => {
   return (
     <div className="overflow-hidden bg-[#EDE4D5]">
       <SEO
-        title="Wedding Planner & Decoration in Pondicherry | lakdecors and events"
-        description="Wedding management in Pondicherry, wedding planner & luxury wedding decoration. Kalyana mandaps, stages, birthday & corporate events. +91 95972 65450."
+        title="Pondicherry Wedding Stage Decoration & Event Management | lakdecors"
+        description="Pondicherry wedding stage decoration, mandap decoration in Pondicherry & traditional stage decoration at Pondicherry. Best wedding decoration & planner."
         keywords={ALL_TARGET_KEYWORDS_100.join(', ')}
         canonical="/"
         image="/assets/images/real/signature-royal-wedding-mandap.webp"
@@ -362,10 +362,10 @@ export const HomePage: React.FC = () => {
               PONDICHERRY &amp; PUDUCHERRY SPECIALISTS
             </span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-serif font-bold text-[#231E26] tracking-tight">
-              Best Wedding Planner &amp; Decorators in Puducherry
+              Best Wedding Decoration at Pondicherry &amp; Event Management
             </h2>
             <p className="text-sm sm:text-base text-[#554E58] mt-3 leading-relaxed">
-              From South Indian wedding planner Pondicherry coordination, Kalyana decoration Pondicherry, and traditional marriage decoration Pondicherry to luxury wedding decoration Pondicherry, wedding event management Pondicherry, birthday event management Pondicherry, and corporate event management Pondicherry, <strong>lakdecors and events</strong> is your trusted partner.
+              <strong>lakdecors and events</strong> is your dedicated wedding planner in Pondicherry for Pondicherry wedding stage decoration, mandap decoration in Pondicherry, traditional stage decoration at Pondicherry, and complete Pondicherry event management.
             </p>
           </div>
 
@@ -379,10 +379,10 @@ export const HomePage: React.FC = () => {
                   <Sparkles className="w-6 h-6" />
                 </div>
                 <h3 className="text-xl font-serif font-bold text-[#231E26] mb-2">
-                  Wedding Decoration in Pondicherry
+                  Best Wedding Decoration at Pondicherry
                 </h3>
                 <p className="text-xs sm:text-sm text-[#554E58] leading-relaxed mb-4">
-                  Full wedding management in Pondicherry, marriage decoration in Pondicherry, and Kalyana decoration Pondicherry with carved pillars, floral garlands, and entrance styling.
+                  Full-service wedding planner in Pondicherry offering the best wedding decoration at Pondicherry, mandap decoration in Pondicherry, and Pondicherry event management.
                 </p>
               </div>
               <div className="flex flex-wrap items-center gap-4 pt-1">
@@ -417,10 +417,10 @@ export const HomePage: React.FC = () => {
                   <Gem className="w-6 h-6" />
                 </div>
                 <h3 className="text-xl font-serif font-bold text-[#231E26] mb-2">
-                  Wedding Stage &amp; Mandap Decoration Pondicherry
+                  Pondicherry Wedding Stage Decoration
                 </h3>
                 <p className="text-xs sm:text-sm text-[#554E58] leading-relaxed mb-4">
-                  Bespoke wedding stage decoration Pondicherry and mandap decoration Pondicherry with traditional marriage backdrops, couple seating, and lighting planned for your hall.
+                  Bespoke Pondicherry wedding stage decoration, mandap decoration in Pondicherry, and traditional stage decoration at Pondicherry with couple seating and warm lighting.
                 </p>
               </div>
               <Link

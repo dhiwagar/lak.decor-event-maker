@@ -10,7 +10,7 @@ export const getLocalBusinessSchema = () => {
     name: siteConfig.name,
     alternateName: ['lakdecors and events', 'lakdecor', 'LAK Event Maker'],
     description:
-      'South Indian wedding planner, wedding management in Pondicherry, and premier wedding & event decoration studio. Specializing in Kalyana mandap decoration, luxury reception stages, engagement backdrops, birthday event management, and corporate event management across Puducherry and Tamil Nadu.',
+      'Pondicherry wedding stage decoration, mandap decoration in Pondicherry, traditional stage decoration at Pondicherry, best wedding decoration at Pondicherry, wedding planner in Pondicherry, and Pondicherry event management studio.',
     url: BASE_URL,
     telephone: `+91${siteConfig.phone}`,
     email: siteConfig.email,
@@ -85,64 +85,48 @@ export const getLocalBusinessSchema = () => {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'Wedding Event Management in Pondicherry',
-            description: 'Full-service wedding event management in Pondicherry covering engagement, Haldi, mandap setup, reception staging, lighting, and venue coordination.',
+            name: 'Pondicherry Wedding Stage Decoration',
+            description: 'Custom Pondicherry wedding stage decoration and traditional stage decoration at Pondicherry with couple seating and calibrated lighting.',
           },
         },
         {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'Wedding Management & Wedding Planner in Pondicherry',
-            description: 'End-to-end South Indian wedding planner Pondicherry services, wedding event management, and traditional marriage decoration.',
+            name: 'Mandap Decoration in Pondicherry',
+            description: 'Authentic mandap decoration in Pondicherry with carved temple pillars, fresh Madurai jasmine, and brass urlis.',
           },
         },
         {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'Wedding & Kalyana Mandap Decoration Pondicherry',
-            description: 'Grand royal Kalyana decoration, mandap decoration Pondicherry, sacred temple pillars, and floral aisle decoration.',
+            name: 'Wedding Planner in Pondicherry',
+            description: 'Trusted wedding planner in Pondicherry delivering end-to-end celebration design and venue coordination.',
           },
         },
         {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'Birthday Event Management Pondicherry',
-            description: 'Complete birthday event management, organic balloon cloud installations, 3D character props, and illuminated marquee letters.',
+            name: 'Pondicherry Event Management',
+            description: 'Complete Pondicherry event management for weddings, receptions, engagements, birthdays, and corporate galas.',
           },
         },
         {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'Reception Decoration Pondicherry',
-            description: 'Luxury wedding reception stage decoration, sculptural wave backdrops, crystal chandeliers, and dynamic ambient lighting.',
+            name: 'Traditional Stage Decoration at Pondicherry',
+            description: 'Sacred traditional stage decoration at Pondicherry featuring heritage woodwork, banana trees, and fresh floral garlands.',
           },
         },
         {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'Engagement Decoration Pondicherry',
-            description: 'Infinity circular floral halos and bespoke romantic couple stages for ring ceremonies.',
-          },
-        },
-        {
-          '@type': 'Offer',
-          itemOffered: {
-            '@type': 'Service',
-            name: 'Corporate Event Management Pondicherry',
-            description: 'Turnkey corporate event management, gala dinner stages, branded backdrops, and conference production in Puducherry.',
-          },
-        },
-        {
-          '@type': 'Offer',
-          itemOffered: {
-            '@type': 'Service',
-            name: 'Haldi and Mehendi Decoration in Pondicherry',
-            description: 'Authentic garden lawn swings, marigold grid walls, and heirloom brass urlis.',
+            name: 'Best Wedding Decoration at Pondicherry',
+            description: 'Bespoke luxury and best wedding decoration at Pondicherry tailored for halls, resorts, and outdoor lawns.',
           },
         },
       ],
